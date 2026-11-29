@@ -1,31 +1,151 @@
 {
- "generated_at": "2026-11-29T08:50:47.332314+00:00",
+ "generated_at": "2026-11-29T11:58:51.436853+00:00",
  "window_start": "2026-11-28",
  "counts": {
-  "raw": 871,
-  "after_filters": 46,
-  "new_in_window": 8,
+  "raw": 911,
+  "after_filters": 49,
+  "new_in_window": 11,
   "dropped": {
-   "title": 737,
+   "title": 773,
    "salary": 3,
    "location": 24
   }
  },
  "jobs": [
   {
-   "title": "Digital Marketing Executive Placement Programme – No Experience Needed",
-   "company": "IT Online Learning",
-   "location": "London, UK",
-   "salary_min": 60000.0,
-   "salary_max": 60000.0,
-   "salary_text": "£60,000",
+   "title": "Creative Lead (Maternity cover - 1 year FTC)",
+   "company": "Little Thief Studio",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "contract",
+   "contract": "",
    "date_posted": "2026-11-29",
-   "url": "https://www.adzuna.co.uk/jobs/details/5982350643?utm_medium=api",
-   "description": "Digital Marketing Executive Placement Programme – No experience needed From £27,000 to £60,000 per annum Trainee Digital Marketing Executive – £27,000–£60,000 – Job Programme This is a self-funded programme that leads to employment, fees apply. Job Guarantee Complete the programme and get a job, or get your course fees back. Location: UK Wide (Remote Opportunities Available) Looking to start a career in Digital Marketing? We are offering a structured pathway into Digital Marketing, designed to …",
-   "key": "it online learning|digital marketing executive placement programme no experience needed",
+   "url": "https://www.linkedin.com/jobs/view/4496076502",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "little thief studio|creative lead",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "title": "Digital Marketing Manager",
+   "company": "Rosslin Media",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-11-29",
+   "url": "https://www.linkedin.com/jobs/view/4496072526",
+   "description": "**Job Overview**\n\n* Posted on : 11/29/2026\n* Job Location : London\n* Compensation : to £42,500\n* Type : Permanent\n\nApply Now\n  \n  \nDigital Marketing Manager\n  \n  \nThis brand new client are a highly regarded UK-wide digital marketing specialist with a major local and national presence.\n  \n  \nAs a Digital Marketing Manager you will be creating digiital marketing plans and interesting copy for markets across the world.\n  \n  \nYou will utilise your creative writing ability to communicate key messages, develop our client’s brand and it’s message, and engage readers, and you will be responsible for the creation of engaging and relevant content which will drive forward product sales on a global basis.\n  \n  \nAs a Digital Marketing Manager, you will have responsibility for our global digital content and our client’s online presence which will create global exposure and growth for our brand and products.\n  \n  \nYou will be responsible for building brand presence and engagement across all multi-media channels through the creation and distribution of compelling content in all forms of Digital Marketing. Working independently and reporting to the Marketing Director, you will lead overall digital and marketing strategy in areas such as branding, content, copywriting, SEO, email marketing, and PR.\n  \n  \nKey Responsibilities - As our Digital Marketing and Content Manager you duties will include:\n  \n  \n\n* Building and developing the overall communications strategy and setting our digital goals.\n* Once these goals are agreed, create eye-catching marketing and industry relevant content that drives brand awareness across multiple sectors and regions.\n* Develop and enhance our content offering across our company website, whilst also developing our PR exposure.\n* Explore opportunities to grow our presence through broader channels including press, awards, exhibitions, and PR by developing and overseeing multi-channel campaigns across our global reach.\n\n**Skills And Experience**\nTo be successful in your application for this Digital Marketing Manager role you should have experience of building and implementing marketing and communications strategies with an emphasis on digital and content marketing.\n  \n  \n**You Will Also Have The Following**\n\n* Possess core copywriting writing skills with excellent verbal communication skills.\n* Pro-active in your approach to work, with an adaptable mindset as we operate a collaborative environment within our company.\n* A good general understanding of SEO fundamentals.\n* Confidence and self-motivation, with the ability to seek advice if unsure of best practice.\n* The ability to grow and shape your own career through success.\n\nPlease respond with a copy of your CV by applying through the site.\n  \n  \nApply Now",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "E-learning",
+   "key": "rosslin media|digital marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "title": "Expert Opportunity - Global Brand Manager ($70/hr, up to $1,400/week)",
+   "company": "Begun",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-11-29",
+   "url": "https://www.linkedin.com/jobs/view/4453390784",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "begun|expert opportunity global brand manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "title": "Expert Opportunity - Senior Manager, Product Marketing ($100/hr, up to $2,000/week)",
+   "company": "Begun",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-11-29",
+   "url": "https://www.linkedin.com/jobs/view/4453378982",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "begun|expert opportunity senior manager product marketing",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "title": "Marketing & Growth Co-Founder — Dating Technology Startup",
+   "company": "Hamiltonian Labs",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-11-29",
+   "url": "https://www.linkedin.com/jobs/view/4496086000",
+   "description": "https://winklet.app/\n\nMarketing & Growth Co-Founder — Dating Technology Startup\n\n**Location:**\nLondon, UK / Remote\n\n**Equity:**\nUp to 20% ownership\n\n**Commitment:**\nFlexible, part-time initially\n\n**Compensation:**\nEquity-based founder partnership; no initial salary\n\nAbout Winklet\n\nWinklet is an early-stage dating technology startup seeking to create a fresh and engaging approach to online dating.\n\nThe mobile application has already been developed. I am now looking for an ambitious commercial co-founder who can help transform an existing product into a successful consumer technology business.\n\nAs the technical founder and an Artificial Intelligence student, I will continue to oversee software engineering, product development and technological innovation.\n\nThe opportunity\n\nYou will have significant autonomy over Winklet's marketing, branding, commercial strategy and growth.\n\nUnlike many startup opportunities, you will not need to spend months finding a technical partner or developing an initial product.\n\nYour responsibilities\n\n* Develop and execute creative marketing strategies.\n* Drive user acquisition through TikTok, Instagram and other digital channels.\n* Establish Winklet's brand identity and market positioning.\n* Develop partnerships with influencers and content creators.\n* Analyse dating behaviour, consumer psychology and market trends.\n* Explore monetisation and commercial opportunities.\n* Help shape the long-term direction of the company.\n\nWho we're looking for\n\n* Genuine interest in dating apps, social technology and consumer behaviour.\n* Experience or demonstrated ability in digital marketing, social media, branding or audience growth.\n* Entrepreneurial ambition and creative thinking.\n* Ability to work independently and take commercial initiative.\n* Interest in building and owning a business rather than simply working for one.\n\nPrevious startup or dating-industry experience is highly desirable but not essential. Talented students, recent graduates, content creators and experienced marketing professionals are encouraged to apply.\n\nWhat we offer\n\n* Up to 20% equity in Winklet, subject to mutual agreement, vesting and long-term commitment.\n* An existing mobile application and ongoing technical development.\n* Significant creative and commercial autonomy.\n* Flexible, remote collaboration.\n* The opportunity to build a consumer technology company from its early stages.\n\nThis is a genuine entrepreneurial partnership, not a conventional salaried marketing position.\n\nIf you are excited by the intersection of dating, technology, psychology and digital marketing, I would love to hear from you.\n\nPlease apply with a brief introduction, details of your marketing experience and why you are interested in building Winklet.",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Artificial Intelligence",
+   "key": "hamiltonian labs|marketing growth co founder dating technology startup",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
+   "title": "Risk Passport - Global Content Manager",
+   "company": "Marsh McLennan",
+   "location": "London, UK",
+   "salary_min": 49025.77,
+   "salary_max": 49025.77,
+   "salary_text": "£49,026",
+   "salary_is_estimate": true,
+   "work_pattern": "",
+   "contract": "full_time",
+   "date_posted": "2026-11-29",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/5982532162?se=rged0ezr8RGgp9ofPpeEiA&utm_medium=api&v=BBF22729BAF2DC6EDB93CF0DB184C037835FE9D8",
+   "description": "Company: Marsh Description: We are seeking an experienced Risk Passport - Global Content Manager to join our Marsh team. This can be based in either our London, Manchester, Glasgow, Birmingham, Bristol or Norwich Offices. This person will lead Risk Passport content globally. That means setting the editorial direction and producing the content that builds awareness, attracts new members and keeps existing members engaged throughout their membership. Your main audience is owners and decision-make…",
+   "key": "marsh mclennan|risk passport global content manager",
    "sources": [
     "adzuna"
    ],
@@ -66,13 +186,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-11-28",
    "url": "https://www.linkedin.com/jobs/view/4496018990",
-   "description": "",
+   "description": "Role: Content Manager Assessment\n\nLocation: London E20 1JQ ( hybrid)\n\nType: Permanent\n\nHybrid - 2-3 days a week\n\n**Job Description:**\n\n**Key Responsibilities**\n\n✅ Manage content and digital asset libraries, ensuring secure storage, retrieval, metadata tagging, and version control.\n\n✅ Collaborate with Learning & Assessment Designers, Product Managers, Content Creation teams, and stakeholders to support asset management processes.\n\n✅ Manage procurement, contracts, and supplier relationships for third-party content and assets while ensuring licensing and copyright compliance.\n\n✅ Support internal stakeholders by supplying and managing content assets for multiple business use cases.\n\n✅ Drive best practices in intellectual property management, accessibility, diversity, and inclusion standards.\n\n✅ Develop and embed tools, systems, processes, and training to improve content governance and operational efficiency.\n\n✅ Monitor project schedules, budgets, resource allocation, and stakeholder requests.\n\n**Essential Skills & Experience**\n\n✔ Experience in content and asset management within digital and print product development environments.\n\n✔ Strong stakeholder management and collaboration skills across large, distributed teams.\n\n✔ Experience in English Language Teaching (ELT).\n\n✔ Excellent written and verbal communication skills in English.\n\n✔ Degree or equivalent professional experience",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Education",
    "key": "lorien|content manager assessment",
    "sources": [
     "linkedin"
@@ -96,56 +216,8 @@
    "description": "**Role Summary**\n\nUrban Outfitters' European digital business is growing across paid, organic, and social channels, and we need someone who can make sense of all of it. This role exists to bring rigour and strategy to how we measure, plan, and allocate our marketing investment across both brand and performance.\n\nYou will be the go-to person for understanding what's working and why — building the measurement frameworks, running the models, and translating complex data into clear budget recommendations. You'll sit at the intersection of brand and performance, ensuring neither operates in a silo and that every pound spent is accountable to a commercial outcome.\n\n**What You'll Be Doing**\n\n**Measurement Architecture**\n\n* Own and evolve the measurement framework across all marketing channels — paid, organic, social, brand, and performance\n* Lead the implementation and ongoing operation of Marketing Mix Modelling (MMM) and Multi-Touch Attribution (MTA) — either in-house or via vendor partnership\n* Run incrementality testing to validate model outputs and build confidence in spend decisions\n* Ensure measurement approaches are privacy-compliant and future-proofed against a cookieless environment\n\n**Reporting & Brand Metrics**\n\n* Design and own the single source of truth for marketing performance across the European business\n* Report on brand health metrics — awareness, consideration, share of voice — alongside performance KPIs\n* Build and maintain LTV reporting by channel and cohort, surfacing insights that connect acquisition investment to long-term customer value\n* Translate model outputs into clear, executive-ready narratives for senior stakeholders and Finance\n\n**Budget Strategy & Channel Planning**\n\n* Use MMM and MTA outputs to inform and challenge channel investment decisions — where to spend, where to pull back, and where the untapped opportunity sits\n* Partner with channel leads across paid social, paid search, affiliates, email, and organic to ensure budget allocation is grounded in effectiveness data\n* Own the marketing efficiency metrics — ROAS by cohort, CAC:LTV — and use them to drive continuous improvement in spend efficiency\n* Contribute to annual and seasonal budget planning cycles with data-backed scenario modelling\n\n**Cross-Functional Partnership**\n\n* Work closely with Brand and Creative teams to ensure brand investment is measurable and included in effectiveness modelling\n* Partner with Finance to align on methodology, build finance-level confidence in measurement outputs, and support budget sign-off\n* Collaborate with Data/BI to maintain clean, reliable data pipelines that underpin the measurement stack\n\n**What You'll Need**\n\n**Essential**\n\n* Proven hands-on experience with MMM — either building models in-house or managing vendor relationships\n* Strong understanding of MTA platforms and their limitations\n* Experience building LTV and cohort analysis frameworks in an ecommerce context\n* Ability to translate complex quantitative outputs into clear commercial recommendations\n* Confident working with both brand and performance teams — comfortable in a briefing room and a data warehouse\n* Experience owning reporting across a multi-channel marketing function\n\n**Desirable**\n\n* Background in retail, fashion, or DTC ecommerce\n* Experience working with European multi-market data (currency, seasonality, market mix variation)\n* Familiarity with incrementality testing methodologies (geo-lift, holdout groups)\n* Exposure to media agency planning and buying cycles\n* SQL or Python skills for data manipulation — you don't need to be an engineer but being able to interrogate data directly is a strong plus\n\n**The Perks**\n\n**Work-life Balance**\n\n* Flexible start and finish times\n* Bring your dog to work\n\n**Wellbeing**\n\n* Employees Assistance program to support with mental, physical and financial health\n* Fully equipped free gym and on-site wellness room in Brick Lane and 50% discount of external gym memberships\n* Private Medical Insurance\n\n**Employee Discount**\n\n* Up to 40% off at all URBN Brands!\n\n**Community**\n\n* One paid day to either volunteer or fundraise for a charity of your choice\n\n**Travel**\n\n* Cycle to work scheme\n* Season ticket loan\n\n**Continued Development**\n\n* We offer structured support within the business alongside continued learning and development\n\n**Equal Opportunity Statement**\n\nURBN is an Equal Opportunities Employer committed to diversity and inclusion. We provide equal employment opportunities regardless of age, sexual orientation, sex, gender reassignment, pregnancy, marital status, religion, race, or disability. We base all our employment decisions on merit, job requirements and business needs.",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Retail, Retail Apparel and Fashion, and Consumer Services",
+   "company_industry": "",
    "key": "urban outfitters europe|marketing measurement effectiveness manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-29",
-   "is_new": true
-  },
-  {
-   "title": "Partnerships Manager",
-   "company": "Fospha",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-11-28",
-   "url": "https://www.linkedin.com/jobs/view/4486995055",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "fospha|partnerships manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-29",
-   "is_new": true
-  },
-  {
-   "title": "Partnerships Manager",
-   "company": "Blenheim Chalcot",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-11-28",
-   "url": "https://www.linkedin.com/jobs/view/4488174853",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "blenheim chalcot|partnerships manager",
    "sources": [
     "linkedin"
    ],
@@ -168,7 +240,7 @@
    "description": "**Overview**\nIntuit's Global Business Solutions Group (GBSG) is dedicated to delivering a portfolio of solutions that help businesses thrive at every stage of growth — from solopreneurs to mid-market — across accounting, payroll, payments, bill pay, and more. Come join the QuickBooks Product Marketing Team in UK as a Principal Product Marketing Manager. You will sit within the International Product Marketing team and translate market, product, and customer insight into durable, multi-year product strategy. This is a strategic leadership role responsible for shaping the go-to-market for our customers and the ideal candidate is a bold strategic thinker who can partner with product, go-to-market, and executive stakeholders to commit to that vision.\n  \n  \n**Responsibilities**\n\n* Partner with product to help set the strategic direction for where QuickBooks Products and Services must go to win with customers, shaping the bets that drive long-term competitive position and growth\n* Sharpen who we win and why: Use market and customer insight to evolve our understanding of the ideal customer, keeping our targeting and value proposition ahead of an evolving market\n* Shape the roadmap at the strategic level: Partner with product leadership to prioritize around the bets that matter most for long-term competitive position\n* Drive cross-functional alignment: Act as the connective tissue between product, sales, and executive stakeholders, ensuring alignment on strategic direction and key decisions\n* Build the business case for the future state: Develop the insight and narrative that supports where our products should go next, and present that point of view to senior audiences\n* Enable the field to sell the vision: Partner with Sales to translate strategy into a compelling narrative, incorporating field feedback into our evolving direction\n\n**Qualifications**\n\n* BA/BS required, MBA preferred, or equivalent work experience\n* 10+ years of experience in product marketing, product strategy, or management consulting, with a demonstrated track record of owning multi-year strategy\n* Proven ability to define and defend long-range strategic bets using market intelligence and customer insight, with the judgment to sequence them pragmatically\n* Experience working with product management teams\n* Demonstrated track record influencing stakeholders across a complex, matrixed organization\n* Exceptional communication and storytelling skills, with comfort presenting at executive business reviews\n* Demonstrated ownership, independent judgment, and comfort operating in ambiguity, with a track record of driving measurable outcomes at the strategy level\n* Fluent in a range of AI tools with demonstrable experience incorporating them into your workflow\n* Familiarity with accounting, payroll or small business software is an advantage\n\nIntuit provides a competitive compensation package with a strong pay for performance rewards approach. This position may be eligible for a cash bonus, equity rewards and benefits, in accordance with our applicable plans and programs (see more about our compensation and benefits at Intuit®: Careers | Benefits). Pay offered is based on factors such as job-related knowledge, skills, experience, and work location. To drive ongoing fair pay for employees, Intuit conducts regular comparisons across categories of ethnicity and gender.",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Software Development",
    "key": "intuit|principal product marketing manager b2b saas",
    "sources": [
     "linkedin"
@@ -186,13 +258,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-11-28",
    "url": "https://www.linkedin.com/jobs/view/4479157892",
-   "description": "**Company Description**\n160over90 is an award-winning global marketing agency which forges stronger human connections and creates shared moments where people feel something real. With over 600 thinkers, doers, and makers across every cultural corner of the world, the agency offers a full-service, channel-agnostic approach and a deep connection to the people, places, and properties that drive the conversation of tomorrow. 160over90 works with leading brands including AB InBev, Coca-Cola, Macy’s, Marriott International, McDonald’s, Verizon and Visa.\n  \n  \n160over90 is part of Publicis Groupe. Follow our story at 160over90.com\n  \n  \n**Overview**\nThe ideal candidate brings strong experience in partnerships, sponsorship activation and property management, with direct professional experience in rugby required. We are looking for someone who understands both the strategic opportunity and operational complexity of a major global sports partnership and can confidently lead workstreams, counsel clients, manage senior stakeholders and connect activity across an integrated global team. Experience working with rugby talent, athletes or ambassadors would be an additional advantage.\n  \n  \n**Responsibilities**\n\n* Serve as a key day-to-day client contact, building relationships and providing proactive, thoughtful partnership counsel.\n* Support the development and delivery of the client's global rugby partnership strategy, ensuring activity aligns with broader brand and business objectives.\n* Manage the day-to-day relationship with the rightsholder and relevant partners, maintaining clear communication, accountability and momentum across workstreams.\n* Develop a strong understanding of the client's contractual rights and assets and help identify opportunities to maximize their strategic and commercial value.\n* Lead ongoing rights and asset management, including usage planning, approvals, tracking and reporting.\n* Support long-range planning and delivery for major rugby tournaments and other partnership moments, working across global, regional and local stakeholders.\n* Help shape activation recommendations that bring the partnership to life across markets and audiences while maintaining consistency with the global strategy.\n* Coordinate planning related to ticketing, hospitality, talent, content, brand integration and other partnership assets in collaboration with specialist agency teams and external partners.\n* Partner closely with regional and market teams to translate global strategy into locally relevant opportunities and programs.\n* Develop client-ready recommendations, presentations, POVs, status materials and recaps that clearly communicate opportunities, decisions and next steps.\n* Manage timelines, deliverables, budgets and workstreams across multiple stakeholders, anticipating issues and identifying solutions before they become barriers.\n* Support approvals and property discussions as needed, working with senior agency leadership and relevant subject-matter experts.\n* Collaborate across 160over90's strategy, creative, experiential, communications, talent and other specialist capabilities to deliver integrated partnership solutions.\n* Maintain an informed perspective on developments across rugby, sports sponsorship and the broader cultural landscape, proactively identifying opportunities relevant to the client and partnership.\n\nSupport tournament-time and on-site partnership management as required, including coordination with the client, rightsholder, agency teams and external partners.\n  \n  \n**Qualifications**\n\n* 6-8 years of relevant experience in sports partnerships, sponsorship consulting, rights management or partnership marketing, ideally within an integrated agency, brand or rightsholder environment.\n* Direct professional experience within rugby is required, along with a strong understanding of the sport, its major properties, stakeholders and global ecosystem.\n* Experience managing major sports partnerships and translating contractual rights into meaningful brand and consumer opportunities.\n* Strong client-management skills with the confidence and judgment to operate as a trusted day-to-day advisor to senior client stakeholders.\n* Experience working directly with rightsholders and navigating complex, multi-stakeholder partnership environments.\n* Strong strategic and commercial acumen, with the ability to connect partnership activity to broader brand and business objectives.\n* Experience supporting major sporting events or tournaments, including planning, rights management, hospitality and/or activation.\n* Excellent written and verbal communication skills, with demonstrated ability to develop clear, compelling client-facing presentations and recommendations.\n* Highly organized and detail-oriented, with the ability to manage multiple workstreams, deadlines and stakeholders simultaneously.\n* Proactive and solutions-oriented, with strong judgment and the ability to anticipate client and partnership needs.\n* Collaborative working style and experience operating across global, regional and local teams and time zones.\n* Ability and willingness to travel internationally, including around major rugby tournaments and partnership activations.\n\n**Additional Information**\nOur Publicis Groupe motto “Viva La Différence” means we’re better together, and we believe that our differences make us stronger. It means we honor and celebrate all identities, across all facets of intersectionality, and it underpins all that we do as an organization. We are focused on fostering belonging and creating equitable & inclusive experiences for all talent.\n  \n  \nIf you require accommodation or assistance with the application or onboarding process specifically, please contact USMTTACompliance@publicis.com.\n  \n  \nAll your information will be kept confidential according to EEO guidelines.\n  \n  \nCompensation Range: USD $ - . This is the pay range the Company believes it will pay for this position at the time of this posting. Co",
+   "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Advertising Services",
+   "company_industry": "",
    "key": "160over90|senior account manager partnerships rugby",
    "sources": [
     "linkedin"
@@ -240,37 +312,13 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Marketing Services, Advertising Services, and Technology, Information and Media",
    "key": "tribal recruitment s leading digital r2r recruiters|senior content strategist",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-22",
-   "is_new": false
-  },
-  {
-   "title": "Content Manager - 12 months FTC",
-   "company": "Schroders",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-11-28",
-   "url": "https://www.linkedin.com/jobs/view/4488185580",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "schroders|content manager 12 months ftc",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-07",
    "is_new": false
   },
   {
@@ -295,30 +343,6 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-08",
-   "is_new": false
-  },
-  {
-   "title": "Global Marketing Manager （Mandarin required)",
-   "company": "LEON CYCLE",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-11-28",
-   "url": "https://www.linkedin.com/jobs/view/4495362612",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Sporting Goods Manufacturing",
-   "key": "leon cycle|global marketing manager mandarin required",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-28",
    "is_new": false
   },
   {
@@ -378,13 +402,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-11-28",
    "url": "https://www.linkedin.com/jobs/view/4460763585",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Software Development",
    "key": "complyadvantage|product marketing lead risk applications",
    "sources": [
     "linkedin"
@@ -408,7 +432,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Technology, Information and Internet",
    "key": "carwow|senior campaign operations manager",
    "sources": [
     "linkedin"
@@ -432,7 +456,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Financial Services",
+   "company_industry": "",
    "key": "7im|senior content engagement manager",
    "sources": [
     "linkedin"
@@ -450,13 +474,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-11-28",
    "url": "https://www.linkedin.com/jobs/view/4487306613",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Financial Services",
    "key": "wise|senior creative strategist",
    "sources": [
     "linkedin"
@@ -474,13 +498,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "Remote",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-11-28",
    "url": "https://www.linkedin.com/jobs/view/4495373706",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Software Development",
    "key": "paired|senior marketing manager for a dtc brand",
    "sources": [
     "linkedin"
@@ -498,7 +522,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-11-28",
    "url": "https://www.linkedin.com/jobs/view/4488416689",
    "description": "",
@@ -535,6 +559,54 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-22",
+   "is_new": false
+  },
+  {
+   "title": "Social Media & Marketing Manager",
+   "company": "Curate Group",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-11-28",
+   "url": "https://www.linkedin.com/jobs/view/4496035166",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "curate|social media marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-28",
+   "is_new": false
+  },
+  {
+   "title": "VodafoneThree - Sustainable Business Manager - Human Rights and Partnerships (12 Months FTC)",
+   "company": "VodafoneThree",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-11-28",
+   "url": "https://www.linkedin.com/jobs/view/4494248778",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "vodafonethree|vodafonethree sustainable business manager human rights and partnerships",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-28",
    "is_new": false
   },
   {
