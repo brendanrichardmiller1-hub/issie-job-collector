@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-29T11:58:51.436853+00:00",
+ "generated_at": "2026-11-29T14:30:11.678879+00:00",
  "window_start": "2026-11-28",
  "counts": {
-  "raw": 911,
-  "after_filters": 49,
-  "new_in_window": 11,
+  "raw": 842,
+  "after_filters": 40,
+  "new_in_window": 6,
   "dropped": {
-   "title": 773,
+   "title": 725,
    "salary": 3,
    "location": 24
   }
@@ -51,56 +51,8 @@
    "description": "**Job Overview**\n\n* Posted on : 11/29/2026\n* Job Location : London\n* Compensation : to £42,500\n* Type : Permanent\n\nApply Now\n  \n  \nDigital Marketing Manager\n  \n  \nThis brand new client are a highly regarded UK-wide digital marketing specialist with a major local and national presence.\n  \n  \nAs a Digital Marketing Manager you will be creating digiital marketing plans and interesting copy for markets across the world.\n  \n  \nYou will utilise your creative writing ability to communicate key messages, develop our client’s brand and it’s message, and engage readers, and you will be responsible for the creation of engaging and relevant content which will drive forward product sales on a global basis.\n  \n  \nAs a Digital Marketing Manager, you will have responsibility for our global digital content and our client’s online presence which will create global exposure and growth for our brand and products.\n  \n  \nYou will be responsible for building brand presence and engagement across all multi-media channels through the creation and distribution of compelling content in all forms of Digital Marketing. Working independently and reporting to the Marketing Director, you will lead overall digital and marketing strategy in areas such as branding, content, copywriting, SEO, email marketing, and PR.\n  \n  \nKey Responsibilities - As our Digital Marketing and Content Manager you duties will include:\n  \n  \n\n* Building and developing the overall communications strategy and setting our digital goals.\n* Once these goals are agreed, create eye-catching marketing and industry relevant content that drives brand awareness across multiple sectors and regions.\n* Develop and enhance our content offering across our company website, whilst also developing our PR exposure.\n* Explore opportunities to grow our presence through broader channels including press, awards, exhibitions, and PR by developing and overseeing multi-channel campaigns across our global reach.\n\n**Skills And Experience**\nTo be successful in your application for this Digital Marketing Manager role you should have experience of building and implementing marketing and communications strategies with an emphasis on digital and content marketing.\n  \n  \n**You Will Also Have The Following**\n\n* Possess core copywriting writing skills with excellent verbal communication skills.\n* Pro-active in your approach to work, with an adaptable mindset as we operate a collaborative environment within our company.\n* A good general understanding of SEO fundamentals.\n* Confidence and self-motivation, with the ability to seek advice if unsure of best practice.\n* The ability to grow and shape your own career through success.\n\nPlease respond with a copy of your CV by applying through the site.\n  \n  \nApply Now",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "E-learning",
+   "company_industry": "",
    "key": "rosslin media|digital marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-29",
-   "is_new": true
-  },
-  {
-   "title": "Expert Opportunity - Global Brand Manager ($70/hr, up to $1,400/week)",
-   "company": "Begun",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-11-29",
-   "url": "https://www.linkedin.com/jobs/view/4453390784",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "begun|expert opportunity global brand manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-29",
-   "is_new": true
-  },
-  {
-   "title": "Expert Opportunity - Senior Manager, Product Marketing ($100/hr, up to $2,000/week)",
-   "company": "Begun",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-11-29",
-   "url": "https://www.linkedin.com/jobs/view/4453378982",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "begun|expert opportunity senior manager product marketing",
    "sources": [
     "linkedin"
    ],
@@ -143,59 +95,11 @@
    "work_pattern": "",
    "contract": "full_time",
    "date_posted": "2026-11-29",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/5982532162?se=rged0ezr8RGgp9ofPpeEiA&utm_medium=api&v=BBF22729BAF2DC6EDB93CF0DB184C037835FE9D8",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/5982532162?se=jBtQ4AHs8RGPKfIUkWfQjg&utm_medium=api&v=BBF22729BAF2DC6EDB93CF0DB184C037835FE9D8",
    "description": "Company: Marsh Description: We are seeking an experienced Risk Passport - Global Content Manager to join our Marsh team. This can be based in either our London, Manchester, Glasgow, Birmingham, Bristol or Norwich Offices. This person will lead Risk Passport content globally. That means setting the editorial direction and producing the content that builds awareness, attracts new members and keeps existing members engaged throughout their membership. Your main audience is owners and decision-make…",
    "key": "marsh mclennan|risk passport global content manager",
    "sources": [
     "adzuna"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-29",
-   "is_new": true
-  },
-  {
-   "title": "Social and Content Manager - Food and Hospitality",
-   "company": "Tribal Recruitment - The UK's Leading Digital & R2R Recruiters",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-11-29",
-   "url": "https://www.linkedin.com/jobs/view/4496076256",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "tribal recruitment s leading digital r2r recruiters|social and content manager food and hospitality",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-29",
-   "is_new": true
-  },
-  {
-   "title": "Content Manager Assessment",
-   "company": "Lorien",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-11-28",
-   "url": "https://www.linkedin.com/jobs/view/4496018990",
-   "description": "Role: Content Manager Assessment\n\nLocation: London E20 1JQ ( hybrid)\n\nType: Permanent\n\nHybrid - 2-3 days a week\n\n**Job Description:**\n\n**Key Responsibilities**\n\n✅ Manage content and digital asset libraries, ensuring secure storage, retrieval, metadata tagging, and version control.\n\n✅ Collaborate with Learning & Assessment Designers, Product Managers, Content Creation teams, and stakeholders to support asset management processes.\n\n✅ Manage procurement, contracts, and supplier relationships for third-party content and assets while ensuring licensing and copyright compliance.\n\n✅ Support internal stakeholders by supplying and managing content assets for multiple business use cases.\n\n✅ Drive best practices in intellectual property management, accessibility, diversity, and inclusion standards.\n\n✅ Develop and embed tools, systems, processes, and training to improve content governance and operational efficiency.\n\n✅ Monitor project schedules, budgets, resource allocation, and stakeholder requests.\n\n**Essential Skills & Experience**\n\n✔ Experience in content and asset management within digital and print product development environments.\n\n✔ Strong stakeholder management and collaboration skills across large, distributed teams.\n\n✔ Experience in English Language Teaching (ELT).\n\n✔ Excellent written and verbal communication skills in English.\n\n✔ Degree or equivalent professional experience",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Education",
-   "key": "lorien|content manager assessment",
-   "sources": [
-    "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-29",
@@ -218,30 +122,6 @@
    "company_size": "",
    "company_industry": "",
    "key": "urban outfitters europe|marketing measurement effectiveness manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-29",
-   "is_new": true
-  },
-  {
-   "title": "Principal Product Marketing Manager - B2B SaaS",
-   "company": "Intuit",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-11-28",
-   "url": "https://www.linkedin.com/jobs/view/4477334970",
-   "description": "**Overview**\nIntuit's Global Business Solutions Group (GBSG) is dedicated to delivering a portfolio of solutions that help businesses thrive at every stage of growth — from solopreneurs to mid-market — across accounting, payroll, payments, bill pay, and more. Come join the QuickBooks Product Marketing Team in UK as a Principal Product Marketing Manager. You will sit within the International Product Marketing team and translate market, product, and customer insight into durable, multi-year product strategy. This is a strategic leadership role responsible for shaping the go-to-market for our customers and the ideal candidate is a bold strategic thinker who can partner with product, go-to-market, and executive stakeholders to commit to that vision.\n  \n  \n**Responsibilities**\n\n* Partner with product to help set the strategic direction for where QuickBooks Products and Services must go to win with customers, shaping the bets that drive long-term competitive position and growth\n* Sharpen who we win and why: Use market and customer insight to evolve our understanding of the ideal customer, keeping our targeting and value proposition ahead of an evolving market\n* Shape the roadmap at the strategic level: Partner with product leadership to prioritize around the bets that matter most for long-term competitive position\n* Drive cross-functional alignment: Act as the connective tissue between product, sales, and executive stakeholders, ensuring alignment on strategic direction and key decisions\n* Build the business case for the future state: Develop the insight and narrative that supports where our products should go next, and present that point of view to senior audiences\n* Enable the field to sell the vision: Partner with Sales to translate strategy into a compelling narrative, incorporating field feedback into our evolving direction\n\n**Qualifications**\n\n* BA/BS required, MBA preferred, or equivalent work experience\n* 10+ years of experience in product marketing, product strategy, or management consulting, with a demonstrated track record of owning multi-year strategy\n* Proven ability to define and defend long-range strategic bets using market intelligence and customer insight, with the judgment to sequence them pragmatically\n* Experience working with product management teams\n* Demonstrated track record influencing stakeholders across a complex, matrixed organization\n* Exceptional communication and storytelling skills, with comfort presenting at executive business reviews\n* Demonstrated ownership, independent judgment, and comfort operating in ambiguity, with a track record of driving measurable outcomes at the strategy level\n* Fluent in a range of AI tools with demonstrable experience incorporating them into your workflow\n* Familiarity with accounting, payroll or small business software is an advantage\n\nIntuit provides a competitive compensation package with a strong pay for performance rewards approach. This position may be eligible for a cash bonus, equity rewards and benefits, in accordance with our applicable plans and programs (see more about our compensation and benefits at Intuit®: Careers | Benefits). Pay offered is based on factors such as job-related knowledge, skills, experience, and work location. To drive ongoing fair pay for employees, Intuit conducts regular comparisons across categories of ethnicity and gender.",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Software Development",
-   "key": "intuit|principal product marketing manager b2b saas",
    "sources": [
     "linkedin"
    ],
@@ -288,7 +168,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Advertising Services and Marketing Services",
    "key": "tribal recruitment s leading digital r2r recruiters|digital marketing manager german speaking",
    "sources": [
     "linkedin"
@@ -336,37 +216,13 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Data Security Software Products",
    "key": "avepoint|customer lifecycle marketing manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-08",
-   "is_new": false
-  },
-  {
-   "title": "Marketing Manager",
-   "company": "nPlan",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-11-28",
-   "url": "https://www.linkedin.com/jobs/view/4472643129",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "nplan|marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-07",
    "is_new": false
   },
   {
@@ -391,30 +247,6 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "title": "Product Marketing Lead - Risk Applications",
-   "company": "ComplyAdvantage",
-   "location": "Greater London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-11-28",
-   "url": "https://www.linkedin.com/jobs/view/4460763585",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Software Development",
-   "key": "complyadvantage|product marketing lead risk applications",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-07",
    "is_new": false
   },
   {
@@ -466,30 +298,6 @@
    "is_new": false
   },
   {
-   "title": "Senior Creative Strategist",
-   "company": "Wise",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-11-28",
-   "url": "https://www.linkedin.com/jobs/view/4487306613",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Financial Services",
-   "key": "wise|senior creative strategist",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
    "title": "Senior Marketing Manager (SEO, GEO & Social) for a DTC brand (US-Based/Remote)",
    "company": "Paired",
    "location": "Greater London, England, UK",
@@ -504,7 +312,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Software Development",
+   "company_industry": "",
    "key": "paired|senior marketing manager for a dtc brand",
    "sources": [
     "linkedin"
@@ -522,7 +330,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-11-28",
    "url": "https://www.linkedin.com/jobs/view/4488416689",
    "description": "",
@@ -552,37 +360,13 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Food and Beverage Manufacturing, Food and Beverage Services, and Wellness and Fitness Services",
    "key": "zombie snacks i b corp|social marketing manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-22",
-   "is_new": false
-  },
-  {
-   "title": "Social Media & Marketing Manager",
-   "company": "Curate Group",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-11-28",
-   "url": "https://www.linkedin.com/jobs/view/4496035166",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "curate|social media marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-28",
    "is_new": false
   },
   {
@@ -594,13 +378,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-11-28",
    "url": "https://www.linkedin.com/jobs/view/4494248778",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Information Services, IT Services and IT Consulting, and Telecommunications",
    "key": "vodafonethree|vodafonethree sustainable business manager human rights and partnerships",
    "sources": [
     "linkedin"
