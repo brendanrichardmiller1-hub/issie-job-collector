@@ -1,28 +1,38 @@
-# Jobs collected 2026-11-30 (26 new)
+# Jobs collected 2026-11-30 (36 new)
 
 - **Audience Marketing Senior Executive** — Cancer Research UK (CRUK) — salary not stated — Stratford, England, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4496344172
+- **Brand Marketing Lead - 12 month FTC** — Flagstone — salary not stated — London, England, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4496371515
 - **Brand Marketing Lead - 12 month FTC** — Flagstone Investment Management — salary not stated — London, ENG, UK — posted 2026-11-30 — indeed — https://uk.indeed.com/viewjob?jk=0b79af496eb95e4b
 - **Campaign Manager** — Digitas UK — salary not stated — London Area, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4496346679
+- **Campaign Manager** — Major Players | B Corp™ — salary not stated — London, England, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4496375100
+- **Campaign Manager - £60,000pa** — Ashdown Group — £55,000–£60,000 — North West London — posted 2026-11-30 — reed — https://www.reed.co.uk/jobs/campaign-manager-60000pa/57624791
+- **Change & Communications Lead** — BSI — salary not stated — London, England, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4496204158
 - **Channel Marketing Manager - UK** — JD.com — salary not stated — London, ENG, UK — posted 2026-11-30 — indeed — https://uk.indeed.com/viewjob?jk=e43f68985bda7ac1
-- **Communications Manager** — The Cotswold Company | B Corp™ — salary not stated — London Area, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4496332973
+- **Communications Manager** — The Cotswold Company | B Corp™ — £60,000 — London Area, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4496332973
 - **Content Marketing Manager, EMEA** — Airwallex — salary not stated — London, England, UK — posted 2026-11-30 — linkedin, indeed — https://www.linkedin.com/jobs/view/4494514904
-- **EMEA Marketing Manager** — Kharon — £75,000–£95,000 — London, England, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4473661785
+- **Digital Marketing Manager** — dSb Recruitment Consultancy Ltd. — salary not stated — London Area, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4494560370
+- **EMEA Marketing Manager** — Kharon — salary not stated — London, England, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4473661785
+- **Events Marketing Manager – Global B2B Events - CONTRACT** — Marketing Talent | Publishing, Events & Tech Recruitment — salary not stated — London Area, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4491577748
 - **Field Marketing Manager** — Kaltura — salary not stated — Greater London, England, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4496329387
-- **Global Brand Manager - 12 month FTC** — Civica — salary not stated — London, ENG, UK — posted 2026-11-30 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=1ef5158d9732a587
-- **Group Marketing Executive** — North Arch Bathrooms & Kitchens — salary not stated — Greater London, England, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4495206004
-- **Kitchen Manager - Branded Casual Dining Group - London up to 58.8k** — COREcruitment International — £58,800 — Oxford Circus, Central London — posted 2026-11-30 — adzuna — https://www.adzuna.co.uk/jobs/details/5983374542?utm_medium=api
-- **Marketing & Events Manager** — GRO Retail — salary not stated — London Area, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4496354296
-- **Marketing Lead** — Hutch — salary not stated — London, ENG, UK — posted 2026-11-30 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=f981bbcaa77ef9c3
+- **Global Brand Manager - 12 month FTC** — Civica — salary not stated — London, England, UK — posted 2026-11-30 — linkedin, indeed — https://www.linkedin.com/jobs/view/4496347728
+- **Growth Marketing Manager - Leads Segment (Email, Direct Mail, Digital)** — Funding Circle — salary not stated — London, ENG, UK — posted 2026-11-30 — indeed — https://uk.indeed.com/viewjob?jk=08ef87a29a177955
+- **Marketing Lead** — Hutch — salary not stated — London, England, UK — posted 2026-11-30 — linkedin, indeed — https://www.linkedin.com/jobs/view/4496334250
 - **Marketing Lead** — 167 Solutions Ltd — £200–£250 — London — posted 2026-11-30 — reed — https://www.reed.co.uk/jobs/marketing-lead/57623718
 - **Marketing Manager (12 month FTC)** — UK Finance — salary not stated — London Area, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4496344454
 - **Marketing Manager (Content and Community) at VC backed SaaS scaleup (£35-45k)** — Jumpstart — £35,000–£45,000 — London Area, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4496318883
 - **Online Brand Manager - Matrix & Biolage** — L'Oréal — salary not stated — London, England, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4495929716
+- **Partnerships Manager, Climate** — Children's Investment Fund Foundation (CIFF) — salary not stated — London, England, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4495974866
+- **Product Marketing Lead** — Arup — salary not stated — London, England, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4496384066
 - **Product Marketing Lead (all genders)** — deskbird — salary not stated — Greater London, England, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4496338463
-- **Programmatic Account Manager (CTV/Audio) at Full-Funnel Marketing Agency** — Grey Matter Recruitment — salary not stated — London Area, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4494506767
+- **SEO & AI Search Marketing Manager - Turkish Speaking** — Guardian Professional — salary not stated — London Area, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4496339928
+- **Senior Brand Manager - Soups** — Kraft Heinz — salary not stated — London, England, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4495985901
+- **Senior Campaign Manager** — Ashdown Group — £60,000–£70,000 — North West London — posted 2026-11-30 — reed — https://www.reed.co.uk/jobs/senior-campaign-manager/57624807
 - **Senior Campaign Marketing Manager** — VMA Group — salary not stated — London Area, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4494517552
+- **Senior Digital Marketing Executive** — Fladgate LLP — salary not stated — London Area, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4494558407
 - **Senior Global Brand Marketing Manager - Speedo** — Pentland Brands — salary not stated — London Area, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4495984034
 - **Senior Marketing Manager** — Robert Half — £300 — London — posted 2026-11-30 — reed — https://www.reed.co.uk/jobs/senior-marketing-manager/57623798
 - **Senior Partnerships Manager** — Xero — salary not stated — London, ENG, UK — posted 2026-11-30 — indeed — https://uk.indeed.com/viewjob?jk=a77d1a4e0498ded9
 - **Social Media and Creative Content Manager** — Giggling Squid — salary not stated — London, England, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4496348160
+- **Trade Marketing Manager** — dSb Recruitment Consultancy Ltd. — salary not stated — London Area, UK — posted 2026-11-30 — linkedin — https://www.linkedin.com/jobs/view/4494558447
 - **Affiliate & Partnerships Manager – United Kingdom** — Kairos Funded LLC — salary not stated — London, ENG, UK — posted 2026-11-29 — indeed — https://uk.indeed.com/viewjob?jk=a13bb591f7d6d1a1
 - **B2B Content Marketing Manager (French or German Speaking)** — Alternateam Limited — £40,000–£45,000 — London, ENG, UK — posted 2026-11-29 — indeed — https://uk.indeed.com/viewjob?jk=98baa8b58dc4cb33
