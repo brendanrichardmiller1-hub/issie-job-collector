@@ -1,38 +1,17 @@
 {
- "generated_at": "2026-12-03T02:22:10.163325+00:00",
+ "generated_at": "2026-12-03T05:31:41.811412+00:00",
  "window_start": "2026-12-02",
  "counts": {
-  "raw": 1202,
-  "after_filters": 129,
-  "new_in_window": 13,
+  "raw": 1083,
+  "after_filters": 111,
+  "new_in_window": 5,
   "dropped": {
-   "title": 805,
    "salary": 29,
-   "location": 26
+   "title": 760,
+   "location": 27
   }
  },
  "jobs": [
-  {
-   "title": "AI Creative Intelligence Analysts - Northern Europe",
-   "company": "Lifted, an Upwork Company™",
-   "location": "London, UK",
-   "salary_min": 43964.48,
-   "salary_max": 43964.48,
-   "salary_text": "£43,964",
-   "salary_is_estimate": true,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-03",
-   "url": "https://www.adzuna.co.uk/jobs/details/5987056088?utm_medium=api",
-   "description": "Job Description Review video and audio assets to accurately identify and evaluate relevant creative elements. Identify brand and product mentions across both audio and visual content. Annotate calls-to-action, editorial text overlays, and other on-screen text. Evaluate product visibility, human presence, and the positioning of visual elements. Analyze video pacing and other creative characteristics in accordance with defined criteria. Follow detailed system prompts, operational instructions, an…",
-   "key": "lifted an upwork company|ai creative intelligence analysts northern europe",
-   "sources": [
-    "adzuna"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-03",
-   "is_new": true
-  },
   {
    "title": "Communications Lead",
    "company": "UK Government - Department of Health and Social Care",
@@ -52,48 +31,6 @@
    "key": "government department of health and social care|communications lead",
    "sources": [
     "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-03",
-   "is_new": true
-  },
-  {
-   "title": "Customer Marketing Analytics Manager",
-   "company": "AJ Bell",
-   "location": "London, UK",
-   "salary_min": 56826.38,
-   "salary_max": 56826.38,
-   "salary_text": "£56,826",
-   "salary_is_estimate": true,
-   "work_pattern": "",
-   "contract": "full_time",
-   "date_posted": "2026-12-03",
-   "url": "https://www.adzuna.co.uk/jobs/details/5987056187?utm_medium=api",
-   "description": "Job Description Turn insight into better customer experiences. At AJ Bell, we believe investing should feel good. For our customers, that means making investing simpler, more relevant and easier to navigate. Behind those experiences is better understanding of what customers need, what works and where we can improve. As Customer Marketing Analytics Manager, you'll help Customer Marketing make better decisions through robust measurement, experimentation and actionable insight. You'll build the fr…",
-   "key": "aj bell|customer marketing analytics manager",
-   "sources": [
-    "adzuna"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-03",
-   "is_new": true
-  },
-  {
-   "title": "London, Burlington Place - Front of House and Security, Brand Ambassador (STARS)",
-   "company": "Securitas UK",
-   "location": "London, UK",
-   "salary_min": 35014.25,
-   "salary_max": 35014.25,
-   "salary_text": "£35,014",
-   "salary_is_estimate": true,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-03",
-   "url": "https://www.adzuna.co.uk/jobs/details/5987056066?utm_medium=api",
-   "description": "Job Description We have a fantastic and exciting opportunity for an experienced, energetic and tech-savvy Front of House, Brand Ambassador to join our STARS team. Working for one of our high-profile clients in London, W1S 2HX. STARS at Securitas provide a “two roles in one\" service to our clients, their staff, visitors and customers. This is more than a Front of House, reception role. You’ll be the face of the building, setting the tone for every interaction and ensuring a five-star experience …",
-   "key": "securitas|burlington place front of house and security brand ambassador",
-   "sources": [
-    "adzuna"
    ],
    "other_urls": [],
    "first_seen": "2026-12-03",
@@ -132,10 +69,10 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "contract",
+   "contract": "",
    "date_posted": "2026-12-02",
    "url": "https://www.linkedin.com/jobs/view/4486175346",
-   "description": "**Location:**\nMetro Headquarters, Derry Street, HSK, London, W8 5HY\n\n**Position:**\n12-month FTC, Full time/Hybrid – 4 days in office 1-day WFH.\n\n**About Us**\n\nMetro is the UK’s highest-circulation newspaper. Published on weekdays, it is freely distributed in public transport networks and urban hubs across Great Britain. Alongside metro.co.uk, the Metro brand reaches over 5m adults daily and 20m each month.\n\nMetro Competitions is a new online prize-draw business offering customers the chance to win cash, tech, holidays, watches and other high-value prizes from just 10p.\n\nLaunched in partnership with Flutter Entertainment, Metro Competitions combines the strength and reach of the Metro brand with Flutter’s established prize-draw platform, providing a strong foundation for growth in the UK’s rapidly growing £1.4bn prize-draw market.\n\n**About the role**\n\nWe are looking for an ambitious, commercially minded individual to take day-to-day ownership of Metro Competitions and help drive its growth.\n\nWorking closely with teams across Metro and Flutter Entertainment, you'll be responsible for driving the commercial performance of the business, planning and delivering marketing activity, and identifying opportunities to attract and engage customers.\n\nThis is a hands-on role requiring someone who can combine commercial thinking with strong relationship management and the ability to get things done. You'll need to be confident working with people across editorial, commercial, marketing and senior management, able to build relationships, influence decisions and ensure activity gets delivered.\n\nThis is initially a 12-month fixed-term contract with the potential to convert into a permanent position, subject to the ongoing success and scope of the initiative.\n\n**Person Specification**\n\nCommercial Performance and Growth\n\n* Take day-to-day ownership of Metro Competitions, with a focus on driving revenue, customer acquisition and engagement.\n* Monitor and analyse key performance metrics, identifying trends, opportunities and areas for improvement.\n* Work with Flutter to review competition performance, promotional effectiveness and opportunities to optimise the proposition.\n* Develop and maintain commercial performance reports, providing regular updates and recommendations to senior management.\n\nMarketing and Promotion\n\n* Develop and manage the promotional calendar across Metro's digital, print, editorial and social platforms.\n* Work closely with internal teams to identify and deliver opportunities to promote Metro Competitions across the brand’s audience, content and channels.\n* Review campaign performance and use insights to inform future activity.\n\nPartnership and Stakeholder Management\n\n* Act as the primary day-to-day contact for Flutter, building a strong and productive working relationship.\n* Coordinate activity across Metro's editorial, commercial and marketing teams.\n* Build relationships and influence stakeholders to secure support, prioritise activity and ensure campaigns are delivered effectively.\n* Proactively identify and resolve issues, keeping projects on track.\n\nProduct and Prize Development\n\n* Work with Flutter to develop and launch Metro-exclusive competitions and compelling prizes.\n* Identify prize opportunities, promotional themes and partnerships that resonate with Metro's audience.\n* Monitor competitor activity and market trends, helping ensure the business remains relevant and competitive.\n* Contribute to improvements in the customer experience, website presentation and overall proposition.\n\n**Person Specification**\n\n* Experience in a commercially focused marketing, ecommerce, digital media or consumer-facing role.\n* Strong commercial awareness, with the ability to understand performance data, identify opportunities and make practical recommendations.\n* Excellent interpersonal and stakeholder management skills, with the confidence to engage and influence colleagues at all levels.\n* A proactive, resourceful and hands-on approach, with the ability to take ownership and deliver results.\n* Experience developing and executing integrated marketing campaigns across multiple channels.\n* Strong organisational and project management skills, with the ability to manage competing priorities and deadlines.\n* Comfortable working with external partners and cross-functional teams.\n* Good analytical skills, including proficiency with Excel.\n* Experience in prize draws, competitions, gaming, ecommerce or digital consumer businesses would be advantageous but is not essential.\n\n**Our Commitment**\n\nWe are committed to increasing diversity and maintaining an inclusive workplace culture. We welcome applications from all qualified candidates regardless of their ethnicity, race, gender, religious beliefs, sexual orientation, age, marital status, or disability.\n\nWe are Disability Confident Committed. Please let us know if you require any recruitment documentation in other formats or if you require reasonable adjustments to be made during the recruitment process. Please be assured that any such information will be held separately to your recruitment application and will not be considered as part of the selection process.",
+   "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
@@ -148,118 +85,22 @@
    "is_new": true
   },
   {
-   "title": "European Brand Business Development Manager",
-   "company": "TRP Recruitment ltd",
-   "location": "London, England, UK",
-   "salary_min": 75000.0,
-   "salary_max": 80000.0,
-   "salary_text": "£75,000–£80,000",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4495171657",
-   "description": "We are seeking an experienced and highly connected European Branded Business Development Manager to join a fast-growing women's fashion company. This role requires a dynamic individual with a proven track record in driving sales growth and securing new business opportunities, both in the UK and international markets. A strong existing network of UK and international buyers, wholesalers, and distributors is a must.\n\nOur client is known for their trend led collections, exceptional product quality, and competitive pricing. As they embark on the next phase of their expansion, they are looking for a strategic branded sales leader to launch a new brand and unlock new wholesale opportunities worldwide.\n\nThis is a fantastic opportunity for a commercially minded sales professional to join an established organisation poised for further success on a global scale.\n\n**Key Responsibilities**\n\n  \n* Define the brand's commercial positioning, including the target customer, competitor set, price positioning and what will make the brand attractive to customers.\n* Build the launch plan, identifying priority UK and international markets, target international buyers, wholesalers, and distributors.\n* Shape the launch collection with Design and Product, using feedback and market insight to guide range architecture, key styles, price points and margins.\n* Own the wholesale commercial plan, setting sales and margin targets, forecasting orders and agreeing trading terms with retail partners, agents and distributors.\n* Identify and secure new wholesale accounts with leading retailers, within the UK and internationally\n* Appoint and manage distributors and agents across domestic and international territories.\n* Oversee key accounts from initial engagement through to successful on-boarding and long-term relationship management.\n* Proactively drive sales performance and contribute to the strategic growth of the business.\n* Represent the brand at major UK and international trade shows, enhancing visibility and expanding market reach.\n* Lead Strategy across business development and sales strategy.\n* Strong range building and product development skills.\n\n  \n\n**Person Specification**\n\n  \n* Experience working with Design and Product teams to turn buyer feedback and market insight into commercially viable ranges.\n* Strong understanding of wholesale pricing, margins, sales forecasting and trading terms, with experience owning sales targets.\n* Experience appointing and managing agents or distributors, with the ability to assess which route to market is right for each territory.\n\n  \n\n  \n* Proven experience in a branded sales role within women's fashion is essential.\n* Strong existing network of UK and international buyers, wholesalers, and distributors.\n* Demonstrated ability to build and sustain commercial relationships that drive revenue growth.\n* Results-oriented with a strong entrepreneurial mindset and passion for the fashion industry.\n* Exceptional communication, negotiation, and presentation skills.\n* Strong commercial eye.",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Retail Apparel and Fashion",
-   "key": "trp recruitment|european brand business development manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-03",
-   "is_new": true
-  },
-  {
-   "title": "Integrated Marketing Manager - Global Tech",
-   "company": "Principle",
-   "location": "London, England, UK",
-   "salary_min": 100000.0,
-   "salary_max": 100000.0,
-   "salary_text": "£100,000",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "contract",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4497676035",
-   "description": "**Integrated Marketing Manager | London**\n\nLead integrated marketing campaigns from initial strategy through to delivery and measurement. This London opportunity is suited to a marketing specialist who enjoys bringing creative ideas, data and people together to deliver projects at scale.\n\n* **Contract:**\n  To start in January and run until 20th December 2027\n* **Pay:**\n  £100,000 pa\n* **Location:**\n  London, UK - Hybrid\n\nWorking as an individual contributor, you'll lead marketing projects and programmes across media, social and events. You'll partner with internal teams, agencies and suppliers to build awareness, engage audiences and understand what makes campaigns effective.\n\n**What you'll do**\n\n* Develop promotion plans with growth, content and design teams, covering activity before, during and after each project.\n* Shape marketing strategies and content across social, on-network and off-network media channels.\n* Use audience data and campaign insights to identify opportunities and inform decisions.\n* Work with marketing stakeholders on project objectives, sponsorships and virtual or physical experiences.\n* Coordinate media agencies and global teams to deliver high-quality, brand-aligned campaigns.\n* Track campaign performance and ROI against agreed measures, which may include pipeline, revenue and marketing-qualified leads.\n* Support social content, social selling and employee or leadership activation.\n* Build relationships with venues, suppliers and agencies, including negotiating and coordinating event delivery.\n\n**What you'll bring**\n\n* Experience leading marketing campaigns or projects from planning through to delivery.\n* Knowledge of media placement, social media and digital marketing.\n* Strong stakeholder engagement and communication skills, with experience coordinating agencies or external partners.\n* Confidence analysing data, developing audience insights and reporting on campaign results.\n* Relevant proficiency across areas such as event management, influencer marketing, SEO, growth marketing and negotiation.\n* Creativity, adaptability and the ability to manage competing priorities.\n\n**Interested in hearing more?**\nApply with your CV, or reach out for a chat",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Technology, Information and Internet",
-   "key": "principle|integrated marketing manager global tech",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-03",
-   "is_new": true
-  },
-  {
-   "title": "Marketing Lead",
-   "company": "Armstrong Lloyd - Marketing & Sales Recruitment",
-   "location": "London Area, UK",
-   "salary_min": 120000.0,
-   "salary_max": 150000.0,
-   "salary_text": "£120,000–£150,000",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4496929799",
-   "description": "My client is an established, profitable and growing B2B SaaS business whose enterprise platform is trusted by some of the world’s largest industrial organisations.\n\nThey are looking for a Head of Marketing to lead the function, reporting directly to the CEO. This is a hands-on, player-coach role for a commercially minded leader who can sharpen the market narrative, build product marketing and account-based marketing, and work hand in hand with sales to win and grow major enterprise accounts.\n\nIt is a rare chance to shape how the market sees a business with strong technology, real momentum and full backing from the leadership team.\n\n**Location:**\nLondon, hybrid, with some international travel\n\n**AS HEAD OF MARKETING YOUR RESPONSIBILITIES WILL INCLUDE:**\n\n* Owning the marketing strategy and leading, coaching and developing an established marketing team\n* Developing sharp, differentiated positioning and messaging that translates complex technology into clear business value for technical buyers and the C-suite\n* Building out product marketing, including value propositions, competitive positioning and customer evidence\n* Designing and leading account-based marketing across a defined set of high-value enterprise accounts, mapping and engaging full buying committees\n* Partnering closely with sales leaders on account plans, pipeline progression and conversion through long, complex sales cycles\n* Creating business cases, ROI tools and sales content that help buyers justify investment internally\n* Driving expansion, cross-sell and upsell programmes within existing customers\n* Directing budget to the highest-impact programmes and reporting marketing’s contribution to pipeline and revenue\n\n**THE IDEAL HEAD OF MARKETING WILL HAVE:**\n\n* Proven marketing leadership experience in B2B enterprise SaaS\n* **Experience working SaaS in the manufacturing or industrial space for large complex sales cycles (essential)**\n* A proven track record of building and running ABM programmes that engage enterprise buying committees and accelerate pipeline\n* Strong product positioning and product marketing experience, with clear examples of differentiated messaging you have built\n* A track record of partnering closely with sales teams on pipeline and revenue, not just MQLs\n* Experience of value-based marketing, such as business cases, ROI tools and customer proof points\n* Experience leading a full marketing function, ideally covering demand generation, events and digital as well as product marketing\n* A hands-on, player-coach style, comfortable moving between strategy and execution in a fast-moving business\n* Desirable: experience shaping AI or digital transformation narratives, and running international go-to-market\n\n**WHY JOIN THIS BUSINESS AS THEIR HEAD OF MARKETING?**\n\n* Report directly to the CEO, with a real seat at the leadership table\n* Shape the market narrative for a business with strong technology and a loyal enterprise customer base\n* Build product marketing and ABM capability and see the direct impact on pipeline, win rates and revenue\n* A profitable, growing business with momentum and a leadership team that values marketing\n* London-based hybrid working\n* Attractive package offered for the successful candidate\n\nAll applications are reviewed by a human, not an AI bot.\n\n*Armstrong Lloyd is a marketing specialist recruitment services provider. We specialise in the B2B SaaS space and have a variety of similar jobs available. We offer a personal service that will give you the best possible outcome in the recruitment process.*",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Staffing and Recruiting",
-   "key": "armstrong lloyd marketing sales recruitment|marketing lead",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-03",
-   "is_new": true
-  },
-  {
-   "title": "Scientific Marketing Manager, Advanced Therapies (SRS, RapidArc Dynamic (RAD), and Motion Management)- Remote",
-   "company": "Siemens Healthineers",
-   "location": "London, England, UK",
+   "title": "SEO & GEO Marketing Specialist - £450pd",
+   "company": "EF Recruitment",
+   "location": "City Of London, England, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
    "salary_is_estimate": false,
-   "work_pattern": "Remote",
-   "contract": "fulltime",
+   "work_pattern": "",
+   "contract": "",
    "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4495430621",
-   "description": "Join us in pioneering breakthroughs in healthcare. For everyone. Everywhere. Sustainably.\n  \n  \nOur inspiring and caring environment forms a global community that celebrates diversity and individuality. We encourage you to step beyond your comfort zone, offering resources and flexibility to foster your professional and personal growth, all while valuing your unique contributions.\n  \n  \nShape the Future of Precision Cancer Care\n  \n  \nAt Siemens Healthineers, we pioneer breakthroughs in healthcare. This strategic marketing role will lead scientific marketing, evidence translation, and market development activities supporting SRS, RapidArc Dynamic (RAD), and Motion Management solutions across the Radiation Oncology portfolio.\n  \n  \nPosition Summary\n  \n  \nThis highly visible global role sits at the intersection of clinical science, marketing, and product strategy. Working with Product Marketing, Product Management, Medical Affairs, Clinical Evidence, Sales, and key opinion leaders, the Scientific Marketing Manager will translate emerging evidence into compelling value propositions and resources that accelerate clinical adoption of Stereotactic Radiosurgery (SRS), RapidArc Dynamic (RAD), and Motion Management.\n  \n  \nKey Responsibilities\n  \n  \n\n* Develop and execute quarterly and annual scientific marketing plans aligned with business objectives for Stereotactic Radiosurgery (SRS), RapidArc Dynamic (RAD), and Motion Management.\n* Create evidence-based value propositions, messaging frameworks, and differentiated marketing claims.\n* Partner with Medical Affairs and Clinical Evidence teams to establish evidence-generation priorities.\n* Translate scientific publications, clinical studies, and real-world evidence into customer-facing narratives to demonstrate clinical value.\n* Build relationships with key opinion leaders, researchers, and leading cancer centers globally.\n* Identify adoption barriers and develop programs to accelerate utilization of advanced treatment techniques.\n* Support product launches and market development initiatives.\n* Define and track adoption, engagement, and campaign metrics to measure impact.\n\nIdeal Candidate Profile\n  \n  \nA Strategic, Scientifically Grounded Marketer Who Bridges Clinical Innovation And Real-world Adoption, Engaging Clinicians, Researchers, And Business Stakeholders With Credible, Evidence-based Messaging That Demonstrates Clinical Value. The Ideal Candidate Brings\n  \n  \n\n* Subject matter expertise in radiation oncology\n* Strong scientific storytelling and communication skills\n* Experience influencing cross-functional, global teams\n* Ability to turn technical findings into clear clinical and business value\n\n**Required Qualifications**\n\n* Bachelor’s degree in Medical Physics, Medical Dosimetry, Radiation Oncology, Life Sciences, Biomedical Sciences, Engineering, or related scientific field.\n* 5+ years of experience in radiation oncology, scientific marketing, product management, medical affairs, or market development.\n* Strong understanding of treatment planning, stereotactic radiosurgery/therapy, SGRT, functional radiation therapy, and advanced radiation treatment workflows\n* Experience translating and presenting clinical evidence to healthcare professionals and executive stakeholders.\n\n**Preferred Qualifications**\n\n* MS or PhD in Medical Physics or related field.\n* Clinical credentials such as DABR, CMD, RTT, or equivalent.\n* Hands on experience with stereotactic radiosurgery/therapy, SGRT and/or advanced technologies.\n* Established network within radiation oncology.\n\nWhy Join Siemens Healthineers\n  \n  \n\n* Work on technologies shaping the future of cancer care.\n* Global collaboration with clinical and commercial experts.\n* Opportunity to directly impact patient outcomes worldwide.\n* Career growth within an innovative healthcare leader.\n\n#LS-OS1\n  \n  \n**Who we are**\n: We are a team of more than 72,000 highly dedicated Healthineers in more than 70 countries. As a leader in medical technology, we constantly push the boundaries to create better outcomes and experiences for patients, no matter where they live or what health issues they are facing. Our portfolio is crucial for clinical decision-making and treatment pathways.\n  \n  \n**How we work:**\nWhen you join Siemens Healthineers, you become one in a global team of scientists, clinicians, developers, researchers, professionals, and skilled specialists, who believe in each individual’s potential to contribute with diverse ideas. We are from different backgrounds, cultures, religions, political and/or sexual orientations, and work together, to fight the world’s most threatening diseases and enable access to care, united by one purpose: to pioneer breakthroughs in healthcare. For everyone. Everywhere. Sustainably.\n  \n  \nTo find out more about Siemens Healthineers businesses, please visit our company page here.\n  \n  \n**The Base Pay Range For This Position Is**\n$115,740 - $159,137\n  \n  \nFactors which may affect starting pay within this range may include geography/market, skills, education, experience, and other qualifications of the successful candidate.\n  \n  \nIf this is a commission eligible position the commission eligibility will be in accordance with the terms of the Company's plan. Commissions are based on individual performance and/or company performance.\n  \n  \nThe Company offers the following benefits for this position, subject to applicable eligibility requirements: medical insurance, dental insurance, vision insurance, 401(k) retirement plan. life insurance, long-term and short-term disability insurance, paid parking/public transportation, paid time off, paid sick and safe time.\n  \n  \n**Equal Employment Opportunity Statement:**\nSiemens Healthineers is an Equal Opportunity and Affirmative Action Employer encouraging diversity in the workplace. All qualified applicants will receive consideration for employment without regard to their race, color, creed, religion, national origin, citizenship status, ances",
+   "url": "https://www.linkedin.com/jobs/view/4497670198",
+   "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Hospitals and Health Care",
-   "key": "siemens healthineers|scientific marketing manager advanced therapies and motion management",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-03",
-   "is_new": true
-  },
-  {
-   "title": "Scientific Marketing Manager, NeoArc (Adaptive and DMAT)-Remote",
-   "company": "Siemens Healthineers",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "Remote",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4495428750",
-   "description": "Join us in pioneering breakthroughs in healthcare. For everyone. Everywhere. Sustainably.\n  \n  \nOur inspiring and caring environment forms a global community that celebrates diversity and individuality. We encourage you to step beyond your comfort zone, offering resources and flexibility to foster your professional and personal growth, all while valuing your unique contributions.\n  \n  \nShape the Future of Radiation Oncology\n  \n  \nAt Siemens Healthineers, we are pioneering innovations that help clinicians deliver more precise, personalized cancer treatments. We are seeking an experienced Scientific Marketing Manager to lead scientific marketing and market development initiatives supporting Adaptive Radiotherapy (ART) and Dynamic Modulated Arc Therapy (DMAT).\n  \n  \nPosition Summary\n  \n  \nThis highly visible global role sits at the intersection of clinical science, marketing, and product strategy. Working with Product Marketing, Product Management, Medical Affairs, Clinical Evidence, Sales, and key opinion leaders, the Scientific Marketing Manager will translate emerging evidence into compelling value propositions and resources that accelerate clinical adoption of Adaptive Radiotherapy and Dynamic Modulated Arc Therapy (DMAT).\n  \n  \nKey Responsibilities\n  \n  \n\n* Develop and execute global and quarterly scientific marketing plans for Adaptive Radiotherapy and DMAT.\n* Create evidence-based value propositions, messaging frameworks, and differentiated marketing claims.\n* Collaborate with Product Management, Medical Affairs, and Clinical Evidence teams to shape evidence roadmaps and establish evidence generation priorities.\n* Translate scientific publications, clinical studies, and real-world evidence into customer-facing narratives to demonstrate clinical value.\n* Build relationships with key opinion leaders, researchers, and leading cancer centers globally\n* Identify adoption barriers and develop programs to accelerate utilization of advanced treatment techniques.\n* Support product launches and market development initiatives.\n* Define and track adoption, engagement, and campaign metrics to measure impact.\n\n**Required Qualifications**\n\n* Bachelor’s degree in Medical Physics, Medical Dosimetry, Radiation Oncology, Life Sciences, Biomedical Sciences, Engineering, or related scientific field.\n* 5+ years of experience in radiation oncology, scientific marketing, product management, medical affairs, or market development.\n* Strong understanding of radiation therapy planning, adaptive treatment workflows, and emerging technologies.\n* Experience translating and presenting clinical evidence to healthcare professionals and executive stakeholders.\n* clinical evidence into customer-facing communications.\n* Excellent communication, presentation, and cross-functional leadership skills.\n* Ability to travel domestically and internationally as required.\n\n**Preferred Qualifications**\n\n* MS or PhD in Medical Physics or related field.\n* Clinical credentials such as DABR, CMD, RTT, or equivalent.\n* Hands on experience with adaptive and/or advanced technologies\n* Experience supporting new technology introduction and clinical validation.\n* Established network within radiation oncology.\n\nIdeal Candidate Profile\n  \n  \nA Strategic, Scientifically Grounded Marketer Who Bridges Clinical Innovation And Real-world Adoption, Engaging Clinicians, Researchers, And Business Stakeholders With Credible, Evidence-based Messaging That Demonstrates Clinical Value. The Ideal Candidate Brings\n  \n  \n\n* Subject matter expertise in radiation oncology\n* Strong scientific storytelling and communication skills\n* Experience influencing cross-functional, global teams\n* Ability to turn technical findings into clear clinical and business value\n\nWhy Join Siemens Healthineers?\n  \n  \nYou will help shape the future of precision radiation therapy, work alongside industry leaders, and contribute to innovations that improve outcomes for cancer patients worldwide.\n  \n  \n#LS-OS1\n  \n  \n**Who we are**\n: We are a team of more than 72,000 highly dedicated Healthineers in more than 70 countries. As a leader in medical technology, we constantly push the boundaries to create better outcomes and experiences for patients, no matter where they live or what health issues they are facing. Our portfolio is crucial for clinical decision-making and treatment pathways.\n  \n  \n**How we work:**\nWhen you join Siemens Healthineers, you become one in a global team of scientists, clinicians, developers, researchers, professionals, and skilled specialists, who believe in each individual’s potential to contribute with diverse ideas. We are from different backgrounds, cultures, religions, political and/or sexual orientations, and work together, to fight the world’s most threatening diseases and enable access to care, united by one purpose: to pioneer breakthroughs in healthcare. For everyone. Everywhere. Sustainably.\n  \n  \nTo find out more about Siemens Healthineers businesses, please visit our company page here.\n  \n  \n**The Base Pay Range For This Position Is**\n$138,900 - $190,982\n  \n  \nFactors which may affect starting pay within this range may include geography/market, skills, education, experience, and other qualifications of the successful candidate.\n  \n  \nIf this is a commission eligible position the commission eligibility will be in accordance with the terms of the Company's plan. Commissions are based on individual performance and/or company performance.\n  \n  \nThe Company offers the following benefits for this position, subject to applicable eligibility requirements: medical insurance, dental insurance, vision insurance, 401(k) retirement plan. life insurance, long-term and short-term disability insurance, paid parking/public transportation, paid time off, paid sick and safe time.\n  \n  \n**Equal Employment Opportunity Statement:**\nSiemens Healthineers is an Equal Opportunity and Affirmative Action Employer encouraging diversity in the workplace. All qualified applicants ",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Hospitals and Health Care",
-   "key": "siemens healthineers|scientific marketing manager neoarc",
+   "company_industry": "",
+   "key": "ef recruitment|seo geo marketing specialist 450pd",
    "sources": [
     "linkedin"
    ],
@@ -286,30 +127,6 @@
    "key": "adidas|senior manager brand activation amazon",
    "sources": [
     "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-03",
-   "is_new": true
-  },
-  {
-   "title": "Sr. Marketing Manager, Amazon Leo",
-   "company": "Amazon",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4497264204",
-   "description": "**Description**\nAmazon Leo is seeking a Senior Marketing Operations Manager to lead Campaign Operations in Europe and Rest of World (RoW). You will own the campaign-delivery stage from an approved media or channel plan through launch and post-launch verification. You will directly program-manage active campaigns through this stage while establishing the standards and tools used across the portfolio.\n  \n  \nYou will partner with cross functional teams to develop the end-to-end campaign delivery process. You will coordinate Media, Creative, and owned and earned channel teams to deliver campaigns on time and to a consistent standard. You will confirm that each team has the assets, information, approvals, and support needed to complete its work and resolve or escalate gaps before they affect launch.\n  \n  \nYou will understand at a high level how major marketing channels operate and what each requires to launch. You do not need to be a specialist in every platform, but you must be able to identify missing inputs, dependencies, approvals, and execution risks and direct them to the right owner.\n  \n  \nKey job responsibilities\n  \n  \n\n* Own and continuously improve the campaign-delivery stage from approved media or channel plan through launch and post-launch verification.\n* Set the campaign record, integrated workback, gate standards, approval routes, independent-QA mechanism, operational-release criteria, escalation paths, and closure requirements.\n* Program-manage active campaigns by maintaining the launch workback and status, coordinating owners, running readiness reviews, resolving dependencies, and escalating risks.\n* Define what constitutes a complete media plan, creative package, channel specification, destination, measurement setup, and execution handoff. Return incomplete inputs and escalate missed commitments.\n* Own common campaign taxonomy, naming, tagged URL, identifier, documentation, and QA standards across channels and regions.\n* Provide channel-informed guidance on feasibility, lead times, asset and information requirements, sequencing, QA needs, and launch risk.\n* Govern agency and internal execution-owner performance through service-level agreements (SLAs), quality reviews, issue tracking, and corrective actions.\n* Own delivery-workflow requirements, control logic, prioritization, acceptance criteria, user acceptance testing, and adoption. Build low-risk operational prototypes and partner with MarTech on secure, supported production implementation and integrations.\n* Establish the operating metrics, capacity model, regional coverage, and automation roadmap needed to support global campaign volume.\n\nA day in the life\n  \n  \nMost days begin with a review of campaigns, launch dates, and risks across your portfolio. You meet with media, creative, channel, agency, and measurement teams to confirm that plans, assets, approvals, tracking, and quality checks are ready. Your day may involve updating workbacks, resolving dependencies, returning incomplete inputs, and escalating decisions that could delay launch. You also partner with MarTech and channel teams to design and build the workflows, validation rules, reporting, and automation that support campaign operations. After launch, you verify execution, record issues, review agency performance, and use the results to reduce defects and cycle time.\n  \n  \nThis position may require access to information, technology, or hardware that is subject to export control laws and regulations, including the Export Administration Regulations (EAR) and the International Traffic in Arms Regulations (ITAR). Employment in this position is contingent upon obtaining any required export licenses or other approvals from the United States government. As such, the successful candidate must be eligible to obtain any necessary export licenses or approvals based on their nationality, citizenship, and any other factors considered by the applicable export control regulations.\n  \n  \n**Basic Qualifications**\n\n* Experience driving direction and alignment with large cross-functional teams and agency partners\n* Experience developing and executing campaigns across a multitude of timezones and languages\n* Experience using data and metrics to measure impact and determine improvements\n* Experience in building, executing and scaling cross functional marketing programs\n* Experience in marketing\n* Experience presenting metrics and progress to goal to senior leadership\n\n**Preferred Qualifications**\n\n* Experience in developing and managing acquisition marketing or channel programs\n* Experience designing and executing joint marketing plans with strategic alliance partners with global footprint\n\nAmazon is an equal opportunities employer. We believe passionately that employing a diverse workforce is central to our success. We make recruiting decisions based on your experience and skills. We value your passion to discover, invent, simplify and build. Protecting your privacy and the security of your data is a longstanding top priority for Amazon. Please consult our Privacy Notice (https://www.amazon.jobs/en/privacy\\_page) to know more about how we collect, use and transfer the personal data of our candidates.\n  \n  \nAmazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.\n  \n  \nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.\n  \n  \n  \n**Company**\n- Amazon Kuiper Services Europe SARL, UK Branch\n  \n  \nJob ID: A10617111",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Software Development",
-   "key": "amazon|sr marketing manager amazon leo",
-   "sources": [
-    "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-03",
@@ -382,30 +199,6 @@
    "key": "hh global|account manager req 13187",
    "sources": [
     "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-02",
-   "is_new": false
-  },
-  {
-   "title": "Account Manager – F1 & Motorsport Communications",
-   "company": "Right Formula",
-   "location": "Wimbledon, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4497640151",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "right formula|account manager f1 motorsport communications",
-   "sources": [
-    "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-02",
@@ -498,7 +291,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Staffing and Recruiting",
+   "company_industry": "",
    "key": "james patrick|crm lifecycle marketing manager",
    "sources": [
     "linkedin"
@@ -510,26 +303,26 @@
   {
    "title": "Campaign Implementation Manager - 12 months Fixed Term Contract",
    "company": "DS Smith",
-   "location": "London, England, UK",
+   "location": "London, ENG, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "Remote",
-   "contract": "contract",
+   "contract": "fulltime",
    "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4496968419",
+   "url": "https://uk.indeed.com/viewjob?jk=aefcef8bc50d7774",
    "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Manufacturing",
+   "apply_url": "https://dssmith.wd3.myworkdayjobs.com/en-US/careers/job/London/Campaign-Implementation-Manager---12-months-Fixed-Term-Contract_R-15023-2",
+   "company_size": "Decline to state",
+   "company_industry": "",
    "key": "ds smith|campaign implementation manager 12 months fixed term contract",
    "sources": [
-    "linkedin",
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "other_urls": [
-    "https://uk.indeed.com/viewjob?jk=aefcef8bc50d7774"
+    "https://www.linkedin.com/jobs/view/4496968419"
    ],
    "first_seen": "2026-12-02",
    "is_new": false
@@ -543,13 +336,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-02",
    "url": "https://www.linkedin.com/jobs/view/4497631175",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Entertainment Providers and Advertising Services",
+   "company_industry": "",
    "key": "justwatch|campaign manager au nz",
    "sources": [
     "linkedin"
@@ -573,7 +366,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Marketing Services",
+   "company_industry": "",
    "key": "clarion events|campaign marketing manager",
    "sources": [
     "linkedin"
@@ -584,8 +377,8 @@
   },
   {
    "title": "Clinical Marketing Manager Cardiac (m/f/d)",
-   "company": "Intuitive",
-   "location": "London, England, UK",
+   "company": "Intuitive (Intuitive Surgical)",
+   "location": "London, ENG, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -593,26 +386,26 @@
    "work_pattern": "Remote",
    "contract": "fulltime",
    "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4497810688",
+   "url": "https://uk.indeed.com/viewjob?jk=d08edfd5e7640b56",
    "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Medical Equipment Manufacturing",
+   "apply_url": "https://careers.intuitive.com/en/jobs/744000164791140/REF25234G/clinical-marketing-manager-cardiac-mfd/",
+   "company_size": "Decline to state",
+   "company_industry": "",
    "key": "intuitive|clinical marketing manager cardiac",
    "sources": [
-    "linkedin",
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "other_urls": [
-    "https://uk.indeed.com/viewjob?jk=d08edfd5e7640b56"
+    "https://www.linkedin.com/jobs/view/4497810688"
    ],
    "first_seen": "2026-12-02",
    "is_new": false
   },
   {
-   "title": "Commercial Marketing Executive",
-   "company": "Bauer Media Group",
-   "location": "London, ENG, UK",
+   "title": "Communications Manager",
+   "company": "Haymarket Media Group",
+   "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -620,36 +413,12 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-02",
-   "url": "https://uk.indeed.com/viewjob?jk=0b06e9d0d12c7557",
-   "description": "",
-   "apply_url": "https://jobs.bauermedia.com/job/London-Commercial-Marketing-Executive-NW1-2PL/1379270755/",
-   "company_size": "1,001 to 5,000",
-   "company_industry": "",
-   "key": "bauer media|commercial marketing executive",
-   "sources": [
-    "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-02",
-   "is_new": false
-  },
-  {
-   "title": "Communications Lead",
-   "company": "Department of Health and Social Care",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4496924991",
+   "url": "https://www.linkedin.com/jobs/view/4495194946",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Government Relations Services",
-   "key": "department of health and social care|communications lead",
+   "company_industry": "",
+   "key": "haymarket media|communications manager",
    "sources": [
     "linkedin"
    ],
@@ -682,21 +451,45 @@
    "is_new": false
   },
   {
+   "title": "Content Lead",
+   "company": "Dex",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-02",
+   "url": "https://www.linkedin.com/jobs/view/4497605814",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "dex|content lead",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-02",
+   "is_new": false
+  },
+  {
    "title": "Content Marketing Manager at Fintech startups (£50-65k)",
    "company": "Jumpstart",
    "location": "London Area, UK",
-   "salary_min": 50000.0,
-   "salary_max": 65000.0,
-   "salary_text": "£50,000–£65,000",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-02",
    "url": "https://www.linkedin.com/jobs/view/4497650195",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Technology, Information and Internet and Consumer Services",
+   "company_industry": "",
    "key": "jumpstart|content marketing manager at fintech startups",
    "sources": [
     "linkedin"
@@ -709,18 +502,18 @@
    "title": "Content Marketing Manager at VC backed Health & Wellness startups (£50-65k)",
    "company": "Jumpstart",
    "location": "London Area, UK",
-   "salary_min": 50000.0,
-   "salary_max": 65000.0,
-   "salary_text": "£50,000–£65,000",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-02",
    "url": "https://www.linkedin.com/jobs/view/4497638761",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Technology, Information and Internet and Consumer Services",
+   "company_industry": "",
    "key": "jumpstart|content marketing manager at vc backed health wellness startups",
    "sources": [
     "linkedin"
@@ -802,54 +595,6 @@
    "is_new": false
   },
   {
-   "title": "Customer Experience & Communications Manager",
-   "company": "Policy Expert",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4497685448",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Insurance",
-   "key": "policy expert|customer experience communications manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-13",
-   "is_new": false
-  },
-  {
-   "title": "Customer Marketing Manager",
-   "company": "Vinarchy",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4488689227",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Beverage Manufacturing",
-   "key": "vinarchy|customer marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-12",
-   "is_new": false
-  },
-  {
    "title": "Customer Marketing Manager",
    "company": "gravitee.io",
    "location": "London, ENG, UK",
@@ -912,63 +657,12 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Marketing Services, Construction, and Real Estate",
+   "company_industry": "",
    "key": "adair|digital marketing business development manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-02",
-   "is_new": false
-  },
-  {
-   "title": "Digital Marketing Manager",
-   "company": "Quintessentially",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4497638447",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Hospitality",
-   "key": "quintessentially|digital marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-14",
-   "is_new": false
-  },
-  {
-   "title": "Digital Marketing Manager",
-   "company": "QA Higher Education",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4497641981",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Higher Education",
-   "key": "qa higher education|digital marketing manager",
-   "sources": [
-    "linkedin",
-    "indeed"
-   ],
-   "other_urls": [
-    "https://uk.indeed.com/viewjob?jk=4e5a1b1a2045913f"
-   ],
    "first_seen": "2026-12-02",
    "is_new": false
   },
@@ -997,27 +691,54 @@
    "is_new": false
   },
   {
-   "title": "Digital Marketing Manager - FTC Contract",
-   "company": "Penningtons Manches LLP",
+   "title": "Digital Marketing Manager",
+   "company": "QA Higher Education",
    "location": "London, ENG, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime, contract",
+   "contract": "fulltime",
    "date_posted": "2026-12-02",
-   "url": "https://uk.indeed.com/viewjob?jk=320a1f4001f4a984",
+   "url": "https://uk.indeed.com/viewjob?jk=4e5a1b1a2045913f",
    "description": "",
-   "apply_url": "https://careers-penningtonslaw.icims.com/jobs/1612/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-   "company_size": "501 to 1,000",
+   "apply_url": "https://qaqaheweb2.eploy.net/vacancies/894/digital-marketing-manager.html?source=Indeed",
+   "company_size": "",
    "company_industry": "",
-   "key": "penningtons manches|digital marketing manager ftc contract",
+   "key": "qa higher education|digital marketing manager",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
+   ],
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4497641981"
+   ],
+   "first_seen": "2026-12-02",
+   "is_new": false
+  },
+  {
+   "title": "Digital Marketing Manager",
+   "company": "Quintessentially",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-02",
+   "url": "https://www.linkedin.com/jobs/view/4497638447",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Hospitality",
+   "key": "quintessentially|digital marketing manager",
+   "sources": [
+    "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-02",
+   "first_seen": "2026-11-14",
    "is_new": false
   },
   {
@@ -1045,30 +766,6 @@
    "is_new": false
   },
   {
-   "title": "Field Marketing Manager",
-   "company": "Redflags",
-   "location": "London, ENG, UK",
-   "salary_min": 40000.0,
-   "salary_max": 50000.0,
-   "salary_text": "£40,000–£50,000",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://uk.indeed.com/viewjob?jk=c16a61ac641290b8",
-   "description": "",
-   "apply_url": "https://thinkcyber.bamboohr.com/careers/43?source=indeed&src=indeed&postedDate=2026-10-12",
-   "company_size": "",
-   "company_industry": "",
-   "key": "redflags|field marketing manager",
-   "sources": [
-    "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-02",
-   "is_new": false
-  },
-  {
    "title": "Founding Marketing Manager at early-stage legal tech startup (£60-75k)",
    "company": "Jumpstart",
    "location": "London Area, UK",
@@ -1083,7 +780,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Technology, Information and Internet and Consumer Services",
    "key": "jumpstart|founding marketing manager at early stage legal tech startup",
    "sources": [
     "linkedin"
@@ -1101,7 +798,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-02",
    "url": "https://www.linkedin.com/jobs/view/4495427152",
    "description": "",
@@ -1112,9 +809,7 @@
    "sources": [
     "linkedin"
    ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4497699217"
-   ],
+   "other_urls": [],
    "first_seen": "2026-12-02",
    "is_new": false
   },
@@ -1133,7 +828,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Law Practice",
+   "company_industry": "",
    "key": "ashurst perkins coie|global social media digital communications manager",
    "sources": [
     "linkedin"
@@ -1191,33 +886,9 @@
    "is_new": false
   },
   {
-   "title": "Integrated Marketing Manager",
-   "company": "Joybuy",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4479129528",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Retail and Transportation, Logistics, Supply Chain and Storage",
-   "key": "joybuy|integrated marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-10",
-   "is_new": false
-  },
-  {
    "title": "Integrated Marketing Manager UKI",
    "company": "Mimecast",
-   "location": "London, England, UK",
+   "location": "London, ENG, UK",
    "salary_min": 60000.0,
    "salary_max": 90000.0,
    "salary_text": "£60,000–£90,000",
@@ -1225,18 +896,18 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4497825041",
+   "url": "https://uk.indeed.com/viewjob?jk=e61c80e1504f9ce4",
    "description": "",
-   "apply_url": "",
-   "company_size": "",
+   "apply_url": "https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers/job/Great-Britain---London/Integrated-Marketing-Manager-UKI_R6947-1",
+   "company_size": "1,001 to 5,000",
    "company_industry": "",
    "key": "mimecast|integrated marketing manager uki",
    "sources": [
-    "linkedin",
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "other_urls": [
-    "https://uk.indeed.com/viewjob?jk=e61c80e1504f9ce4"
+    "https://www.linkedin.com/jobs/view/4497825041"
    ],
    "first_seen": "2026-12-02",
    "is_new": false
@@ -1274,13 +945,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-02",
    "url": "https://www.linkedin.com/jobs/view/4497666482",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Beverage Manufacturing",
+   "company_industry": "",
    "key": "bacardi|manager of global corporate communications",
    "sources": [
     "linkedin"
@@ -1298,13 +969,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-02",
    "url": "https://www.linkedin.com/jobs/view/4488316624",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Financial Services",
+   "company_industry": "",
    "key": "pgim|manager communications",
    "sources": [
     "linkedin"
@@ -1322,7 +993,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-02",
    "url": "https://www.linkedin.com/jobs/view/4496698599",
    "description": "",
@@ -1346,13 +1017,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-02",
    "url": "https://www.linkedin.com/jobs/view/4497296550",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Personal Care Product Manufacturing",
+   "company_industry": "",
    "key": "haus labs|manager retail marketing emea",
    "sources": [
     "linkedin"
@@ -1364,7 +1035,7 @@
   {
    "title": "Marketing & Events Manager",
    "company": "Corpay",
-   "location": "London, England, UK",
+   "location": "London, ENG, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -1372,18 +1043,18 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4496904745",
+   "url": "https://uk.indeed.com/viewjob?jk=fa42805800dec814",
    "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Financial Services",
+   "apply_url": "https://corpay.wd103.myworkdayjobs.com/en-US/Ext_001/job/London-Brunel---Cross-Border/Marketing---Events-Manager_R10388",
+   "company_size": "10,000+",
+   "company_industry": "",
    "key": "corpay|marketing events manager",
    "sources": [
-    "linkedin",
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "other_urls": [
-    "https://uk.indeed.com/viewjob?jk=fa42805800dec814"
+    "https://www.linkedin.com/jobs/view/4496904745"
    ],
    "first_seen": "2026-12-02",
    "is_new": false
@@ -1391,7 +1062,7 @@
   {
    "title": "Marketing Activations Manager",
    "company": "Padium",
-   "location": "London Area, UK",
+   "location": "London, ENG, UK",
    "salary_min": 44000.0,
    "salary_max": 48000.0,
    "salary_text": "£44,000–£48,000",
@@ -1399,18 +1070,18 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4497668191",
+   "url": "https://uk.indeed.com/viewjob?jk=0bdbf3376a30582b",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Wellness and Fitness Services",
+   "company_industry": "",
    "key": "padium|marketing activations manager",
    "sources": [
-    "linkedin",
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "other_urls": [
-    "https://uk.indeed.com/viewjob?jk=0bdbf3376a30582b"
+    "https://www.linkedin.com/jobs/view/4497668191"
    ],
    "first_seen": "2026-12-02",
    "is_new": false
@@ -1478,13 +1149,37 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Software Development",
+   "company_industry": "",
    "key": "chaingpt|marketing lead heybrain europe",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-02",
+   "is_new": false
+  },
+  {
+   "title": "Marketing Lead at high-growth Research Tech startup",
+   "company": "Jumpstart",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-02",
+   "url": "https://www.linkedin.com/jobs/view/4497656039",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "jumpstart|marketing lead at high growth research tech startup",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-24",
    "is_new": false
   },
   {
@@ -1502,7 +1197,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Staffing and Recruiting and Marketing Services",
+   "company_industry": "",
    "key": "love success|marketing manager",
    "sources": [
     "linkedin"
@@ -1650,30 +1345,6 @@
    "is_new": false
   },
   {
-   "title": "PR Senior Account Manager - Automotive Brands",
-   "company": "PRFutures",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4491922185",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Public Relations and Communications Services and Marketing Services",
-   "key": "prfutures|pr senior account manager automotive brands",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-20",
-   "is_new": false
-  },
-  {
    "title": "Partnerships Manager - Corporate",
    "company": "Moneycorp",
    "location": "London, ENG, UK",
@@ -1751,67 +1422,19 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "contract",
+   "contract": "",
    "date_posted": "2026-12-02",
    "url": "https://www.linkedin.com/jobs/view/4497604819",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Computer Games, Entertainment Providers, and Marketing Services",
+   "company_industry": "",
    "key": "cbsbutler|product lifecycle marketing manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-02",
-   "is_new": false
-  },
-  {
-   "title": "Product Marketing Manager",
-   "company": "Sovos",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4489606381",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "sovos|product marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-10",
-   "is_new": false
-  },
-  {
-   "title": "Product Marketing Manager",
-   "company": "TechWolf",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4492041533",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Technology, Information and Internet",
-   "key": "techwolf|product marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-19",
    "is_new": false
   },
   {
@@ -1856,18 +1479,15 @@
    "company_industry": "",
    "key": "relx|product marketing manager",
    "sources": [
-    "indeed",
-    "linkedin"
+    "indeed"
    ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4496920954"
-   ],
+   "other_urls": [],
    "first_seen": "2026-11-23",
    "is_new": false
   },
   {
    "title": "Product Marketing Manager",
-   "company": "LexisNexis",
+   "company": "Sovos",
    "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
@@ -1876,17 +1496,17 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4496932368",
+   "url": "https://www.linkedin.com/jobs/view/4489606381",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Software Development",
-   "key": "lexisnexis|product marketing manager",
+   "company_industry": "",
+   "key": "sovos|product marketing manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-02",
+   "first_seen": "2026-11-10",
    "is_new": false
   },
   {
@@ -1949,7 +1569,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Non-profit Organizations",
+   "company_industry": "",
    "key": "macmillan cancer support|senior brand manager",
    "sources": [
     "linkedin",
@@ -2000,7 +1620,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Marketing Services",
+   "company_industry": "",
    "key": "clarion events|senior campaign manager",
    "sources": [
     "linkedin"
@@ -2031,54 +1651,6 @@
    "is_new": false
   },
   {
-   "title": "Senior Communications Manager - Analyst Relations",
-   "company": "Canonical",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4489630853",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "canonical|senior communications manager analyst relations",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-11",
-   "is_new": false
-  },
-  {
-   "title": "Senior Content & Engagement Manager",
-   "company": "7IM",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4496696580",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "7im|senior content engagement manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-27",
-   "is_new": false
-  },
-  {
    "title": "Senior Demand Campaign Manager",
    "company": "Risk Ledger",
    "location": "London Area, UK",
@@ -2087,7 +1659,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-02",
    "url": "https://www.linkedin.com/jobs/view/4496951313",
    "description": "",
@@ -2207,14 +1779,38 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-02",
    "url": "https://www.linkedin.com/jobs/view/4497622015",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Hospitality",
+   "company_industry": "",
    "key": "rosewood hotel|senior manager residential communications events global",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-02",
+   "is_new": false
+  },
+  {
+   "title": "Senior Marketing Manager",
+   "company": "Rachel Zaoui Marketing & Digital Recruitment",
+   "location": "London Area, UK",
+   "salary_min": 60000.0,
+   "salary_max": 70000.0,
+   "salary_text": "£60,000–£70,000",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-02",
+   "url": "https://www.linkedin.com/jobs/view/4495198707",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Advertising Services, Events Services, and Book and Periodical Publishing",
+   "key": "rachel zaoui marketing digital recruitment|senior marketing manager",
    "sources": [
     "linkedin"
    ],
@@ -2255,67 +1851,19 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-02",
    "url": "https://www.linkedin.com/jobs/view/4489459778",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Business Consulting and Services, IT Services and IT Consulting, and Professional Training and Coaching",
+   "company_industry": "",
    "key": "emburse chrome river|senior marketing manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-10",
-   "is_new": false
-  },
-  {
-   "title": "Senior Marketing Manager",
-   "company": "Rachel Zaoui Marketing & Digital Recruitment",
-   "location": "London Area, UK",
-   "salary_min": 60000.0,
-   "salary_max": 70000.0,
-   "salary_text": "£60,000–£70,000",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4495198707",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Advertising Services, Events Services, and Book and Periodical Publishing",
-   "key": "rachel zaoui marketing digital recruitment|senior marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-02",
-   "is_new": false
-  },
-  {
-   "title": "Senior Partner Marketing Manager",
-   "company": "RingCentral",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4496695523",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Software Development",
-   "key": "ringcentral|senior partner marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-02",
    "is_new": false
   },
   {
@@ -2333,7 +1881,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Software Development",
+   "company_industry": "",
    "key": "canonical|senior product marketing manager",
    "sources": [
     "linkedin"
@@ -2367,27 +1915,51 @@
    "is_new": false
   },
   {
-   "title": "Senior Trade Marketing Manager",
-   "company": "COREcruitment Ltd",
-   "location": "London Area, UK",
-   "salary_min": 60000.0,
-   "salary_max": 70000.0,
-   "salary_text": "£60,000–£70,000",
+   "title": "Senior Product Marketing Manager, Sales Enablement (AI & Research)",
+   "company": "Prolific",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-02",
-   "url": "https://www.linkedin.com/jobs/view/4497611482",
+   "url": "https://www.linkedin.com/jobs/view/4489906842",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
-   "key": "corecruitment|senior trade marketing manager",
+   "company_industry": "Construction, Software Development, and IT Services and IT Consulting",
+   "key": "prolific|senior product marketing manager sales enablement",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-11-17",
+   "first_seen": "2026-11-11",
+   "is_new": false
+  },
+  {
+   "title": "Senior Strategist - B2B/B2C Tech Comms",
+   "company": "VCCP Roar",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-02",
+   "url": "https://www.linkedin.com/jobs/view/4479559152",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "vccp roar|senior strategist b2b b2c tech comms",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-23",
    "is_new": false
   },
   {
@@ -2399,13 +1971,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-02",
    "url": "https://www.linkedin.com/jobs/view/4495405002",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Broadcast Media Production and Distribution",
+   "company_industry": "",
    "key": "sumo|social content lead",
    "sources": [
     "linkedin"
