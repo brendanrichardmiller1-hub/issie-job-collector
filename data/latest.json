@@ -1,81 +1,36 @@
 {
- "generated_at": "2026-12-05T09:10:08.211034+00:00",
+ "generated_at": "2026-12-05T11:59:49.469014+00:00",
  "window_start": "2026-12-04",
  "counts": {
-  "raw": 1146,
-  "after_filters": 121,
-  "new_in_window": 64,
+  "raw": 1027,
+  "after_filters": 115,
+  "new_in_window": 56,
   "dropped": {
-   "title": 766,
    "location": 36,
-   "salary": 16
+   "salary": 6,
+   "title": 711
   }
  },
  "jobs": [
   {
-   "title": "Marketing & Business Development Advisor (EMEA)",
-   "company": "Larbey Evans Ltd",
-   "location": "The City, Central London",
-   "salary_min": 55225.18,
-   "salary_max": 55225.18,
-   "salary_text": "£55,225",
-   "salary_is_estimate": true,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-05",
-   "url": "https://www.adzuna.co.uk/jobs/details/5990803856?utm_medium=api",
-   "description": "Marketing & Business Development Advisor (EMEA) Our transatlantic global law firm client is seeking a proactive Marketing & Business Development Advisor to support its market-leading Intellectual Property practice across the EMEA region, to help strengthen client relationships, generate new opportunities and raise the firm's profile. What’s On Offer: Competitive salary Hybrid working (3 days office / 2 days remote) On-site canteen, gym and stunning offices Exposure to high-profile international…",
-   "key": "larbey evans|marketing business development advisor",
-   "sources": [
-    "adzuna"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-05",
-   "is_new": true
-  },
-  {
-   "title": "Marketing Transformation Manager",
-   "company": "Barclays",
+   "title": "Communications and Campaigns Officer",
+   "company": "London Borough of Barking and Dagenham",
    "location": "London, ENG, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
+   "salary_min": 47262.0,
+   "salary_max": 47262.0,
+   "salary_text": "£47,262",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "contract",
    "date_posted": "2026-12-05",
-   "url": "https://uk.indeed.com/viewjob?jk=2192db2161d5eed5",
-   "description": "Date live: 04/12/2026\n\nBusiness Area: Marketing & Design\n\nArea of Expertise: Marketing\n\nContract: Permanent\n\nReference Code: JR-0000137378\n\n  \n\nJoin us as a Marketing Transformation Manager at Barclays where you'll be responsible for driving marketing technology and transformation activities, working closely with key technology partners such as Meta and Google, as well as agency partners, to enhance marketing capabilities and platform effectiveness. You will support the delivery of strategic projects including the Customer Data Platform, communications orchestration, data and tagging requirements, and the development of new marketing functionalities. This role involves managing end-to-end delivery, troubleshooting platform setups, and ensuring marketing technologies are configured to support business objectives. Working across multiple stakeholders, you will help translate marketing needs into scalable technology solutions that improve campaign execution and customer outcomes. While this is not a campaign management role, a solid understanding of marketing delivery is essential to ensure technology and data solutions effectively support marketing activity.\n\nTo be successful as a Marketing Transformation Manager, you must have the following essential skills:\n\n* Experience of data signals and digital tagging & tracking, including knowledge of tag management platforms (both client and server side), publisher tags and signals and marketing and analytics tagging and tracking\n* Experience working with marketing technology (MarTech) platforms, with the ability to identify issues, optimise solutions, and leverage emerging technologies, including AI, to solve business problems\n* Proven project management experience, delivering technology, transformation, or change programmes across complex environments\n* Excellent written and verbal communication skills, with the ability to manage stakeholders and communicate progress, risks, and dependencies up to Director level\n* Practical experience working with key digital platforms and partners, particularly Google and Meta\n* Experience implementing and managing tag management solutions\n* Experience working with a Customer Data Platform (CDP) and marketing data ecosystems\n* Experience gained in either an agency-side or client-side environment, with exposure to marketing and campaign delivery and an understanding of how MarTech supports customer and business outcomes\n* Demonstrated technology problem-solving capability, including the practical application of AI tools and solutions to improve processes, delivery, or platform performance\n\nSome other highly valued skills may include:\n\n* Experience working within the financial services sector\n* Exposure to Salesforce and/or Salesforce Marketing Cloud\n* Experience using Tealium or similar customer data and tag management platforms\n* Familiarity with additional digital advertising and social media platforms, such as Reddit, Pinterest, and Snap\n* Exposure to Agile and/or Waterfall delivery methodologies, with an understanding of how structured delivery approaches support project execution\n* Experience preparing and delivering presentations to senior stakeholders\n* Experience incorporating AI tools into day-to-day ways of working, such as Microsoft Copilot and Claude, with a demonstrated willingness to adopt emerging technologies to improve efficiency, problem-solving, and delivery outcomes\n\nYou may be assessed on the key critical skills relevant for success in role, such as risk and controls, change and transformation, business acumen strategic thinking and digital and technology, as well as job-specific technical skills.\n\nThis role can be based in either London, Glasgow or Northampton.\n\n**Purpose of the role**\n\nTo develop and implement marketing strategies to promote brand, products, and services across various markets\n\n**Accountabilities**\n\n* Development and implementation of marketing strategies and delivery that aligns with the banks business objectives and are informed by market research, customer needs and competitive landscape.\n* Collaboration with product development, sales, and other departments to align marketing efforts with overall business objectives, to achieve specific, well defined outcomes, as needed.\n* Development of compelling and targeted content for various marketing channels, including print, media and related collateral, if needed.\n* Analysis of data to make informed decisions and optimize marketing strategies, use of data analytics tools to measure and report on the performance of marketing campaigns.\n* Management of the marketing budget, allocating resources to maximise ROI.\n* Defines marketing vision, sets goals, clarifies objectives and works across organisations to achieve specific, well defined outcomes.\n\n**Assistant Vice President Expectations**\n\n* To advise and influence decision making, contribute to policy development and take responsibility for operational effectiveness. Collaborate closely with other functions/ business divisions.\n* Lead a team performing complex tasks, using well developed professional knowledge and skills to deliver on work that impacts the whole business function. Set objectives and coach employees in pursuit of those objectives, appraisal of performance relative to objectives and determination of reward outcomes\n* If the position has leadership responsibilities, People Leaders are expected to demonstrate a clear set of leadership behaviours to create an environment for colleagues to thrive and deliver to a consistently excellent standard. The four LEAD behaviours are: L – Listen and be authentic, E – Energise and inspire, A – Align across the enterprise, D – Develop others.\n* OR for an individual contributor, they will lead collaborative assignments and guide team members through structured assignments, identify the need for the inclusion of other areas of specialisation to complete assignments. They will identify new directions for assignments and/ or projects",
-   "apply_url": "https://search.jobs.barclays/job/london/marketing-transformation-manager/13015/104178992656",
-   "company_size": "10,000+",
-   "company_industry": "Banks And Financial Services",
-   "key": "barclays|marketing transformation manager",
+   "url": "https://uk.indeed.com/viewjob?jk=e1539a7a3884e81b",
+   "description": "About this job\n  \n  \nBarking and Dagenham is changing. And we're looking for a communications professional to help tell that story. We're delivering one of the council's most important programmes of work, A Better B&D, our ambitious transformation programme designed to help us meet residents' needs in a more sustainable way while protecting the services that matter most. As a Communications and Campaigns Officer, you'll play a leading role in helping colleagues, residents, partners and stakeholders understand the changes we're making, why we're making them and the difference they'll deliver for local people. While much of your work will focus on supporting our transformation programme, you'll also contribute to wider corporate communications and campaigns, working across a range of services and priorities. This is a varied role that combines strategic thinking with hands-on delivery and offers the opportunity to work across every aspect of modern communications, from campaigns and engagement to media relations, digital content and reputation management.\n  \n  \nSpecial requirements for this post\n  \n  \nAs part of the Communications and Campaigns Team, you'll help plan and deliver communications and engagement activity that supports both the transformation programme and wider council priorities. You'll: • Develop and deliver creative communications and behaviour change campaigns across a variety of channels. • Create compelling content for digital platforms, websites, newsletters, social media, internal channels and campaigns. • Support internal communications activity, helping colleagues stay informed, engaged and involved in organisational change. • Work with service leads, project teams and senior leaders to translate complex information into clear and accessible messages. • Develop communication plans that build awareness, understanding and support for change. • Contribute to media relations activity, drafting statements, press releases, features and briefing materials when required. • Support events, staff engagement activities and campaigns that help connect people with the council's priorities and ambitions. • Monitor performance and evaluate activity to understand impact and continuously improve communications. • Help identify opportunities to build confidence in the council, promote services and strengthen our reputation. No two days are likely to be the same. One day you may be developing a campaign to support a major transformation project, the next drafting leadership communications, helping organise a colleague engagement event or working with journalists on a positive borough story.\n  \n  \nAbout you\n  \n  \nWe're looking for a strong all-round communicator with excellent writing skills, a creative mindset and a passion for engaging audiences. You'll be someone who: • Has experience delivering successful communications, marketing, campaigns or engagement activity. • Can write confidently across a range of channels and audiences • Understands how to use communications to influence perceptions and support behaviour change. • Has experience using digital and social media platforms effectively. • Can build positive working relationships with colleagues, partners, elected Members and senior stakeholders. • Is organised, proactive and able to manage multiple priorities simultaneously. • Brings creativity, curiosity and fresh ideas to communications challenges. • Can demonstrate the impact their communications activity has delivered. Local government experience would be welcomed but is not essential. We're more interested in finding someone who understands audiences, tells compelling stories and can help build engagement around meaningful change.\n  \n  \nAbout us\n  \n  \nBarking & Dagenham is changing. It Starts Here. Think you know Barking and Dagenham? Think again. While this small corner of east London might have a reputation for needing development, scratch beneath the surface and you’ll find active communities and a place that consistently punches above its weight. The borough is changing – and changing for the better. And It Starts Here. Yes, the borough has its challenges. But it’s on the cusp of something exciting. With one of the youngest populations in the country, ambitions are high and rightly so. 98% of our schools are rated Good or Outstanding and every year more of our talented teenagers get into Russell Group Universities and hotly sought after apprenticeship schemes. We have award winning parks, centuries old manor houses full of relics and artifacts you can go and see, and the ruins of one of Anglo-Saxon England's most powerful and wealthiest religious sites. We’re even bringing beavers and white storks to the borough to help rewild the local landscape and boost biodiversity. Over the past few years, we’ve been working hard to improve how we deliver services and support our community. From tackling inequality to making sure our services are the best they can be, we’re focused on what matters most to local people. We’re creating the conditions for people to thrive - so everyone can enjoy a good quality of life, feel proud to call this place home, and be part of something bigger. #ItStartsHere - with our streets, our schools, our neighbourhoods. And with your application to join our determined team who are passionate about doing what’s best for the future of Barking and Dagenham. As an Investors in People Gold Award employer, we’re serious about supporting our staff. From flexible working, professional training and career development to wellbeing initiatives, we want our people to feel valued and supported in everything they do.\n  \n  \nAdditional Information\n  \n  \nWe’re committed to providing an inclusive and accessible recruitment process. If you require any adjustments or support at any stage, please contact the Hiring Manager to discuss your needs.",
+   "apply_url": "https://www.lbbd.gov.uk/council-jobs/details.html?jobId=8753&jobTitle=Communications%20and%20Campaigns%20Officer",
+   "company_size": "1,001 to 5,000",
+   "company_industry": "",
+   "key": "london borough of barking and dagenham|communications and campaigns officer",
    "sources": [
-    "indeed",
-    "linkedin"
-   ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4498873366"
-   ],
-   "first_seen": "2026-12-05",
-   "is_new": true
-  },
-  {
-   "title": "Non Contentious Construction Solicitor",
-   "company": "Law Staff Legal Recruitment Ltd",
-   "location": "London, UK",
-   "salary_min": 73643.92,
-   "salary_max": 73643.92,
-   "salary_text": "£73,644",
-   "salary_is_estimate": true,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-05",
-   "url": "https://www.adzuna.co.uk/jobs/details/5990803684?utm_medium=api",
-   "description": "Are you a Non-Contentious Construction Solicitor looking to join a leading construction practice offering a Competitive Salary, agile working, high-quality work, genuine business development opportunities and more? This is an excellent opportunity for an ambitious solicitor to make their mark within a thriving and fast-growing construction department in London. About the Firm: A firm with a dynamic, fast-growing Construction, Engineering and Procurement team that has tripled in size in the last…",
-   "key": "law staff legal recruitment|non contentious construction solicitor",
-   "sources": [
-    "adzuna"
+    "indeed"
    ],
    "other_urls": [],
    "first_seen": "2026-12-05",
@@ -100,30 +55,6 @@
    "key": "fieldfisher|pr and communications manager",
    "sources": [
     "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-05",
-   "is_new": true
-  },
-  {
-   "title": "Product Marketing Manager",
-   "company": "BVNK",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-05",
-   "url": "https://www.linkedin.com/jobs/view/4497707490",
-   "description": "About us:BVNK is the stablecoin-powered financial stack for enterprises.\n  \n  \nRead on to find out what you will need to succeed in this position, including skills, qualifications, and experience.\n  \n  \nWe're now part of Mastercard, and together we're building a network for every form of money – one that delivers more reach, more capability and more choice.We enable businesses to build financial products, unlock new markets, and move money in seconds across 130+ countries, with 40+ licenses for fiat and digital assets globally.\n  \n  \nProcessing billions annually, we empower enterprises worldwide to send, receive, convert, and settle stablecoins and fiat seamlessly through a single integration.Our mission is to accelerate global money movement, and we're assembling a world-class team to make it happen.Trusted by industry leaders like Corpay, Worldpay, Deel, and Flywire, we deliver the infrastructure that makes new forms of money usable within the financial systems customers already rely on today.By combining Mastercard's global payment reach and trusted networks with BVNK's stablecoin infrastructure, we're building the trusted operating layer for the evolution of money movement, helping customers participate in emerging digital networks without having to rebuild their businesses around every new innovation.We're a diverse team spread across EMEA, North America, and APAC, with a shared belief that stablecoins are the new infrastructure layer for financial services, and that BVNK is at the forefront of this shift.We're incredibly honored to have been recognized by:CNBC World's Top Fintech Companies (2026)FXC Intelligence Top 100 Cross-border Payment Companies (2026)Newsweek's The Top 100 Global Most Loved Workplaces (three years running, most recently 2025)LinkedIn as one of the Top 20 Startups in the UK (2025)About this role in the team:We pride ourselves on innovation, creativity and developing within a rapidly expanding industry.\n  \n  \nOur accelerated growth is driven by our successful product offerings.\n  \n  \nBVNK is seeking an experienced, motivated, and proactive candidate to join our team as the Product Marketing Manager. As a Product Marketing Manager at BVNK, you will own and scale our sales enablement function\n  \n  \n\n* ensuring the commercial team has the clarity, confidence, and tools to win deals consistently.\n\nThis role is focused on building a high-performance enablement system, spanning product education programmes, competitive and market intelligence, and AI-driven workflows that remove friction from the sales process.\n  \n  \nYou will work at the intersection of Product, Sales, and Marketing to ensure teams deeply understand what we sell, how we win, and how to position BVNK in live deals\n  \n  \n\n* with instant access to the right narratives, materials, and answers at every stage of the funnel.Customer Insights & Voice of the CustomerDesign and own a structured customer insights programme across sales, solutions, account management and support, capturing use cases, objections, blockers and feature requestsRun customer interviews, surveys, win/loss and churn analysis to understand why customers buy, adopt, expand or leaveSegment customers by vertical, use case and product usage to find adoption gaps and expansion opportunitiesTurn insights into updates to positioning, product feedback and campaign priorities, not only reportsDeliver a regular insights readout to Product, Sales and LeadershipCustomer CommunicationsOwn the customer communications strategy and calendar across product launches, feature releases, changes and deprecationsBuild lifecycle communications from onboarding through activation, expansion and retention, across email, in-product, webinars and account-led channelsCreate customer-facing assets such as release notes, product updates, onboarding guides, FAQs and use case contentGive account managers and CSMs the messaging and talk tracks they need for customer conversationsSet standards so customer communications stay clear, consistent and compliant, working with Legal and ComplianceProduct Adoption CampaignsPlan and run campaigns that drive adoption of new and underused products among existing customers (payments, wallets, stablecoins)Set target segments, objectives and success metrics for each campaign, and coordinate delivery across Marketing, Sales, CS and ProductRun cross-sell and upsell programmes based on customer usage and fitTest messaging, channels and offers, and adjust based on performanceReport on activation, adoption, time-to-value and expansion revenueCustomer-Facing Enablement & SystemsMaintain a single source of truth for product, positioning and capability information used by customer-facing teamsBrief customer-facing teams on each launch so they can position it to existing customersTrack competitor activity that affects retention and expansion, such as switching risk and pricing movesAutomate repeatable workflows such as insight capture, campaign reporting and comms production, using AI and tooling (e.g.\n\nn8n, LLMs)What we need from you:Experience in fintech, payments, or crypto/stablecoin infrastructureA track record of building sales enablement programmes and systems, not just contentStrong understanding of competitive positioning and market intelligence frameworksExperience implementing automation and AI tooling in marketing or sales workflowsProven ability to work cross-functionally and drive alignment across Product, Sales, and MarketingA structured, systems-thinking mindset with a bias for executionWhat you can expect from us:Fair and competitive salary at every stage of your growthMeaningful ownership in the business through our employee option schemeFlexible working hours, with hybrid working at its heartA culture built on passionate, growth-minded peopleA flexible approach to holidayOpportunities to travel to our offices around the worldAn open and creative environment where you can help us define the future of BVNK, its culture, and it",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "bvnk|product marketing manager",
-   "sources": [
-    "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-05",
@@ -195,7 +126,7 @@
    "description": "Demand Generation Manager – Sovos SOVOS\n****AI Growth Marketing Manager****\nCorporate Marketing/Enablement\n  \n  \n\n* Full-Time\n* United Kingdom\n\nBuild Your Future With Us\n  \n  \nThe digitization of tax compliance is fundamentally changing global commerce and how businesses need to operate and grow. Governments now have real-time visibility into business data, creating new challenges and new opportunities for organizations around the world. At Sovos, we're transforming tax compliance from a business requirement into a generater of growth through AI-powered technology that delivers the accurate, real-time insights businesses need to make smarter decisions.\n  \n  \nWe're solving more than today's tax compliance challenges. We're helping reshape global economies by enabling organizations to navigate increasingly complex and rapidly changing regulatory environments with confidence – and helping communities thrive.\n  \n  \nAI is accelerating what's possible, enabling tax and technology professionals to more effectively generate critical regulatory decisions. That's where Sovos excels, combining intelligent technology with human expertise to help customers stay ahead of change.\n  \n  \nDon't worry if you don't check every box. We're focused on hiring great people, not perfect resumes. It's less about what you've done elsewhere and more about what you're capable of doing here.\n  \n  \nThe Role\n  \n  \nAt Sovos, we're building the future of tax compliance with AI-first technology that transforms how businesses work. As a\n**AI Growth Marketing Manager**\nfocused on our AI products, you'll design and execute multi-channel campaigns that generate qualified pipeline, working at the intersection of cutting-edge technology and sophisticated B2B marketing. This role sits at the heart of our growth engine, translating product innovation into demand that converts.\n  \n  \n**More Specifically, You Will**\n\n* Build and execute multi-channel demand generation programmes across paid media, email, webinars, ABM, and events, specifically designed to generate pipeline for Sovos's AI-first and agentic products.\n* Own the demand generation funnel for AI-first products end to end, from awareness through MQL to SQL, in close partnership with marketing operations and sales.\n* Continuously test and optimise channel mix, messaging, and offers to improve conversion rates and cost per pipeline dollar, leveraging AI tools to surface insights and automate optimisation where possible.\n* Design and run account-based marketing programmes targeting priority buyers in tax, finance, and IT, collaborating with sales to align target account lists and orchestrate coordinated, multi-touch outreach.\n* Define and track pipeline, MQL, and campaign performance metrics, reporting progress transparently and forecasting demand-sourced pipeline contribution to inform channel investment decisions.\n* Partner with product marketing, sales enablement, content teams, and brand to keep campaigns grounded in current positioning, aligned with launch timing, and consistent with the broader Sovos voice.\n* Support the integration of acquired demand generation practices, tooling, and data as Sovos grows through M&A.\n\nWhat You Bring to Sovos\n  \n  \n\n* You can design and execute multi-channel demand generation programmes that generate measurable pipeline in B2B SaaS environments, ideally marketing AI-first, AI-powered, or other emerging technology products.\n* You're quantitatively fluent and comfortable owning a pipeline number, reporting transparently against it, and partnering with analytics to build dashboards that keep the business honest about what's working.\n* You have hands-on experience with marketing automation and CRM platforms such as Marketo, HubSpot, or Salesforce.\n* You understand (or are ready to learn) what makes demand generation for AI products different from legacy technology marketing, and you've designed ABM programmes or similar targeted campaigns.\n* You're an excellent collaborator across product marketing, sales, and marketing operations, experienced working across global teams and managing multiple stakeholder relationships.\n* You're comfortable with AI-assisted workflows and eager to leverage AI tools to improve campaign performance, forecasting, and reporting.\n* Due to client contractual obligations, the successful candidate will be asked to clear a background check upon hire.\n\nLife at Sovos\n  \n  \nThe tools to enhance your life - because we want you to enjoy your life outside of work and inside!\n  \n  \n\n* Global Mentoring Programmes\n* AI Tools and Technology from Day 1\n* Continuous Learning and Development\n* Language Learning Support\n* Global Employee Recognition Platform and Programs\n* Global Parental Leave Policy\n* 30 days holiday plus bank holidays\n* Private Health Insurance\n* Dental Insurance\n* Vision Coverage\n* Life Insurance\n* Critical Illness Cover\n* Income Protection\n* Pension with employer contribution\n* Employee Assistance Programme\n\n**Equal Opportunity Employer**\nSovos is an equal opportunity employer committed to providing an environment that celebrates diversity and where equal employment opportunities are available to all applicants and employees. We do not discriminate against race, colour, religions, national origin, age, sex, marital status, physical or mental disability, veteran status, gender identity, sexual orientation, or any other characteristic provided by law. At Sovos, all employees are encouraged to bring their whole selves to work.\n  \n  \n**Company Background**\nSovos is transforming tax compliance from a business requirement to a force for growth. Our flagship product, the Sovos Compliance Cloud platform, enables businesses to identify, determine, and report on every tax obligation across the globe. Sovos processes nearly 20 billion transactions per year, helping companies scale their compliance strategy in 150+ countries.\n  \n  \nMore than 100,000 customers – including half the Fortune 500 – trust Sovos’ tax and regulat",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Software Development",
+   "company_industry": "",
    "key": "sovos|ai growth marketing manager",
    "sources": [
     "linkedin"
@@ -347,30 +278,6 @@
   },
   {
    "title": "Brand Manager",
-   "company": "Pertemps Network Group",
-   "location": "London Area, UK",
-   "salary_min": 62832.0,
-   "salary_max": 80250.0,
-   "salary_text": "£62,832–£80,250",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "contract",
-   "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4496140330",
-   "description": "**Brand Implementation Manager**\n\n**Central London (Hybrid) | | FTC to December 2027**\n\n**Salary: £62,832 - £80,250 per annum**\n\nWe are seeking an experienced Brand Implementation Manager to lead the rollout of a major organisation-wide rebrand for a leading UK membership organisation.\n\nThis is a unique opportunity to take ownership of the implementation strategy, ensuring a successful and consistent rollout across communications, digital platforms, events, estates and operational touchpoints. You will work with stakeholders across the organisation, as well as external suppliers and agencies, to embed the new brand and establish robust governance processes for the future.\n\n**Key Responsibilities**\n\n* Lead the planning and phased implementation of a new organisational brand.\n* Develop and deliver brand rollout plans, ensuring organisational readiness.\n* Lead internal and external launch communications and engagement activity.\n* Provide expert brand guidance to stakeholders across multiple teams.\n* Develop brand governance processes, policies and best practice resources.\n* Create and maintain brand training, toolkits and guidance materials.\n* Work closely with digital, design and communications teams to deliver brand assets and templates.\n* Manage budgets, timelines, reporting and implementation risks.\n* Establish systems to measure brand adoption and effectiveness.\n\n**About You**\n\n* Degree qualified in Brand Management, Marketing, Communications or a related discipline.\n* Proven experience delivering rebrand programmes within complex organisations.\n* Experience influencing and coordinating stakeholders across multiple teams and disciplines.\n* Strong understanding of brand governance, implementation and change management.\n* Experience designing and delivering brand training and support resources.\n* Skilled in managing project timelines, budgets and reporting.\n* Excellent communication and stakeholder engagement skills.\n* Committed to promoting equity, diversity and inclusion.\n\n**Desirable**\n\n* Project management qualification or relevant professional certification.\n* Experience within a membership organisation, professional body, charity or public sector environment.\n\nThis is an exciting opportunity to play a leading role in a high-profile transformation programme and leave a lasting legacy across a nationally recognised organisation.",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Medical Practices",
-   "key": "pertemps network|brand manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-05",
-   "is_new": true
-  },
-  {
-   "title": "Brand Manager",
    "company": "Ignite",
    "location": "London Area, UK",
    "salary_min": 45000.0,
@@ -432,8 +339,32 @@
    "description": "**Position Title:**\nBrand Manager Retail Hair UK&I\n\n**Location:**\nWimbledon (2days)\n\n**Reports to:**\nAssociate Director Marketing Retail Hair UK&I\n\n**Scope / Brands:**\nUK&I Retail Hair\n\n**ABOUT THE WELLA COMPANY**\n\nTogether,\n**WE**\nenable individuals to look, feel, and be their true selves.\n\nWella Company is one of the world’s leading beauty companies, comprised of a family of iconic brands such as Wella Professionals, Clairol, OPI, Nioxin and ghd. With 6,000 employees globally, presence in over 100 countries, Wella Company and its brands enable consumers to look, feel, and be their true selves. As innovators in the hair and nail industry, Wella Company empowers its people to delight consumers, inspire beauty professionals, engage communities, and deliver sustainable growth to its stakeholders. For additional information about the Wella Company please visit www.wellacompany.com.\n\n**THE ROLE**\n\nWe are looking for a Brand Manager to join the dynamic marketing team working on the Retail Hair (RH) brands. This role involves building ground-breaking campaigns and bringing bold ideas to life. Reporting to the Associate Director of Marketing, you will have full ownership of selected brands within our Retail Hair portfolio in the UK&I.\n  \n \n  \nTo succeed, you’ll need to demonstrate a challenger brand mentality, relentlessly drive understanding of the UK consumer and shopper, and make your love for our brands infectious. Your work and commitment will help us achieve our sales, profit, and market share objectives.\n\n**KEY RESPONSIBILITIES**\n\nBrand Strategy and Management\n\n* Set the local vision for your brand initiative, aligned with global strategy and local market requirements.\n* Take full ownership of brand projects, including growth-driving recommendations across media planning, in-store activation, and breakthrough digital activation.\n* Lead the execution of core brand annual support and NPD launches.\n* Collaborate effectively with cross-functional teams—including Sales, Digital, Finance, and Supply—to drive productivity, ensure seamless execution, and meet KPIs.\n* Ensure Sales, Supply, and agency teams are set up for success to deliver against sales and profit targets.\n* Stay informed on key trends in media, retail media, and the in-store landscape.\n* Influence global brand teams to deliver mid- and long-term plans for UK success.\n* Contribute to internal meetings, brand reviews, and campaign planning sessions.\n* Influence senior stakeholders with clear, compelling recommendations and performance updates.\n\nBrand & Asset Development\n\n* Own the creation and adaptation of brand assets across all touchpoints, ensuring consistency and excellence.\n* Develop Pencil A mastery, championing agile content creation and optimisation to drive performance.\n* Collaborate with the content lead and channel teams to deliver high-impact, channel-relevant assets.\n\nMedia Planning & ROI Focus\n\n* Lead annual and tactical briefings, aligning with commercial goals and ensuring strong ROI across channels.\n* Balance investment across paid, owned, earned, and performance media, optimising for short-term results and long-term brand equity.\n* Partner with media and retail media teams to ensure plans are data-driven and responsive.\n\nConsumer & Category Insight Partnership\n\n* Work closely with the CCI team to brief and interpret insights for fast, informed decision-making.\n* Translate consumer trends and data into actionable strategies and innovation opportunities.\n\nInnovation & NPD Leadership\n\n* Drive NPD gate management, ensuring robust processes and timely delivery.\n* Lead development of full P&L business cases, collaborating with Category, CCI, SRM, Finance, Supply, and Sales teams.\n* Champion consumer-first innovation grounded in insight and market opportunity.\n\nCustomer Engagement\n\n* Collaborate with Sales and Trade Marketing teams to delight and excite customers, build strategic partnerships, and secure product listings.\n* Partner with key customers to activate their digital platforms and drive product trial and conversion.\n\nAnalysis\n\n* Provide regular analysis and reporting of business performance data (sell-in, sell-out, consumer panel), competitor tracking, and EPOS.\n* Recommend actions that drive future brand growth.\n\nDigital & Influencer Marketing\n\n* Collaborate with the Comms team to activate influencer, social, and PR strategies.\n* Work with the Ecom/Retail media lead to build a digital ecosystem and always-on plans, including NPD/initiative-specific activations.\n\nFinance\n\n* Demonstrate mastery of your brands’ P&L, identifying opportunities to drive top and bottom line growth.\n* Manage the full A&CP budget for your brands, monitoring and communicating spend in line with agreed levels.\n\n**THE WELLA IDEAL FIT**\n\n We are looking for a self-motivated individual with energy, enthusiasm, and strong stakeholder management skills. You should have a passion for brand building and beauty—especially hair categories. You thrive on owning projects and driving them forward, ensuring the UK market is recognised for best-in-class execution.\n  \n \n  \nYou live and breathe Wella’s values: committed, collaborative, creative, connected, and courageous. You excel at storytelling, engaging communication, and gaining cross-functional buy-in.\n\n**ESSENTIAL SKILLS, EXPERIENCE & QUALIFICATIONS**\n\n* Degree in a related discipline or equivalent.\n* Minimum 3 years of marketing experience at ABM/BM level within FMCG—preferably Health & Beauty.\n* Working knowledge of digital marketing.\n* Strong understanding of brand management in a retail environment.\n* Commercial acumen and a proactive attitude.\n* Persuasive presentation skills.\n* Ability to prioritise and meet deadlines independently.\n* Ownership mindset with problem-solving initiative.\n* Analytical skills and experience interpreting data.\n* Strong relationship-building skills; a true team player.\n* Excellent PC skills, especially in Microsoft Excel, Word, and PowerPoint.\n\n**WHAT WE OFFER**\n",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Manufacturing and Personal Care Product Manufacturing",
+   "company_industry": "",
    "key": "wella company|brand manager retail hair",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-05",
+   "is_new": true
+  },
+  {
+   "title": "Brand Marketing & Partnerships Manager at Wellness Supplements startup (£35-40k)",
+   "company": "Jumpstart",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4498525274",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "jumpstart|brand marketing partnerships manager at wellness supplements startup",
    "sources": [
     "linkedin"
    ],
@@ -514,30 +445,6 @@
    "is_new": true
   },
   {
-   "title": "Campaigns Manager, Penguin General",
-   "company": "Penguin Random House UK",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4498559073",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "penguin random house|campaigns manager penguin general",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-05",
-   "is_new": true
-  },
-  {
    "title": "Content & Partnerships Manager",
    "company": "the7stars and Bountiful Cow",
    "location": "London, ENG, UK",
@@ -586,33 +493,9 @@
    "is_new": true
   },
   {
-   "title": "Corporate Communications Manager",
-   "company": "Version 1",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4496104157",
-   "description": "**Company Description**\nVersion 1 has celebrated 30 years in business and continues to be trusted by global brands to deliver technology and transformation solutions that drive customer success. Our deep expertise enables our customers to navigate the rapidly evolving technology landscape. We foster strong partnerships with global technology leaders including Anthropic, Microsoft, AWS, Oracle, Red Hat, OutSystems, Snowflake, ensuring that our customers are provided with the highest quality solutions and services.\n  \n  \nWe’re an award-winning employer reflecting how our employees are at the very heart of  what we do:\n  \n  \n\n* UK & Ireland's premier AWS, Microsoft & Oracle partner\n* 3300+ strong, €350/£300m revenue business\n* 10+ years as a Great Place to Work in Ireland & UK\n* Best Workplace for Women in the UK & Ireland by GPTW\n* Best Workplace for Wellbeing in the UK by GPTW\n\nWe’re a core values driven company, we hire people who share our values, and we reward those who display and foster them, it’s deeply embedded within our DNA. Invest in us and we’ll invest in you!.\n  \n  \n**Job Description**\nWe’re looking for a creative Communications Manager to join our Corporate Communications team.\n  \n  \nThis is an exciting opportunity to join a team that sits at the heart of Version 1. We keep colleagues inspired and informed, giving them what they need to do their best work, and we tell our story to the clients, partners and media who shape our reputation. Through compelling communication, we connect our people, our purpose and our audiences across every channel.\n  \n  \nIf you can tell stories that inspire people and are always looking for ways to improve every piece of work, you’ll fit right in. If you enjoy working at a fast pace, in an ever-changing technology landscape and enjoy seeing how your work shapes how colleagues and audiences understand a business, we’d love to hear from you.\n  \n  \nYou’ll working closely with the Head of Internal Communications, Communications Director and colleagues from across our global operations to support the planning, creation, delivery and measurement of internal and external communications across a range of channels and initiatives.\n  \n  \nThis role offers a lot of variety and the chance to make a real impact, giving you plenty of opportunity to develop a long-term career in corporate communications.\n  \n  \n**Key Responsibilities**\nCommunications content and delivery\n  \n  \n\n* Owning elements of our internal communications across strategy, planning and delivering engaging campaigns and content across multiple channels, in line with our brand, tone of voice and values.\n* Draft external communications content such as press releases and speaker content that position Version 1 and its leaders with clients, industry and the media\n* Coordinate the executive speaking programme, securing platforms for senior leaders\n\nOverseeing planning and quality\n  \n  \n\n* Manage and maintain our internal communications calendar to make sure priority communications are scheduled, prioritised and delivered on time.\n* Work with stakeholders across the business to support the planning, coordination and creation of communications and campaigns.\n* Act as a champion for communications, maintaining high editorial standards and consistency across all communications channels.\n\nChannel management and optimisation\n  \n  \n\n* Manage and develop our key internal communications channels using performance metrics to report on and improve impact.\n\nStakeholder support\n  \n  \n\n* Develop and manage a tiered internal communications process offer that combines partnered support and ‘self-serve’ guidance to help leaders and stakeholders to communicate effectively with colleagues.\n* Manage the delivery of internal events and engagement activities.\n* Build strong working relationships with colleagues across the company.\n\n**Qualifications**\n**Skills, knowledge and experience:**\n\n* Proven record of advising senior leaders and delivering campaigns that achieve business goals\n* Press office experience including drafting content and media relations.\n* Strong written communication and proofreading skills, with the ability to adapt content for different audiences and channels.\n* Experience creating high-quality communications across multiple formats and channels and analysing engagement data to sharpen performance with relevant reporting.\n* Strong organisational and planning skills with the ability to manage multiple priorities simultaneously, balancing competing priorities\n* Interest in AI, digital transformation and employee experience.\n* Excellent interpersonal and stakeholder management skills, confident to build strong relationships, challenge ideas and seek feedback.\n* Resilience and adaptability, being able to stay calm when priorities shift and happy to juggle different tasks.\n* Confident and proactive, comfortable working independently and speaking up to challenge or improve ideas where needed.\n* Organised and dependable, able to manage deadlines well, pays attention to detail, and follows through on commitments.\n\n**Additional Information**\nWhy Version 1?\n  \n  \nAt Version 1, we believe in providing our employees with a comprehensive benefits package that prioritises their wellbeing, professional growth, and financial stability.\n  \n  \n\n* Share in our success with our Quarterly Performance-Related Profit Share Scheme, where employees collectively benefit from a share of our company's profits\n* Strong Career Progression & mentorship coaching through our Strength in Balance & Leadership schemes with a dedicated quarterly Pathways Career Development programme\n* Flexible/remote working, Version 1 is tremendously understanding of life events and people’s individual circumstances and offer flexibility to help achieve a healthy work life balance\n* Financial Wellbeing initiatives including; Pension, Private Healthcare Cover, Life Assurance, Financial advice and an Employee Discount scheme\n* Employee Wellbeing schemes ",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "version 1|corporate communications manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-05",
-   "is_new": true
-  },
-  {
    "title": "Customer Comms Manager - Retention",
    "company": "Sky",
-   "location": "London Area, UK",
+   "location": "London, ENG, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -620,42 +503,14 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4498558196",
-   "description": "**Job Description**\n**Role/Team overview**\n  \n  \nThe Customer Comms Manager plays a key role in retaining Sky customers by creating insight-led, customer-first communications that drive engagement, loyalty and commercial value. You’ll plan and deliver targeted retention activity, combining strong CRM expertise, data literacy and clear communication to improve customer experience and reduce churn.\n  \n  \n**Customer Comms Team**\nThe Customer Comms Team owns and shapes one-to-one communications across Sky TV, Broadband, Mobile and Protect.\n  \n  \nWe deliver simple, insight-led communications across the customer lifecycle—from onboarding and in-life engagement to retention and winback. Working across email, SMS, push and direct mail, we strengthen customer relationships, grow engagement and reduce churn.\n  \n  \nOur communications are relevant, personalised and increasingly automated - powered by data and designed around customer needs.\n  \n  \n**What You’ll Do**\n\n* Shape the retention comms strategy and plan, using customer data and insight to build targeted programmes that increase loyalty and reduce churn.\n* Plan and deliver targeted, engaging communications across email, push, SMS and direct mail, creating a consistent and seamless customer experience.\n* Use data and insight to measure and optimise performance, setting clear KPIs, embedding test and learn to improve results and regularly reviewing performance\n* Partner with stakeholders to shape campaign plans that meet business targets while delivering a better customer experience, including product, commercial and CRM teams.\n* Improve automation, targeting and personalisation to increase relevance, simplify delivery and accelerate speed to market.\n* Represent Customer Comms across the business, influencing senior stakeholders and collaborating on key initiatives to align retention activity with wider priorities.\n\n**What you’ll bring**\n  \n  \n**Essential Criteria**\n\n* Customer communications expertise – proven experience shaping and delivering one-to-one lifecycle, retention or engagement campaigns.\n* Commercial and customer focus – able to balance business priorities with activity that improves loyalty, customer experience and churn.\n* Strong analytical capability – confident interpreting results, prioritising opportunities and using test-and-learn to optimise communications.\n* Clear communication and influence – able to articulate plans and rationale, build strong relationships and manage senior stakeholders.\n* Excellent organisation – a self-starter who can prioritise effectively, manage multiple projects and stick to deadlines.\n* Collaborative mindset and Sky Values – a team player who embraces challenge, takes ownership and brings an optimistic and solution focused approach.\n\n**Benefits and perks**\n  \n  \nThere's one thing people can't stop talking about when it comes to life at Sky: the perks. Here’s a taster:\n  \n  \n\n* Free Sky TV or NOW package, including Sky Sports and Sky Cinema\n* Pension package with up to 9% employer contribution\n* Private healthcare with mental health support\n* Aviva Digital GP and dental insurance\n* Discounts on Sky products, including Sky Mobile, Sky Broadband, Sky Glass and Sky Protect\n* Sharesave and Tech schemes\n* A range of Sky VIP rewards and experiences\n\n**How you’ll work**\n  \n  \nWe've adopted a hybrid working approach to give more flexibility on where and how we work. The hybrid working expectations for this role are\n**3 days**\nin the office per week.\n  \n  \n  \n  \n**Your office base**\n  \n  \nOur Sky Group HQ. Equipped with state-of-the-art technology and workspaces, there’s plenty of space to see your big ideas come to life. Here you’ll find 13 subsidised restaurants and cafes. You can re-energise at our gym, catch the latest films at our cinema, get your car washed and even get pampered at our beauty salon.\n  \n  \nOur Osterley Campus is just a 10-minute walk from Syon Lane train station, or you can get one of our free shuttle buses from Osterley, Gunnersbury and Ealing Broadway stations. Plus, there’s free onsite parking available for cars, motorbikes and bicycles.\n  \n  \n  \n  \n**Who we are**\n  \n  \nWe’re Sky, a leading media and entertainment company who connect millions with entertainment, sports, news and arts through innovative products and services. Working with us means you’ll be bringing the joy of a better experience to more people, every day. All so we can do better and deliver better for our customers, colleagues and society.\n  \n  \n  \n  \nWe’re an equal opportunity employer and value diversity at our company. We're a Disability Confident Accredited Employer, and welcome and encourage applications from all candidates. We will look to ensure a fair and consistent experience for all and will make reasonable adjustments to support you where appropriate. Please flag any adjustments you need as early as you can.\n  \n  \n*Just so you know: if your application is successful, we’ll ask you to complete a criminal record check. And depending on the role you have applied for and the nature of any convictions you may have, we might have to withdraw the offer.*\n  \n  \n*To be eligible for this role you are required to have the appropriate right to work in the UK. Please be aware Sky does not offer sponsorship for this position.*\nTo find out more about working with us, search on social media.",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Broadcast Media Production and Distribution",
+   "url": "https://uk.indeed.com/viewjob?jk=d8e04bcdf1456a5a",
+   "description": "**Role/Team overview**\n\nThe Customer Comms Manager plays a key role in retaining Sky customers by creating insight-led, customer-first communications that drive engagement, loyalty and commercial value. You’ll plan and deliver targeted retention activity, combining strong CRM expertise, data literacy and clear communication to improve customer experience and reduce churn.\n\n**Customer Comms Team**\n\nThe Customer Comms Team owns and shapes one-to-one communications across Sky TV, Broadband, Mobile and Protect.\n\nWe deliver simple, insight-led communications across the customer lifecycle—from onboarding and in-life engagement to retention and winback. Working across email, SMS, push and direct mail, we strengthen customer relationships, grow engagement and reduce churn.\n\nOur communications are relevant, personalised and increasingly automated - powered by data and designed around customer needs.\n\n**What you’ll do:**\n\n* **Shape the retention comms strategy and plan**, using customer data and insight to build targeted programmes that increase loyalty and reduce churn.\n* **Plan and deliver targeted, engaging communications** across email, push, SMS and direct mail, creating a consistent and seamless customer experience.\n* **Use data and insight to measure and optimise performance**, setting clear KPIs, embedding test and learn to improve results and regularly reviewing performance\n* **Partner with stakeholders to shape campaign plans** that meet business targets while delivering a better customer experience, including product, commercial and CRM teams.\n* **Improve automation, targeting and personalisation** to increase relevance, simplify delivery and accelerate speed to market.\n* **Represent Customer Comms across the business**, influencing senior stakeholders and collaborating on key initiatives to align retention activity with wider priorities.\n\n**What you’ll bring**\n\n**Essential Criteria:**\n\n* **Customer communications expertise** – proven experience shaping and delivering one-to-one lifecycle, retention or engagement campaigns.\n* **Commercial and customer focus** – able to balance business priorities with activity that improves loyalty, customer experience and churn.\n* **Strong analytical capability** – confident interpreting results, prioritising opportunities and using test-and-learn to optimise communications.\n* **Clear communication and influence** – able to articulate plans and rationale, build strong relationships and manage senior stakeholders.\n* **Excellent organisation** – a self-starter who can prioritise effectively, manage multiple projects and stick to deadlines.\n* **Collaborative mindset and Sky Values** – a team player who embraces challenge, takes ownership and brings an optimistic and solution focused approach.\n\n**Benefits and perks**\n\nThere's one thing people can't stop talking about when it comes to life at Sky: the perks. Here’s a taster:\n\n* Free Sky TV or NOW package, including Sky Sports and Sky Cinema\n\n* Pension package with up to 9% employer contribution\n\n* Private healthcare with mental health support\n\n* Aviva Digital GP and dental insurance\n\n* Discounts on Sky products, including Sky Mobile, Sky Broadband, Sky Glass and Sky Protect\n\n* Sharesave and Tech schemes\n\n* A range of Sky VIP rewards and experiences\n\n**How you’ll work**\n\nWe've adopted a hybrid working approach to give more flexibility on where and how we work. The hybrid working expectations for this role are **3 days** in the office per week.\n\n**Your office base**\n\nOur Sky Group HQ. Equipped with state-of-the-art technology and workspaces, there’s plenty of space to see your big ideas come to life. Here you’ll find 13 subsidised restaurants and cafes. You can re-energise at our gym, catch the latest films at our cinema, get your car washed and even get pampered at our beauty salon.\n\nOur Osterley Campus is just a 10-minute walk from Syon Lane train station, or you can get one of our free shuttle buses from Osterley, Gunnersbury and Ealing Broadway stations. Plus, there’s free onsite parking available for cars, motorbikes and bicycles.\n\n**Who we are**\n\nWe’re Sky, a leading media and entertainment company who connect millions with entertainment, sports, news and arts through innovative products and services. Working with us means you’ll be bringing the joy of a better experience to more people, every day. All so we can do better and deliver better for our customers, colleagues and society.\n\nWe’re an equal opportunity employer and value diversity at our company. We're a Disability Confident Accredited Employer, and welcome and encourage applications from all candidates. We will look to ensure a fair and consistent experience for all and will make reasonable adjustments to support you where appropriate. Please flag any adjustments you need as early as you can.\n\n*Just so you know: if your application is successful, we’ll ask you to complete a criminal record check. And depending on the role you have applied for and the nature of any convictions you may have, we might have to withdraw the offer.*\n\n*To be eligible for this role you are required to have the appropriate right to work in the UK. Please be aware Sky does not offer sponsorship for this position.*\n\nTo find out more about working with us, search **#LifeAtSky** on social media.",
+   "apply_url": "https://click.appcast.io/t/OP4fqtDur3LPzvfU-ILe7kuHVcED_AAp7eo_m2MuLDA=",
+   "company_size": "10,000+",
+   "company_industry": "",
    "key": "sky|customer comms manager retention",
    "sources": [
-    "linkedin",
     "indeed"
-   ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4498575363",
-    "https://uk.indeed.com/viewjob?jk=d8e04bcdf1456a5a"
-   ],
-   "first_seen": "2026-12-05",
-   "is_new": true
-  },
-  {
-   "title": "Digital Marketing Manager",
-   "company": "Owlis",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4495787545",
-   "description": "**Description**\n\nOwlis is a UK IT managed services group, backed by private equity, that grows by bringing established regional IT providers together on one platform. Each business keeps its own name and its local relationships. Behind it sits one set of systems, one set of policies, and a group with the depth to support it properly. Together, we look after small and medium-sized businesses across the UK with managed IT, cybersecurity, and AI and transformation services.\n\n**RESPONSIBILITIES**\n\n* Build our search strategy for both Google and AI assistants, covering SEO, AEO and AI visibility, so that when a business asks ChatGPT, Copilot, Gemini or Perplexity for IT support, our businesses are the ones recommended\n* Plan paid media across LinkedIn, Google, third-party channels and new AI ad formats as they open up and manage the specialists who build and optimise the campaigns. Then ensure routine work runs on its own via AI agents and automated workflows, with a review process before anything goes out\n* Find, test and scale third-party channels such as industry publications, review sites, partner marketplaces and sponsored content, which also shape what AI tools recommend\n* Own our marketing technology stack: how the tools connect, data quality, tracking and consent, and which tools we keep, test or drop. Bring each group company’s websites and marketing data onto the shared stack\n* Design, build and run AI agents and automated workflows that connect our core tech stack and ad platforms through their APIs and connectors.\n* Run account-based campaigns against named target accounts, using intent data, targeted ads and prospecting tools such as Apollo and Cognism\n* Look after the websites and manage any development agencies, covering landing pages, conversion, structured data, and fixing what’s broken\n* Package campaigns so each operating company can run them locally, and report every month on spend, leads, pipeline and AI visibility, saying plainly what’s working and what isn’t\n\n**REQUIREMENTS**\n\n* A track record of running B2B digital marketing, ideally in IT services, SaaS or a similar market, across more than one brand or website\n* Experience setting SEO strategy, plus a working understanding of how AI assistants choose which businesses to recommend, such as structured data, reviews and third-party citations\n* Experience in paid media strategy and managing budgets across LinkedIn, Google and third-party channels\n* Experience running a B2B marketing technology stack with HubSpot or a similar CRM at its centre, including integrations, data quality and attribution\n* Experience with ABM, whether that’s a dedicated platform or done well by hand\n* Hands-on with WordPress, HubSpot and other core digital tools, able to build and fix pages without strong reliance on a developer\n\n**HELPFUL SKILLS**\n\n* Built AI agents or reusable skills in Claude or a similar tool, with checks on accuracy and what personal data goes in\n* Experience building automations that call APIs or use connectors\n* You’re comfortable reading API documentation and working with JSON\n* Experience in running marketing activities across multiple brands and websites\n* Working knowledge of GDPR as it applies to prospecting, data enrichment and email, including what data can and can’t go into AI tools\n\n**HOW TO APPLY**\n\nSend your CV and a short note on a digital campaign you ran and what it delivered to [email / link].\n\nWe welcome applications from everyone, and we make hiring decisions on skills, experience and potential. If you need any adjustments at any stage, please let us know and we’ll agree them with you.",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "IT Services and IT Consulting",
-   "key": "owlis|digital marketing manager",
-   "sources": [
-    "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-05",
@@ -679,12 +534,9 @@
    "company_industry": "",
    "key": "aa|digital marketing manager",
    "sources": [
-    "indeed",
-    "linkedin"
+    "indeed"
    ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4496112367"
-   ],
+   "other_urls": [],
    "first_seen": "2026-12-05",
    "is_new": true
   },
@@ -775,7 +627,7 @@
    "description": "**Responsibilities**\nThe BytePlus Event Marketing Team is responsible for the planning, strategy, and end-to-end execution of BytePlus's brand events and marketing campaigns across global markets. The team focuses on designing and delivering impactful, localized, and memorable event experiences that clearly communicate BytePlus's product value, technology strengths, and global service capabilities—driving brand awareness, generating qualified leads, and accelerating business growth worldwide.\n  \n  \nResponsibilities\n  \n- Lead the overall strategy planning and annual cadence management for BytePlus brand events and campaign marketing in overseas markets; integrate brand resources, content planning and the pace of overseas business development to plan key marketing events including flagship conferences, industry summits, major campaigns and cross-industry collaborations, taking ownership of brand awareness and reputation in overseas markets;\n  \n- Lead the end-to-end planning, organization and execution of key overseas marketing events, from strategy, creative and content development to on-site delivery and communication amplification; drive core storylines and brand creativity across projects to create brand moments with industry influence and social buzz;\n  \n- Develop a deep understanding of industry dynamics and customer needs in overseas target markets, formulate differentiated event strategies based on local market characteristics, and drive localized presentation and precise audience targeting to build influence, generate business opportunities and drive customer conversion;\n  \n- Integrate group and internal/external partner resources, expand cooperation channels with quality overseas media, IPs, industry organizations and ecosystem partners; manage creative agencies, event execution and exhibition vendors; fulfill project management responsibilities to coordinate resources for smooth project delivery with sound risk control;\n  \n- Establish performance evaluation and review mechanisms for overseas event marketing; collect and analyze industry benchmarking activities, review and optimize investment strategies and cooperation models on a periodic basis to ensure output quality above market standards.\n  \n  \n**Qualifications**\nMinimum Qualifications:\n  \n- Bachelor's degree or above, preferably in Marketing, Communications, Computer Science, Telecommunications or related fields;\n  \n- 5+ years of marketing/event marketing experience in cloud service, AI or leading B2B technology companies, with a successful track record of planning and executing large-scale events or brand campaigns; experience leading integrated marketing programs with 1,000+ attendees is preferred;\n  \n- Solid understanding of cloud computing and generative AI, with the ability to quickly build knowledge of our business; familiarity with overseas tech industry trends and market environment;\n  \n- Excellent creative planning skills and design aesthetics, strong copywriting and visual communication skills, with a complete track record of delivering from strategy and creativity through execution;\n  \n- With outstanding cross-cultural communication and global collaboration experience; ability to travel internationally and work across multiple locations;\n  \n- Clear logical thinking, strong project management and resource integration capabilities, able to rally cross-functional teams to achieve business goals; willing to embrace work challenges.\n  \n  \n**About TikTok**\nTikTok is the leading destination for short-form mobile video. At TikTok, our mission is to inspire creativity and bring joy. TikTok's global headquarters are in Los Angeles and Singapore, and we also have offices in New York City, London, Dublin, Paris, Berlin, Dubai, Jakarta, Seoul, and Tokyo.​\n  \n  \n  \n**Why Join Us**\nInspiring creativity is at the core of TikTok's mission. Our innovative product is built to help people authentically express themselves, discover and connect – and our global, diverse teams make that possible. Together, we create value for our communities, inspire creativity and bring joy - a mission we work towards every day.​\n  \nWe strive to do great things with great people. We lead with curiosity, humility, and a desire to make impact in a rapidly growing tech company. Every challenge is an opportunity to learn and innovate as one team. We're resilient and embrace challenges as they come. By constantly iterating and fostering an \"Always Day 1\" mindset, we achieve meaningful breakthroughs for ourselves, our company, and our users. When we create and grow together, the possibilities are limitless. Join us.​\n  \n​\n  \nDiversity & Inclusion​\n  \nTikTok is committed to creating an inclusive space where employees are valued for their skills, experiences, and unique perspectives. Our platform connects people from across the globe and so does our workplace. At TikTok, our mission is to inspire creativity and bring joy. To achieve that goal, we are committed to celebrating our diverse voices and to creating an environment that reflects the many communities we reach. We are passionate about this and hope you are too.​",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Technology, Information and Internet",
    "key": "tiktok|event marketing manager byteplus",
    "sources": [
     "linkedin"
@@ -793,10 +645,10 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-04",
    "url": "https://www.linkedin.com/jobs/view/4497578607",
-   "description": "Venne is looking for an experienced B2B marketing generalist to build our marketing function.\n  \n  \nYour job is to build a reliable source of new business for Venne. You’ll generate demand for our platform and services, grow a community of fraud and risk professionals, and work closely with our sales team to turn that demand into revenue.\n  \n  \nReporting directly to the CEO, you’ll own our marketing strategy, budget and execution.\n  \n  \nWe’re looking for someone who has successfully done this kind of work before, is equally comfortable setting strategy and doing the work themselves, and wants to build an outstanding marketing function as we grow towards Series A and beyond.\n  \n  \n**About The Role**\nYou’ll be responsible for-\n  \n  \nDemand generation. Lay the groundwork for a pipeline of qualified commercial opportunities. Work with our sales team to find and reach prospective customers, develop targeted campaigns and nurture relationships with decision-makers.\n  \n  \nCommunity. Grow our engaged community of fraud, risk and compliance professionals through our weekly newsletter, social channels and other initiatives.\n  \n  \nEvents. Own our programme of webinars, panels and mini-conferences. Decide which external events to attend, speak at or sponsor, and make sure we get value from them.\n  \n  \nContent. Draw on the expertise of our team, our customers and the intelligence generated by our network to produce genuinely useful content for our market.\n  \n  \nProduct marketing. Develop campaigns, messaging, case studies and sales materials that help us launch new platform features, enter new markets and win customers.\n  \n  \nMarketing operations. Own our marketing budget, tools and reporting. Understand what is generating business, experiment with new channels and make evidence-based decisions about where to put our time and money.\n  \n  \nCommunications. Work with our PR agency and founders to make the most of major announcements, media coverage and strategic campaigns.\n  \n  \nYour success will be measured primarily by the quality and value of the sales pipeline you generate, your contribution to revenue growth and the strength of the community you build.\n  \n  \n**About You**\nWe don’t care about formal qualifications for this role. We’re looking for-\n  \n  \nSeveral years of experience in B2B technology marketing, with a track record of generating demand for high-value products or services.\n  \n  \nEvidence of having generated a substantial sales pipeline or contributed to revenue growth.\n  \n  \nExperience building and engaging an audience of senior B2B decision-makers.\n  \n  \nStrong practical experience across events, email, content and social media.\n  \n  \nExcellent writing, editing and communication skills.\n  \n  \nThe ability to plan and execute campaigns independently, from the initial idea through to measuring their commercial results.\n  \n  \nGood commercial judgement and confidence in deciding where to spend time and money.\n  \n  \nIdeally, you’ll also have-\n  \n  \nExperience as an early marketing hire at a venture-backed technology company.\n  \n  \nExperience with account-based marketing and enterprise sales cycles.\n  \n  \nKnowledge of fraud, fintech, cybersecurity, regulated businesses or a similar technical market.\n  \n  \nWe’d like you to bring a portfolio of work you can talk us through at interview, including what you personally delivered and the results you achieved.\n  \n  \nThe details\n  \n  \n£60,000–£80,000, depending on experience.\n  \n  \nMeaningful ownership in Venne through EMI share options.\n  \n  \nFull-time, permanent role.\n  \n  \n3–5 days per week in our Farringdon office.\n  \n  \n28 days of annual leave plus bank holidays, private healthcare and our full company benefits package.\n  \n  \nReporting directly to the CEO, supported by our external PR and comms agency.\n  \n  \n**About Venne**\nVenne is the fraud bureau. Our mission is to help every business trust fearlessly.\n  \n  \nWe want to see a world where trust is effortless, fraud is futile, and everyone can access the services they need.\n  \n  \nWe provide a simple API to businesses with fraud exposure that they use to understand which consumers are risky. We do this by pooling fraud reports and doing active monitoring on the data we see to spot suspicious behaviour as it happens.\n  \n  \nAI has made fraud simple and easy. We make it hard and expensive again.\n  \n  \nLearn more about Venne’s mission, culture, benefits, values and team on our careers page.\n  \n  \nHow to apply\n  \n  \nWe have a simple, quick application process that normally takes a week or two-\n  \n  \n\n* Make an application above\n* If you could be a good fit, we’ll contact you for a 20-minute screening call\n* A take-home task relevant to the role, and based on a real problem we might face. It should take no more than a few hours.\n* An in-person interview with several senior members of the team, during which we’ll talk through some examples of your previous work and discuss the take-home task\n* References and offer\n\nThis role has no closing date. We are actively looking now, will interview right away and close it as soon as we’ve found the right person.\n  \n  \nWe will reject low-effort AI-written applications. Please lead with real examples and results from your work.\n  \n  \nKnow someone brilliant?\n  \n  \nIf you introduce someone to us who goes on to join the team and successfully completes their probation, we'll pay you a £2,000 referral bonus.\n  \n  \nYou don't need to work at Venne to take part. Just make an introduction, with their permission, and have them mention you in their application.",
+   "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
@@ -850,12 +702,9 @@
    "company_industry": "Banks And Financial Services",
    "key": "ubs|ib marketing operations manager",
    "sources": [
-    "indeed",
-    "linkedin"
+    "indeed"
    ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4497528051"
-   ],
+   "other_urls": [],
    "first_seen": "2026-12-05",
    "is_new": true
   },
@@ -874,7 +723,7 @@
    "description": "**About Plaud Inc.**\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the intelligence generated in conversations — so humans can think better, decide faster, and execute with clarity.\n  \n  \nPlaud Inc. is a Delaware-incorporated, San Francisco-based company. With GDPR, SOC 2 Type II, HIPAA, ISO 27001, ISO 27701, and EN 18031 compliance, Plaud is committed to the highest standards of data security and privacy protection.\n  \n  \nTo learn more about Plaud, please visit https://www.plaud.ai and follow along on Instagram, X, Facebook, Linkedin, and YouTube.\n  \n  \n**Why You Should Join Us**\nPlaud is building the next generation intelligence infrastructure and interfaces to capture, extract, and utilize intelligence from what people say, hear, see, and think.\n  \n  \n\n* Plaud is a skyrocketing company, profitable since day 1, having reached $100M ARR within two years.\n* Define the next-gen paradigm for human-AI interaction.\n* Gain exposure to cutting-edge AI for Pro tools and play a direct role in our global expansion.\n* Work with passionate teammates who value innovation, collaboration, and customer success.\n* Grow your career in a culture that champions continuous learning and fast career development.\n* Market-competitive compensation, global exposure, and a vibrant, creativity-fueled work atmosphere.\n\n**What You Will Do**\n\n* Campaign Localization & Execution: Localize and execute integrated marketing campaigns across PR, influencer marketing, paid media, offline media, and multiple sales channels across the DACH region (Germany, Austria, and Switzerland).\n* Global Alignment: Collaborate with Global IMC teams to translate strategic brand direction into actionable, market-specific campaign plans and creative transcreations.\n* Agency Management: Brief and manage local creative, media, and PR agencies to ensure timely, high-quality, and on-budget campaign delivery.\n* Cross-Functional Coordination: Coordinate cross-functional partners (sales, retail, product, PR) to maintain consistency in brand messaging, creative assets, and launch timelines across all touchpoints.\n* Retail & E-Commerce Integration: Navigate and activate marketing strategies tailored to the DACH media and retail landscape, including consumer electronics retail partners and Amazon.de.\n* Budget & ROI Ownership: Own the regional marketing budget; track campaign performance, analyze results, and translate data into actionable insights to optimize ROI and future executions.\n\n**Skills, Qualifications And Experience We Look For**\n\n* 5+ years of experience in brand or integrated marketing, with hands-on ownership of end-to-end, full-funnel campaigns from brief to readout.\n* Proven track record of translating global brand platforms and strategies into DACH-specific campaigns, including creative and messaging transcreation tailored to the region.\n* Demonstrated success in agency partnership and management across creative and media agencies against brief, budget, and timeline.\n* Strong budgetary ownership with a track record of shifting/influencing marketing investments based on campaign performance and incrementality data.\n* Working knowledge of the DACH media and retail landscape, including Amazon.de and consumer electronics retail.\n* Native-level fluency in German and professional English proficiency.\n* Analytical mindset with the ability to interpret campaign performance, ROI, and quantifiable business impact.\n\n**What We Offer**\n\n* High-Impact Environment Work in a fast-moving, product-driven environment where your ideas directly shape the future of AI productivity.\n* Cutting-Edge AI Tools for Productivity Access to best-in-class AI tools, including Gemini, Claude Code, and other frontier AI systems to maximize engineering and execution efficiency.\n* Best-in-Class Equipment Choice of top-spec laptops, high-performance workstation setups, and cutting-edge Plaud devices for all new hires.\n* Team & Culture Annual company offsites, team events, and a culture that values craftsmanship, ownership, and velocity.\n\n***Disclaimer**\n: Plaud is and will continue to be an equal opportunity employer. We do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristics.*",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Technology, Information and Internet",
+   "company_industry": "",
    "key": "plaud|integrated marketing manager",
    "sources": [
     "linkedin"
@@ -892,10 +741,10 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "contract",
+   "contract": "",
    "date_posted": "2026-12-04",
    "url": "https://www.linkedin.com/jobs/view/4496130279",
-   "description": "**Integrated Marketing Manager – 12 month Maternity cover**\n\nAn opportunity for an experienced marketer to join a leading global investment management firm, supporting marketing activity across the Middle East and Africa, on a 12 month maternity cover contract.\n\nYou will deliver integrated B2B campaigns targeting wealth and institutional audiences, including private banks, financial advisers, wealth managers, pension funds and sovereign wealth funds. Working with regional and global teams, you will translate business priorities into coordinated activity across web, email, social and paid media, alongside selected events and partnerships.\n\nThis is a hands-on role requiring strong digital marketing skills, independent project management and the ability to use campaign data to improve performance.\n\n* **4 days a week (non-negotiable) in City of London, 1 from home**\n* **£400/Day**\n* **Inside IR35**\n\n**Key Responsibilities:**\n\n* Manage integrated marketing campaigns from brief through activation, measurement and optimisation.\n* Coordinate digital activity across websites, email, social media and paid media, working with specialist channel teams.\n* Adapt global and regional content for Middle East and African audiences, ensuring effective distribution across relevant channels.\n* Support audience targeting and the development of digital journeys for wealth and institutional clients.\n* Monitor campaign performance against agreed KPIs, using insights to improve engagement and marketing effectiveness.\n* Support regional events and strategic partnerships, connecting these activities to broader marketing campaigns.\n* Manage timelines, assets, agencies and stakeholder contributions to ensure effective delivery.\n* Ensure marketing activity meets brand, compliance and governance requirements.\n* Identify opportunities to improve processes and use digital and AI tools to support marketing delivery.\n\n**Skills & Experience:**\n\n* Relevant marketing experience, typically gained over five to eight years in digital, integrated campaign or channel marketing roles.\n* Practical experience delivering campaigns across web, email, social media and paid media.\n* Experience taking campaigns from initial brief through execution and performance reporting.\n* Strong project management skills, with the ability to manage multiple priorities and deliver independently.\n* An understanding of audience segmentation, content activation, digital journeys and campaign measurement.\n* Strong communication and stakeholder management skills, including experience working across teams and geographies.\n* Experience briefing and managing external agencies and partners.\n* Financial services or investment management marketing experience would be advantageous, particularly targeting wealth or institutional audiences.\n* Experience navigating marketing approvals and compliance processes within a regulated environment would be beneficial.\n* An interest in investment markets and practical experience using AI tools to improve marketing activity and ways of working.\n\n**If you have the experience and are interested in discussing further, please get in touch ASAP with your current CV: gcharles@vmagroup.com**\n\n***Due to a high volume of applicants, we are unable to respond to everyone. We will get in touch if you are successful in your application.***",
+   "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
@@ -919,18 +768,15 @@
    "contract": "contract",
    "date_posted": "2026-12-04",
    "url": "https://uk.indeed.com/viewjob?jk=6a59477727501c13",
-   "description": "We are a global consultancy group, combining multi-disciplined expertise to deliver marine, engineering and technical services that drive safety and sustainability in maritime, oil & gas and renewable energy sectors.\n  \n  \nWith a legacy dating back to 1856 – to the world’s first marine surveying organisation, The Salvage Association – Aqualis continues to evolve to provide the deepest pool of technical expertise across marine and energy sectors in more locations worldwide, to best support our clients and markets in keeping the world moving today, whilst managing the challenges of tomorrow.\n  \n  \nYou will play a key role in shaping and delivering internal communications across Aqualis Group, fostering a strong communications culture that promotes employee engagement, brand advocacy and transparency. You will support the implementation of internal communications strategies for Aqualis Group, our Group Service Centre (GSC) and brands within its remit, ensuring clear, consistent messaging that reflects our brand identities. You will also provide guidance and advice across Aqualis Group to promote best practices, strengthen communications governance and maintain a consistent approach to internal communications.\n  \n  \n**What will you be doing?**\n\n* Develop and deliver an employee branding strategy in collaboration with People Operations, establishing and monitoring KPIs to measure its effectiveness.\n* Develop and implement internal communications strategies that effectively communicate our employee value proposition (EVP).\n* Ensure internal communications consistently reflect and reinforce our shared values, purpose and brand identities.\n* Collaborate with senior leaders and key stakeholders across the C-suite, HR, IT & Digital and HSEQ to deliver clear, engaging and targeted communications.\n* Develop and deliver communications plans to support key business initiatives and special projects.\n* Monitor and evaluate the effectiveness of internal communications, gathering feedback and identifying opportunities for continuous improvement.\n* Provide guidance and support to leaders and managers to help them communicate effectively with their teams.\n* Manage Group-wide intranet content and internal communications platforms, while supporting individual brands with their own communications channels.\n* Draft, coordinate and deliver internal communications, ensuring messaging is clear, consistent and aligned with business objectives.\n* Produce and distribute internal newsletters and develop content across a range of formats, including video, multimedia and webinars.\n* Coordinate and manage the Group's Lunch and Learn programme and other employee engagement initiatives.\n* Develop engaging social media content that showcases life across the Group and supports our employee branding strategy.\n* Plan and deliver internal communications for mergers and acquisitions (M&A).\n\n**What are we looking for?**\n\n* Educated to degree level. Additional professional qualifications in Marketing or Communications would be advantageous.\n* 5–8 years of experience in internal communications or a similar role, preferably within a multinational or B2B organisation.\n* Excellent written and verbal communication skills, with the ability to develop clear, engaging and compelling content for diverse audiences.\n* Strong interpersonal and relationship-building skills, with the ability to collaborate effectively with stakeholders at all levels of an organisation.\n* A solid understanding of internal communications principles, strategies and best practices, particularly within a global business environment.\n* Strong strategic thinking skills, with the ability to align internal communications initiatives with business objectives, values and priorities.\n* Experience developing and implementing effective internal communications strategies would be advantageous.\n* An understanding of how effective internal communications can strengthen employee engagement, organisational culture and brand advocacy.\n* Proficiency in Microsoft Office applications and other relevant digital communications tools and platforms.\n\n**Further Information**\n*This position can be based at our London or Aberdeen offices. You must have the legal right to live and work in the United Kingdom.*\n*You must be flexible with working across different time zones when required.*\n***This is a one year fixed term contract position.***\n**Our Recruitment AI Policy**\nOur recruitment decisions are made by people. Applications are reviewed by our Talent team and hiring managers, and AI is not used to automatically score, rank or make decisions about candidates.\n  \n  \n**Our Commitment To D&I**\nAt Aqualis Group, we are committed to building a diverse, equitable, and inclusive workplace where everyone feels respected, valued, and empowered to thrive, regardless of background, identity, or role. As a global company, we believe that diversity drives innovation and inclusion strengthens our teams. We support flexible working, accessible environments, and employee wellbeing. Even if your experience doesn’t match every requirement, we encourage you to apply—your unique perspective could be just what we need.",
+   "description": "We are a global consultancy group, combining multi-disciplined expertise to deliver marine, engineering and technical services that drive safety and sustainability in maritime, oil & gas and renewable energy sectors.\n\nWith a legacy dating back to 1856 – to the world’s first marine surveying organisation, The Salvage Association – Aqualis continues to evolve to provide the deepest pool of technical expertise across marine and energy sectors in more locations worldwide, to best support our clients and markets in keeping the world moving today, whilst managing the challenges of tomorrow.\n\nYou will play a key role in shaping and delivering internal communications across Aqualis Group, fostering a strong communications culture that promotes employee engagement, brand advocacy and transparency. You will support the implementation of internal communications strategies for Aqualis Group, our Group Service Centre (GSC) and brands within its remit, ensuring clear, consistent messaging that reflects our brand identities. You will also provide guidance and advice across Aqualis Group to promote best practices, strengthen communications governance and maintain a consistent approach to internal communications.\n\n**What will you be doing?**\n\n* Develop and deliver an employee branding strategy in collaboration with People Operations, establishing and monitoring KPIs to measure its effectiveness.\n* Develop and implement internal communications strategies that effectively communicate our employee value proposition (EVP).\n* Ensure internal communications consistently reflect and reinforce our shared values, purpose and brand identities.\n* Collaborate with senior leaders and key stakeholders across the C-suite, HR, IT & Digital and HSEQ to deliver clear, engaging and targeted communications.\n* Develop and deliver communications plans to support key business initiatives and special projects.\n* Monitor and evaluate the effectiveness of internal communications, gathering feedback and identifying opportunities for continuous improvement.\n* Provide guidance and support to leaders and managers to help them communicate effectively with their teams.\n* Manage Group-wide intranet content and internal communications platforms, while supporting individual brands with their own communications channels.\n* Draft, coordinate and deliver internal communications, ensuring messaging is clear, consistent and aligned with business objectives.\n* Produce and distribute internal newsletters and develop content across a range of formats, including video, multimedia and webinars.\n* Coordinate and manage the Group's Lunch and Learn programme and other employee engagement initiatives.\n* Develop engaging social media content that showcases life across the Group and supports our employee branding strategy.\n* Plan and deliver internal communications for mergers and acquisitions (M&A).\n\n**What are we looking for?**\n\n* Educated to degree level. Additional professional qualifications in Marketing or Communications would be advantageous.\n* 5–8 years of experience in internal communications or a similar role, preferably within a multinational or B2B organisation.\n* Excellent written and verbal communication skills, with the ability to develop clear, engaging and compelling content for diverse audiences.\n* Strong interpersonal and relationship-building skills, with the ability to collaborate effectively with stakeholders at all levels of an organisation.\n* A solid understanding of internal communications principles, strategies and best practices, particularly within a global business environment.\n* Strong strategic thinking skills, with the ability to align internal communications initiatives with business objectives, values and priorities.\n* Experience developing and implementing effective internal communications strategies would be advantageous.\n* An understanding of how effective internal communications can strengthen employee engagement, organisational culture and brand advocacy.\n* Proficiency in Microsoft Office applications and other relevant digital communications tools and platforms.\n\n**Further Information:**\n\n*This position can be based at our London or Aberdeen offices. You must have the legal right to live and work in the United Kingdom.*\n\n*You must be flexible with working across different time zones when required.*\n\n***This is a one year fixed term contract position.***\n\n**Our Recruitment AI Policy:**\n\nOur recruitment decisions are made by people. Applications are reviewed by our Talent team and hiring managers, and AI is not used to automatically score, rank or make decisions about candidates.\n\n**Our Commitment to D&I:**\n\nAt Aqualis Group, we are committed to building a diverse, equitable, and inclusive workplace where everyone feels respected, valued, and empowered to thrive, regardless of background, identity, or role. As a global company, we believe that diversity drives innovation and inclusion strengthens our teams. We support flexible working, accessible environments, and employee wellbeing. Even if your experience doesn’t match every requirement, we encourage you to apply—your unique perspective could be just what we need.",
    "apply_url": "https://careers.aqualis-group.com/members/modules/job/detail.php?record=500",
    "company_size": "1,001 to 5,000",
    "company_industry": "",
    "key": "abl|internal communications manager",
    "sources": [
-    "indeed",
-    "linkedin"
+    "indeed"
    ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4498822576"
-   ],
+   "other_urls": [],
    "first_seen": "2026-12-05",
    "is_new": true
   },
@@ -943,10 +789,10 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-04",
    "url": "https://www.linkedin.com/jobs/view/4496108404",
-   "description": "Our mission at ŌURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles.\n  \n  \nEmpowering the world starts with living our values and empowering our team. As a quickly growing company focused on helping people live healthier and happier lives, we ensure that our team members have what they need to do their best work — both in and out of the office.\n  \n  \nŌURA is looking for an\n**International Lifecycle Marketing Manager**\nto build and grow lifecycle experiences that feel relevant to members around the world. You will shape the strategy and execution of localized, region-aware communications across the member journey, from onboarding and engagement to renewal and retention. In close partnership with Lifecycle Marketing, regional teams, Product, Analytics, Creative, and Localization, you will turn global priorities into thoughtful experiences that reflect local language, culture, market needs, and member behavior. You will also establish a measurement and testing approach that helps us learn what works in each market and improve it over time.\n  \n  \n**What You Will Do**\n\n* Own the lifecycle strategy and roadmap across international markets, identifying the member journeys and market opportunities with the greatest potential to improve acquisition, engagement, and retention. Represent international member needs in lifecycle planning.\n* Develop and execute localized lifecycle programs across channels such as email, in-app messaging, push and SMS.\n* Adapt global campaigns and journeys for local relevance, including audience needs, language, tone, cultural context, seasonal moments, and market-specific considerations.\n* Design and run experiments, including A/B and holdout tests, to evaluate messaging, timing, channel, and journey strategies; turn results into clear recommendations and iteration plans.\n* Define success measures and monitor campaign and journey performance, partnering with Analytics to develop market-level reporting and communicate learnings.\n* Coordinate cross-functional inputs and dependencies across Product, Membership, Analytics, Creative, Localization, and regional partners to deliver programs on time.\n* Establish repeatable ways of working that support additional markets over time while balancing local relevance with operational scale.\n\n**This role is a hybrid role out of our London office. We expect you to spend on average 2-3 days at our office in Leadenhall, London.**\n**What You'll Bring**\n\n* 7+ years of experience in lifecycle, CRM, retention, or growth marketing, including ownership of multi-channel campaigns and customer journeys.\n* Experience with subscription/membership and consumer technology\n* Experience developing or scaling marketing programs across multiple countries or regions; hands-on localization or international/global marketing experience is strongly preferred.\n* Experience with a marketing automation or CRM platform (preferably Braze) and the operational details of building, testing, launching, and measuring campaigns.\n* Strong analytical skills and experience using experimentation and performance data to make decisions and improve outcomes.\n* Ability to balance strategic planning with hands-on execution in a fast-moving, cross-functional environment.\n* Excellent written and verbal communication skills, with the ability to adapt messaging for different audiences and partner effectively across functions.\n* A thoughtful approach to cultural nuance and the ability to distinguish true regional relevance from direct translation.\n* Strong project management skills, including the ability to coordinate stakeholders, manage dependencies, and keep work moving across time zones.\n* Comfort working with ambiguity, prioritizing across competing opportunities, and building processes as a program scales.\n\n**Nice To Have**\n\n* Experience developing lifecycle marketing strategies for hardware and software ecosystems or products with an ongoing connected-device relationship.\n* Experience with emerging marketing technologies, AI-driven personalization, or predictive customer engagement.\n\n**On The Process**\nNote that our hiring teams will be enjoying holidays from 20th of December onwards and our interviews will resume on the first week of January, so don't be alarmed if you don't hear back from us straight away!\n  \n  \n**Benefits**\nAt Ōura, we care about you and your well-being. Everyone here at Ōura has a ring of their own and we are continually looking to improve employee health.\n  \n  \n**What We Offer**\n\n* Competitive salary\n* An Ōura Ring of your own + employee discounts for friends & family\n* Flexible working hours and remote working arrangements\n* Wellness Time-Off\n* Amazing culture of collaborative and passionate coworkers\n\nŌURA is proud to be an equal opportunity workplace. We celebrate diversity and are committed to creating an inclusive environment for all employees. Individuals seeking employment at ŌURA are considered without regard to age, ancestry, color, gender (including pregnancy, childbirth, or related medical conditions), gender identity or expression, genetic information, marital status, medical condition, mental or physical disability, national origin, protected family care or medical leave status, race, religion (including beliefs and practices or the absence thereof), sexual orientation, military or veteran status, or any other characteristic protected by federal, state, or local laws. We will not tolerate discrimination or harassment based on any of these characteristics.\n  \n  \nWe will work to ensure individuals with disabilities are provided reasonable accommodation to participate in the interview process, to perform essential job fu",
+   "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
@@ -1069,7 +915,7 @@
    "description": "Want to lead high-impact marketing strategies that elevate Markel’s brand, support ambitious growth targets and create meaningful connections with brokers and clients across the London Market?\n  \n  \nIn this role, you'll act as a trusted advisor to senior leaders, translating business objectives into integrated marketing programmes, digital initiatives and campaigns that build brand equity, generate engagement and deliver commercial results.\n  \n  \nWhat part will you play? If you’re looking for a place where you can make a meaningful difference, you’ve found it. The work we do at Markel gives people the confidence to move forward and seize opportunities, and you’ll find your fit amongst our global community of optimists and problem-solvers. We’re always pushing each other to go further because we believe that when we realize our potential, we can help others reach theirs.\n  \n  \nJoin us and play your part in something special!\n  \n  \n**The opportunity:**\nThe Brand, Marketing and Communications team is a fun, collaborative, and focused group of motivated and hardworking professionals. Their role involves promoting, protecting, and improving the reputation of Markel International wherever it operates. We build value through a targeted business-partnership approach that delivers commercial and creative solutions to drive preference and relevance with customers around the world.\n  \n  \nIn line with the business’s ambitious profitable growth targets and its vision to put Markel ‘on the map’, the Brand, Marketing and Communications team restructured at the end of 2025, aligning itself to a new international structure and the delivery of key business objectives. The investment in the team is testament to the value the business places in the Brand, Marketing and Communications function and the key role it will play in achieving its objectives.\n  \n  \nThis role will focus on the marketing approach for the London Market business. It ensures alignment with international brand and marketing priorities. It supports regional growth ambitions, brand visibility, and engagement with important broker and client audiences.\n  \n  \n**What you’ll be doing:**\n\n* Define and own the international marketing strategy for key divisions and regions. Convert business priorities into clear, insight-led plans that support profitable growth, strengthen market positioning, and align with International Brand, Communications, and Marketing objectives.\n* Set the strategic direction for integrated, multi-channel campaigns that connect brand, communications and marketing activity to commercial priorities, with clear performance measures, senior-level reporting and continuous optimisation.\n* Act as a strategic marketing partner to regional leadership, underwriting and distribution teams, using market insight, customer understanding and commercial judgement to shape priorities and identify opportunities for growth.\n* Lead a campaign-led planning model that brings structure, focus and pace to marketing delivery, ensuring activity is prioritised around business impact, audience relevance and measurable outcomes.\n* Lead the digital strategy for the international websites including content and build in partnership with the global website team.\n* Influence and align senior stakeholders across marketing, communications and the business to ensure strategies are joined up, commercially grounded and delivered consistently across markets, channels and audiences.\n* Provide senior leadership, direction and prioritisation for regional marketing resources, agencies and cross-functional partners, building effective ways of working that raise quality, consistency and strategic impact.\n* Be responsible for the strategic development of marketing content and assets across campaigns, digital channels, product collateral and events, ensuring they build brand equity, support client and broker engagement and advance commercial objectives.\n* Drive an insight-led approach to marketing through greater use of data, analytics and marketing technology, improving audience targeting, campaign effectiveness and the function’s ability to evidence commercial contribution.\n* Establish and embed governance for long-term planning, prioritisation, collaboration, and performance reporting, crafting transparency, accountability and strict decision-making across regions.\n* Represent marketing as a trusted senior advisor to business leaders. Ensure activity reflects Markel’s brand principles. Support international growth and show marketing’s strategic value at director level.\n\n**Our must-haves:**\n\n* Demonstrate extensive experience in marketing leadership, ideally within insurance, financial services or professional services.\n* Possess a solid strategic approach with the ability to translate business priorities into effective marketing programmes.\n* Be comfortable partnering with senior stakeholders and influencing across a sophisticated, matrix organisation.\n* Have a strong understanding of integrated marketing disciplines including campaigns, digital marketing, events and content marketing.\n* Be highly organised and able to handle multiple priorities across a geographically diverse region.\n* Demonstrate strong commercial awareness and an effective approach in marketing.\n* Have exceptional communication skills, both verbal and written.\n* Be comfortable working in a fast-paced, collaborative environment.\n* Align with and promote Markel’s brand values.\n\n**Who we are:**\nMarkel Group (NYSE – MKL) a Fortune 500 company with over 60 offices in 20+ countries, is a holding company for insurance, reinsurance, specialist advisory, and investment operations around the world.\n  \n  \n**We’re all about people | We win together | We strive for better | We enjoy the everyday | We think further**\n**What’s in it for you?**\n\n* A great starting salary plus annual bonus & strong benefits package…\n* 25 days paid holiday plus Bank Holidays, with the opportunity to buy/sell extra leave\n* Fantastic c",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Insurance",
    "key": "markel international|marketing lead market",
    "sources": [
     "linkedin"
@@ -1117,7 +963,7 @@
    "description": "**Marketing Manager**\n\n*Leading Brand Strategy and Growth*\n\n**Job Description**\n\nAn exciting opportunity has arisen for an ambitious Marketing Manager to take ownership of brand strategy and marketing activity within a growing FMCG business.\n\nYou will lead the development and delivery of the annual marketing plan, driving brand awareness, customer acquisition and loyalty. This is a varied, hands-on role combining strategic leadership with practical campaign delivery, offering the opportunity to make a genuine impact on the future growth of the business.\n\nYou will work closely with the commercial team to ensure marketing activity supports wider business objectives, while leading and developing a small team with growth ambition as you continue to build the marketing function.\n\nKey Responsibilities:\n\n• Develop and deliver the annual brand and marketing strategy, managing budgets and ensuring alignment with commercial objectives.\n\n• Act as brand guardian, maintaining consistent positioning, identity and tone of voice across all channels.\n\n• Plan and execute integrated campaigns across social media, digital, influencer marketing, PR, sampling and shopper marketing.\n\n• Partner with the sales team to develop retailer activation plans supporting listings, launches and promotional activity across major UK grocers.\n\n• Lead marketing activity for new product development and range launches, working closely with internal teams and external agencies.\n\n• Monitor marketing spend, campaign performance and return on investment, using market data and consumer insights to inform decisions.\n\n• Brief and manage creative, design, PR and social agencies, ensuring projects are delivered on time and within budget.\n\n• Line manage and develop the Marketing Executive, providing direction, coaching and ongoing support.\n\n• Build brand engagement through consumer events, partnerships and social media activity.\n\n**Perks & Benefits**\n\nCompetitive salary package with bonus & pension.\n\n25 days annual leave, plus your birthday off and additional days for length of service.\n\nHybrid working, onsite gym, complimentary refreshments and regular team socials.\n\nOpportunities for career development, company volunteering days and involvement in consumer events.\n\n**Requirements**\n\nProven FMCG marketing experience, ideally within food and drink, with ownership of brand strategy and marketing plans.\n\nStrong experience delivering integrated marketing campaigns across digital, social media, PR, influencer and shopper marketing.\n\nCommercially astute, with experience managing budgets, analysing market data and measuring campaign ROI.\n\nConfident stakeholder manager with experience working alongside grocery retailers, external agencies and developing marketing talent.\n\nSalary: £60,000 - £70,000 + Bonus\n\nLocation: West London / Hybrid 3 Days Office\n\nRef: V11783",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Food and Beverage Manufacturing",
+   "company_industry": "",
    "key": "vertex resourcing|marketing manager",
    "sources": [
     "linkedin"
@@ -1181,15 +1027,15 @@
    "title": "Marketing Manager at VC backed HealthTech startup",
    "company": "Jumpstart",
    "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
+   "salary_min": 47000.0,
+   "salary_max": 52000.0,
+   "salary_text": "£47,000–£52,000",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-04",
    "url": "https://www.linkedin.com/jobs/view/4498509824",
-   "description": "",
+   "description": "The job hunting process is sh\\*t so we flipped it on its head. With Jumpstart, roles at high-growth startups find you.\n\nRight now, we're hiring a Marketing Manager at a VC backed, clinically led health-tech company founded by NHS consultant radiologists that has helped diagnose over 2.5 million patients.\n\n📍 London, hybrid (three days a week in the office)\n\n💰 £47-52k, depending on experience\n\nYou'd own the whole marketing function with full responsibility for delivery, working closely with senior leadership and the C-suite.\n\nWhat you'll do:\n\nLaunch campaigns and content across all channels and own social media output\n\nLead go-to-market and positioning for new products and features\n\nWork with the tech team to bring AI and automation into marketing and track performance\n\nIs this you?\n\nYou have 3-5 years of B2B marketing experience, ideally in health-tech or regulated markets\n\nYou write well, ship quickly and deliver autonomously\n\nYou use AI in marketing workflows day to day and know HubSpot or similar\n\nHow does Jumpstart work?\n\nWe help marketers land roles at the UK's most exciting VC-backed startups and scaleups.\n\nRoles, curated: skip the job boards and the applications that go nowhere. You'll hear back within days.\n\nFounders pitch to you: founder videos show you the role, the team and what they need before you commit to a conversation.\n\nStartups apply to you: companies that like your profile send you interview requests.\n\nNo recruiters in the middle: when the interest is mutual, we introduce you straight to the founder or hiring lead.\n\nRespect for your time: a CV and a 45-minute screening call with us to get started.\n\nOnce you're in, you get access to Growth, Performance, Content, Social, Brand and Generalist Marketing roles from Pre-Seed to Series B+, and around half of them aren't advertised anywhere else.\n\nHow do I apply?\n\nApply in 2 mins on our website\n\n45-minute screening call with the Jumpstart team\n\nComplete your profile and we'll share full details on this role, plus others that fit\n\n👉 Apply here: https://jumpstart-uk.com/streams/marketing/?utm\\_source=linkedin&utm\\_medium=job\\_ad&utm\\_campaign=marketing\\_generalist&utm\\_id=dec26m&utm\\_content=dec26m-rxhv-268&utm\\_term=lp\n\nNot convinced? See what Jumpstarters have to say about us.",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
@@ -1216,7 +1062,7 @@
    "description": "The job hunting process is sh\\*t so we flipped it on its head. With Jumpstart, roles at high-growth startups find you.\n\nRight now, we're hiring a Marketing Manager at a fast-growing multi-brand vintage fashion business with stores across the UK and a big wholesale and events arm.\n\n📍 London (North West London), in the office with store visits\n\n💰 £45-50k\n\nYou'd be the first marketing hire, building the function from scratch. There's no email, SMS, paid media or creator programme yet, so you'd set up all of it.\n\nWhat you'll do:\n\nBuild and launch email and SMS programmes and a loyalty proposition\n\nCreate a creator and UGC strategy in-house\n\nSet up attribution and channel ROI tracking and run brand events\n\nIs this you?\n\nYou've built or run marketing channels for a consumer brand\n\nYou're comfortable running creators, email and measurement together\n\nYou want to start a function and grow a team as demand justifies\n\nHow does Jumpstart work?\n\nWe help marketers land roles at the UK's most exciting VC-backed startups and scaleups.\n\nRoles, curated: skip the job boards and the applications that go nowhere. You'll hear back within days.\n\nFounders pitch to you: founder videos show you the role, the team and what they need before you commit to a conversation.\n\nStartups apply to you: companies that like your profile send you interview requests.\n\nNo recruiters in the middle: when the interest is mutual, we introduce you straight to the founder or hiring lead.\n\nRespect for your time: a CV and a 45-minute screening call with us to get started.\n\nOnce you're in, you get access to Growth, Performance, Content, Social, Brand and Generalist Marketing roles from Pre-Seed to Series B+, and around half of them aren't advertised anywhere else.\n\nHow do I apply?\n\nApply in 2 mins on our website\n\n45-minute screening call with the Jumpstart team\n\nComplete your profile and we'll share full details on this role, plus others that fit\n\n👉 Apply here: https://jumpstart-uk.com/streams/marketing/?utm\\_source=linkedin&utm\\_medium=job\\_ad&utm\\_campaign=marketing\\_generalist&utm\\_id=dec26m&utm\\_content=dec26m-ryho-296&utm\\_term=lp\n\nNot convinced? See what Jumpstarters have to say about us.",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Technology, Information and Internet and Consumer Services",
+   "company_industry": "",
    "key": "jumpstart|marketing manager at fast growing vintage fashion retail business",
    "sources": [
     "linkedin"
@@ -1298,33 +1144,9 @@
    "is_new": true
   },
   {
-   "title": "PR & Communications Manager",
-   "company": "Joseph Hage Aaronson & Bremen LLP",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4498569691",
-   "description": "**The firm**\n\nJoseph Hage Aaronson & Bremen (JHAB) is an independent London law firm acting on high-value, complex and often high-profile matters. The firm is growing, and its public profile needs to match the quality of its work.\n\nThis is a new, standalone role with one clear goal: to get JHAB's name out there. You will secure coverage for the firm, its partners and its cases, and establish its partners as go-to voices in the national, business and legal press. You'll have real ownership and direct access to the partners, rather than a seat in a large in-house team.\n\n**Key Responsibilities**\n\n*Press and media relations*\n\n* Secure regular, high-quality coverage of JHAB, its partners and its cases in national, business and legal media (e.g. The Lawyer, Legal Business, Law Society Gazette).\n* Build and maintain strong relationships with journalists, editors and producers across print, online and broadcast.\n* Spot news hooks and pitch stories, comment pieces and expert commentary, positioning partners as the first call on topical issues.\n* Turn case wins and developments into announcements and stories journalists want to run.\n* Draft press releases, statements and briefings, and manage journalist enquiries.\n* Handle sensitive and reactive media issues with sound judgement, working closely with the partners\n\n*Profile building*\n\n* Design and deliver a PR strategy that raises JHAB's profile with clients, referrers and future talent.\n* Build the personal profiles of key partners through bylines, interviews, panels and speaking slots.\n* Lead submissions for legal directories (Legal 500, Chambers) and industry awards.\n* Track and report on coverage, share of voice and reputation to the partners.\n\n*Brand and content*\n\n* Shape JHAB's key messages and tone of voice so that everything carrying the firm's name, from the website and LinkedIn to pitch documents, tells one consistent story.\n* Produce thought leadership that supports media coverage.\n\n**About you**\n\nYou may be a former journalist, come from a PR agency, or both. Above all, you know how to get a firm into the press and can show it. Experience in a law firm, chambers or legal PR agency is a real advantage, though not essential. What matters most is the ability to turn complex legal matters into stories journalists want.\n\n*Essential*\n\n* A proven track record of securing press coverage and raising the profile of a business or individuals, with specific examples.\n* Strong, active contacts with journalists in national, business and/or legal media.\n* Excellent writing: fast, accurate, persuasive copy for press and digital.\n* Confidence advising senior people and pushing back where needed.\n* Discretion and judgement with confidential and sensitive information.\n* A self-starter, able to build a function alone and prioritise competing demands.\n\n*Desirable*\n\n* Experience in a law firm, barristers' chambers or legal PR agency.\n* Experience in another reputation-led sector, such as professional or financial services.\n* Exposure to crisis or litigation communications.\n* Experience with legal directory and awards submissions.",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Law Practice",
-   "key": "joseph hage aaronson bremen|pr communications manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-05",
-   "is_new": true
-  },
-  {
-   "title": "Product Marketing Manager",
-   "company": "Darktrace",
-   "location": "London, England, UK",
+   "title": "Marketing Transformation Manager",
+   "company": "Barclays",
+   "location": "London, ENG, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -1332,14 +1154,14 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4497550315",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "darktrace|product marketing manager",
+   "url": "https://uk.indeed.com/viewjob?jk=2192db2161d5eed5",
+   "description": "Date live: 04/12/2026\n\nBusiness Area: Marketing & Design\n\nArea of Expertise: Marketing\n\nContract: Permanent\n\nReference Code: JR-0000137378\n\n  \n\nJoin us as a Marketing Transformation Manager at Barclays where you'll be responsible for driving marketing technology and transformation activities, working closely with key technology partners such as Meta and Google, as well as agency partners, to enhance marketing capabilities and platform effectiveness. You will support the delivery of strategic projects including the Customer Data Platform, communications orchestration, data and tagging requirements, and the development of new marketing functionalities. This role involves managing end-to-end delivery, troubleshooting platform setups, and ensuring marketing technologies are configured to support business objectives. Working across multiple stakeholders, you will help translate marketing needs into scalable technology solutions that improve campaign execution and customer outcomes. While this is not a campaign management role, a solid understanding of marketing delivery is essential to ensure technology and data solutions effectively support marketing activity.\n\nTo be successful as a Marketing Transformation Manager, you must have the following essential skills:\n\n* Experience of data signals and digital tagging & tracking, including knowledge of tag management platforms (both client and server side), publisher tags and signals and marketing and analytics tagging and tracking\n* Experience working with marketing technology (MarTech) platforms, with the ability to identify issues, optimise solutions, and leverage emerging technologies, including AI, to solve business problems\n* Proven project management experience, delivering technology, transformation, or change programmes across complex environments\n* Excellent written and verbal communication skills, with the ability to manage stakeholders and communicate progress, risks, and dependencies up to Director level\n* Practical experience working with key digital platforms and partners, particularly Google and Meta\n* Experience implementing and managing tag management solutions\n* Experience working with a Customer Data Platform (CDP) and marketing data ecosystems\n* Experience gained in either an agency-side or client-side environment, with exposure to marketing and campaign delivery and an understanding of how MarTech supports customer and business outcomes\n* Demonstrated technology problem-solving capability, including the practical application of AI tools and solutions to improve processes, delivery, or platform performance\n\nSome other highly valued skills may include:\n\n* Experience working within the financial services sector\n* Exposure to Salesforce and/or Salesforce Marketing Cloud\n* Experience using Tealium or similar customer data and tag management platforms\n* Familiarity with additional digital advertising and social media platforms, such as Reddit, Pinterest, and Snap\n* Exposure to Agile and/or Waterfall delivery methodologies, with an understanding of how structured delivery approaches support project execution\n* Experience preparing and delivering presentations to senior stakeholders\n* Experience incorporating AI tools into day-to-day ways of working, such as Microsoft Copilot and Claude, with a demonstrated willingness to adopt emerging technologies to improve efficiency, problem-solving, and delivery outcomes\n\nYou may be assessed on the key critical skills relevant for success in role, such as risk and controls, change and transformation, business acumen strategic thinking and digital and technology, as well as job-specific technical skills.\n\nThis role can be based in either London, Glasgow or Northampton.\n\n**Purpose of the role**\n\nTo develop and implement marketing strategies to promote brand, products, and services across various markets\n\n**Accountabilities**\n\n* Development and implementation of marketing strategies and delivery that aligns with the banks business objectives and are informed by market research, customer needs and competitive landscape.\n* Collaboration with product development, sales, and other departments to align marketing efforts with overall business objectives, to achieve specific, well defined outcomes, as needed.\n* Development of compelling and targeted content for various marketing channels, including print, media and related collateral, if needed.\n* Analysis of data to make informed decisions and optimize marketing strategies, use of data analytics tools to measure and report on the performance of marketing campaigns.\n* Management of the marketing budget, allocating resources to maximise ROI.\n* Defines marketing vision, sets goals, clarifies objectives and works across organisations to achieve specific, well defined outcomes.\n\n**Assistant Vice President Expectations**\n\n* To advise and influence decision making, contribute to policy development and take responsibility for operational effectiveness. Collaborate closely with other functions/ business divisions.\n* Lead a team performing complex tasks, using well developed professional knowledge and skills to deliver on work that impacts the whole business function. Set objectives and coach employees in pursuit of those objectives, appraisal of performance relative to objectives and determination of reward outcomes\n* If the position has leadership responsibilities, People Leaders are expected to demonstrate a clear set of leadership behaviours to create an environment for colleagues to thrive and deliver to a consistently excellent standard. The four LEAD behaviours are: L – Listen and be authentic, E – Energise and inspire, A – Align across the enterprise, D – Develop others.\n* OR for an individual contributor, they will lead collaborative assignments and guide team members through structured assignments, identify the need for the inclusion of other areas of specialisation to complete assignments. They will identify new directions for assignments and/ or projects",
+   "apply_url": "https://search.jobs.barclays/job/london/marketing-transformation-manager/13015/104178992656",
+   "company_size": "10,000+",
+   "company_industry": "Banks And Financial Services",
+   "key": "barclays|marketing transformation manager",
    "sources": [
-    "linkedin"
+    "indeed"
    ],
    "other_urls": [],
    "first_seen": "2026-12-05",
@@ -1354,13 +1176,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-04",
    "url": "https://www.linkedin.com/jobs/view/4498561164",
-   "description": "",
+   "description": "Our Marketing team drives global growth through market insight, customer stories and targeted campaigns. We're looking for a Regional Growth Marketing Leader to lead our EMEA growth strategy from London, partnering with Sales, Central Demand Generation and Field Marketing to deliver campaigns that generate pipeline and support customer growth.\n  \n  \nThis is a hands-on role that combines execution, people management and regional strategy. You'll own localised campaigns across EMEA from planning through to pipeline results, manage budgets and develop the marketers you work with.\n  \n  \n**In This Role, You'll**\n\n* Set EMEA growth marketing priorities and budgets in line with regional sales and revenue goals.\n* Plan and deliver digital, demand generation, account-based marketing and nurture campaigns across key markets.\n* Adapt global campaigns and messaging for local audiences, industries and market conditions.\n* Work with Sales to find pipeline opportunities and support key accounts and deals.\n* Partner with Field Marketing and central Demand Generation teams to coordinate campaigns and share regional insights.\n* Build customer marketing programmes that drive product adoption, usage and expansion.\n* Track campaign performance, pipeline contribution and ROI, and use the data to improve results.\n* Lead and develop marketers in the region, setting objectives, and managing performance, while running priority campaigns yourself.\n\n**We're Looking For Candidates Who Have**\n\n* Strong B2B growth marketing or demand generation experience, ideally in enterprise technology or SaaS.\n* A track record of finding pipeline gaps by market, segment or stage, and closing them with targeted campaigns in close partnership with Sales.\n* Strong digital marketing knowledge. You know which channels and tactics will fill a gap. You work with Central Demand Generation to bring them to market, or run targeted regional digital campaigns yourself.\n* Hands-on campaign skills. You can write nurture and campaign copy, run a webinar programme, and turn product marketing messaging into campaigns for local audiences.\n* Proven experience marketing across EMEA. You know how buying behaviour, language and regulation vary by country, and you adjust campaigns to fit.\n* Strong commercial awareness, including budget management and investment prioritisation.\n* Confidence using data to measure performance and show marketing impact, with strong stakeholder management across regional and global teams.\n* A player-coach style, with experience managing, coaching and developing marketers while staying hands-on in delivery.\n\n**Required Skills**\n**Growth Marketing**\n\n* B2B demand generation and pipeline marketing.\n* Account-based marketing and digital campaign delivery.\n* Campaign localisation across multiple markets.\n* Understanding of enterprise sales cycles and customer expansion.\n\n**Regional & Commercial**\n\n* Proven ability to win in different EMEA markets.\n* A strong command of EMEA buyers and market differences\n* Budget management and commercial decision-making.\n* Ability to influence senior Sales and Marketing stakeholders.\n\n**People Leadership & Management**\n\n* Experience leading and developing marketing teams.\n* Performance management, coaching and talent development.\n* Ability to build a collaborative, accountable and high-performing team culture.\n\n**Analytics & Technology**\n\n* Campaign measurement, pipeline attribution and ROI reporting.\n* Experience with Salesforce or similar CRM platforms.\n* Familiarity with Demandbase or other account-based marketing tools.\n* Strong analytical and data-driven approach.\n\n**Day to Day Activities**\n\n* Meet with EMEA Sales leaders to agree priorities and campaign requirements.\n* Plan and deliver regional marketing campaigns.\n* Coordinate activity with Field Marketing and Central Demand Generation teams.\n* Manage budgets and prioritise campaigns across different markets.\n* Monitor performance, pipeline contribution and campaign ROI.\n* Share regional insights and recommend improvements.\n* Lead team meetings, manage performance and support the development of EMEA Field Marketing team members.\n\n**First 6 Months**\n**First 3 months:**\n\n* Build relationships with Sales, Field Marketing and central Demand Generation.\n* Understand regional priorities, existing campaigns and target accounts.\n* Identify opportunities and agree a focused EMEA marketing plan.\n* Assess the EMEA Field Marketing team structure, capabilities and priorities, establishing relationships and clear objectives.\n\n**Months 3-6**\n\n* Launch regional campaigns across priority markets.\n* Build a coordinated approach with Sales and Field Marketing.\n* Measure results and optimize campaigns based on performance.\n* Demonstrate clear pipeline contribution.\n* Establish a strong operating rhythm for the regional team, including performance tracking, resource planning and development priorities.\n\n**Nice to have experience: [icing on the cake, not a deal breaker]**\n\n* Marketing to financial services, government or other regulated industries.\n* Experience in crypto, blockchain analytics or financial intelligence.\n* Understanding of consumption-based business models and customer expansion.\n* Familiarity with Demandbase, Salesforce, Marketo or HubSpot.\n* Additional EMEA languages or experience managing multilingual campaigns.\n* Experience managing geographically distributed marketing teams across EMEA.\n\n**AI at Chainalysis**\nAI is not a feature at Chainalysis - it is a new way of working. One that turns instructions into work done, and helps us move faster than the threats we're built to counter, and we expect our employees to take ownership of the output and ensure quality. As the world's most trusted blockchain analytics platform, Chainalysis sits at a rare intersection of proprietary data, regulatory relationships and crypto expertise that makes it uniquely placed to shape and lead the next era of AI-driven intelligence - and we expect everyone here, reg",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Software Development",
    "key": "chainalysis|regional growth marketing leader emea",
    "sources": [
     "linkedin"
@@ -1373,18 +1195,18 @@
    "title": "SEO and Content Manager at Communication Coaching company (£50-60k)",
    "company": "Jumpstart",
    "location": "London Area, UK",
-   "salary_min": 50000.0,
-   "salary_max": 60000.0,
-   "salary_text": "£50,000–£60,000",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-04",
    "url": "https://www.linkedin.com/jobs/view/4498519505",
-   "description": "The job hunting process is sh\\*t so we flipped it on its head. With Jumpstart, roles at high-growth startups find you.\n\nRight now, we're hiring a SEO and Content Manager at a values-led communication coaching company working with global brands and charities.\n\n📍 London (Farringdon), hybrid (two to three days a week in the office)\n\n💰 £50-60k\n\nYou'd own SEO and content marketing end to end, making the company rank in search and turning that visibility into qualified leads. That includes work on appearing in AI-generated answers.\n\nWhat you'll do:\n\nOptimise core service pages and fix technical SEO issues with developers\n\nRun a pillar-and-spoke content engine of around five blogs a month\n\nLead AI search optimisation and align PR and PPC agencies on one keyword strategy\n\nIs this you?\n\nYou've driven organic traffic and leads through SEO and content\n\nYou understand technical SEO and how LLMs process queries\n\nYou like owning results end to end\n\nHow does Jumpstart work?\n\nWe help marketers land roles at the UK's most exciting VC-backed startups and scaleups.\n\nRoles, curated: skip the job boards and the applications that go nowhere. You'll hear back within days.\n\nFounders pitch to you: founder videos show you the role, the team and what they need before you commit to a conversation.\n\nStartups apply to you: companies that like your profile send you interview requests.\n\nNo recruiters in the middle: when the interest is mutual, we introduce you straight to the founder or hiring lead.\n\nRespect for your time: a CV and a 45-minute screening call with us to get started.\n\nOnce you're in, you get access to Growth, Performance, Content, Social, Brand and Generalist Marketing roles from Pre-Seed to Series B+, and around half of them aren't advertised anywhere else.\n\nHow do I apply?\n\nApply in 2 mins on our website\n\n45-minute screening call with the Jumpstart team\n\nComplete your profile and we'll share full details on this role, plus others that fit\n\n👉 Apply here: https://jumpstart-uk.com/streams/marketing/?utm\\_source=linkedin&utm\\_medium=job\\_ad&utm\\_campaign=marketing\\_growth\\_performance&utm\\_id=dec26m&utm\\_content=dec26m-ryho-300&utm\\_term=lp\n\nNot convinced? See what Jumpstarters have to say about us.",
+   "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Technology, Information and Internet and Consumer Services",
+   "company_industry": "",
    "key": "jumpstart|seo and content manager at communication coaching company",
    "sources": [
     "linkedin"
@@ -1408,7 +1230,7 @@
    "description": "**Company Overview:**\n\nWe have partnered with a dynamic and well-known company in the food industry that boasts a diverse portfolio of popular and rapidly growing brands. This organization is committed to innovation and quality, creating products that resonate with consumers. They offer a hybrid working policy, allowing flexibility to work from home multiple days a week.\n\n**Role Summary:**\n\nAn exciting opportunity has arisen for a high-energy and creative marketer to join the Marketing Team as a Senior Brand Manager. In this role, you will take charge of launching an exciting new brand into the market as well as managing another key brand, serving as the strategic marketing lead in a fast-paced market segment. You will report directly to the Marketing Manager and focus on building and developing brand equity through innovative marketing strategies.\n\n**Key Responsibilities:**\n\n* **Strategic Planning:**\n  Lead the development and execution of comprehensive marketing plans for assigned brands, encompassing both annual and long-term strategies.\n* **Innovation Management:**\n  Drive innovation projects, overseeing the launch of new products and brand renovations from concept to execution.\n* **Communication Strategy:**\n  Develop and implement communication strategies, execute marketing campaigns, and measure their performance.\n* **Agency Management:**\n  Manage relationships with third-party agencies and oversee the packaging design process.\n* **Performance Analysis:**\n  Analyse brand sales, financial data, and market insights to track performance and identify growth opportunities.\n* **Collaborative Initiatives:**\n  Work closely with commercial teams to create impactful in-store marketing initiatives that resonate with consumers.\n\n**Qualifications Required:**\n\n* Experience in FMCG marketing, ideally within the food sector.\n* Proven track record in leading new product development (NPD) and successful brand launches.\n* Strong analytical skills with the ability to extract insights from data and communicate effectively with stakeholders.\n* Excellent communication and presentation skills, with the capability to engage and influence key stakeholders.\n* A proactive and dynamic individual with the ability to manage multiple projects in a fast-paced environment.",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Food and Beverage Services, Food and Beverage Retail, and Marketing Services",
    "key": "vertical advantage|senior brand manager",
    "sources": [
     "linkedin"
@@ -1511,30 +1333,6 @@
    "is_new": true
   },
   {
-   "title": "Social Media Executive - Content Creation, AI & Design",
-   "company": "Frasers Group",
-   "location": "London, ENG, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-04",
-   "url": "https://uk.indeed.com/viewjob?jk=7b6b166631a6d8c2",
-   "description": "**Company Description**\n\nAt Frasers Group we’re rethinking retail. Through digital innovation and unique store experiences, we’re serving our consumers with the world’s best sports, premium and luxury brands globally. As a leader in the industry, we’re elevating the retail experience for our consumers through our collection of established brands, including Sports Direct, FLANNELS, USC, Frasers, and GAME.\n\n**Why join us?**\n\n**Our vision -** We are building the planet’s most admired and compelling brand ecosystem\n\n**Our purpose** - We are elevating the lives of the many with access to the world’s best brands and experiences\n\nAt Frasers Group, we fear less and do more. Our people are forward thinkers who are driven to operate outside of their comfort zone to change the future of retail, embracing challenges along the way. The potential to elevate your career is massive, the experience unrivalled. To be able to make the most of it you need to live and breathe our principles:\n\n* **Own it and back yourself** - Own the basics, own your role and own the result\n* **Think without limits** - Think, think fast, think fearlessly\n* **Be relevant** - Relevant to our people, our partners and the planet\n\nAre you ready to join the Fearless?\n\n **Job Description**\n\nAs a Social Media Executive focusing on Content Creation & Design, you will support the day-to-day management and growth of Frasers Group's social channels, with a primary focus on supporting teams by creating engaging and reactive content for the channels. You'll play a key role in creating social-first content, identifying emerging trends, supporting content planning, and editing content for Instagram, TikTok, YouTube and Pinterest.\n\n**Key Responsibilities**\n\nContent Creation & Design\n\n* Support the creation of engaging, social-first content for Instagram, TikTok, YouTube and Pinterest.\n* Capture content through regular regional store visits (approximately monthly), as well as at events, brand activations, store openings and campaign shoots.\n* Assist in creating content that showcases new product launches, campaigns, community moments and local storytelling.\n* Support the development and execution of recurring social content series and always-on content.\n* Create reactive content around trends, cultural moments and social conversations with guidance from the wider team.\n* Contribute creative ideas for social campaigns, content series and platform-first content concepts.\n* Edit short-form and long-form video content for social channels, ensuring assets are optimised for each platform.\n* Design social assets using Canva, Adobe Creative Suite and AI-powered creative tools.\n* Support the creation of graphics, templates and visual assets aligning brand guidelines.\n* Utilise AI tools and emerging creative technologies to support content creation, ideation and the delivery of reactive content.\n* Maintain and organise content folders, ensuring assets are easily accessible and appropriately stored.\n\nCopywriting\n\n* Support content optimisation for social search across TikTok, Instagram, YouTube and Pinterest using relevant keywords and trends.\n* Maintain each brand's tone of voice while adapting copy to suit different channels and content formats.\n\nContent Planning\n\n* Support the Social Media Managers with maintaining and updating content / cultural calendars across multiple brands.\n* Coordinate content requests and ensure assets are delivered on time while meeting brand and platform requirements.\n\nReporting & Insights\n\n* Support weekly and monthly social reporting, tracking key performance metrics and campaign performance.\n* Monitor platform trends, competitor activity and emerging best practices, sharing actionable insights with the wider team.\n* Identify opportunities to optimise content based on audience behaviour, platform insights and emerging trends.\n\nTeam Collaboration & Project Support\n\n* Provide day-to-day support across the Social team.\n* Assist with social campaign logistics, administrative tasks and project coordination.\n* Work closely with Paid Social, Content, Influencer and Marketing teams to ensure social activity aligns with wider business objectives and campaigns.\n* Be flexible to support campaign shoots, store openings, events and brand activations, recognising that occasional evening and weekend working may be required to capture live social content.\n\n **Qualifications**\n\n* Passion for social media, fashion and digital culture.\n* Strong understanding of Instagram, TikTok, Youtube and Pinterest, including current trends and platform best practices.\n* Excellent copywriting skills with an understanding of SEO and social search optimisation.\n* Confident creating content with a strong eye for composition and storytelling.\n* Highly organised with the ability to manage multiple priorities in a fast-paced environment.\n* Strong communication and collaboration skills.\n* Proactive, creative and willing to take ownership of ideas.\n* Experience using social scheduling and reporting tools (DASH) is desirable.\n* Previous experience in social media, content creation or digital marketing.\n* Graphic design skills (Adobe Creative Suite or Canva).\n\n **Additional Information**\n\nAlong with your benefits package we also offer a wide range of perks for our colleagues:\n\nFrasers Champion - Our employees are at the heart of our business and we ensure individuals are recognised every single month for their hard work. Frasers Champion is a peer nominated scheme where 8 winners will receive double their pay for a month where they have lived the Frasers Group values.\n\nRetail Reconnect - In order to build the planets most admired and compelling brand ecosystem, all employees must understand our business, product and customers. Each financial year, head office employees will gain insights by spending one to two days in one of our stores or the warehouse. The goal is to learn how the work you do impacts our teams on the frontline, and to bring ideas back to the offic",
-   "apply_url": "https://jobs.smartrecruiters.com/FrasersGroup/744000165184148-social-media-executive-content-creation-ai-design",
-   "company_size": "",
-   "company_industry": "",
-   "key": "frasers|social media executive content creation ai design",
-   "sources": [
-    "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-05",
-   "is_new": true
-  },
-  {
    "title": "T-Ads Senior Manager, Regional Marketing (EMEA)",
    "company": "Blis",
    "location": "London, ENG, UK",
@@ -1559,8 +1357,32 @@
    "is_new": true
   },
   {
-   "title": "Manager, Digital & Artist Communications",
-   "company": "Universal Music Group",
+   "title": "B2B Marketing Activation Manager",
+   "company": "LIXIL",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4490753200",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "lixil|b2b marketing activation manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-14",
+   "is_new": false
+  },
+  {
+   "title": "Brand Manager",
+   "company": "Edgewell Personal Care",
    "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
@@ -1569,12 +1391,203 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-05",
-   "url": "https://www.linkedin.com/jobs/view/4490742285",
+   "url": "https://www.linkedin.com/jobs/view/4490758601",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Entertainment Providers",
+   "company_industry": "Personal Care Product Manufacturing",
+   "key": "edgewell personal care|brand manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-14",
+   "is_new": false
+  },
+  {
+   "title": "Brand Manager",
+   "company": "Checkout.com",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4488963074",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "checkout com|brand manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-14",
+   "is_new": false
+  },
+  {
+   "title": "Field Marketing Manager",
+   "company": "Navan",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4490797499",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "navan|field marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-14",
+   "is_new": false
+  },
+  {
+   "title": "Manager, Digital & Artist Communications",
+   "company": "Universal Music Group UK",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4490736565",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
    "key": "universal music|manager digital artist communications",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4490742285"
+   ],
+   "first_seen": "2026-11-14",
+   "is_new": false
+  },
+  {
+   "title": "Marketing Lead",
+   "company": "Omaze",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4464518215",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "omaze|marketing lead",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-12",
+   "is_new": false
+  },
+  {
+   "title": "Marketing Manager",
+   "company": "The Network, A NAVEX Global Company",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4498893374",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Information Technology & Services",
+   "key": "network a navex global company|marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-19",
+   "is_new": false
+  },
+  {
+   "title": "Senior Field Marketing & ABM Manager, EMEA",
+   "company": "Serval",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4463883742",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "serval|senior field marketing abm manager emea",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-14",
+   "is_new": false
+  },
+  {
+   "title": "Senior Internal Communications Executive",
+   "company": "Osborne Clarke",
+   "location": "Angel, North London",
+   "salary_min": 43823.41,
+   "salary_max": 43823.41,
+   "salary_text": "£43,823",
+   "salary_is_estimate": true,
+   "work_pattern": "",
+   "contract": "full_time permanent",
+   "date_posted": "2026-12-05",
+   "url": "https://www.adzuna.co.uk/jobs/details/5990953252?utm_medium=api",
+   "description": "",
+   "key": "osborne clarke|senior internal communications executive",
+   "sources": [
+    "adzuna"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-04",
+   "is_new": false
+  },
+  {
+   "title": "Senior Manager, Content (12m FTC)",
+   "company": "Checkout.com",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4488947773",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "checkout com|senior manager content",
    "sources": [
     "linkedin"
    ],
@@ -1607,6 +1620,27 @@
    "is_new": false
   },
   {
+   "title": "VodafoneThree - Sustainable Business Manager - Human Rights and Partnerships (12 Months FTC)",
+   "company": "VodafoneThree",
+   "location": "London, UK",
+   "salary_min": 55002.32,
+   "salary_max": 55002.32,
+   "salary_text": "£55,002",
+   "salary_is_estimate": true,
+   "work_pattern": "",
+   "contract": "full_time contract",
+   "date_posted": "2026-12-05",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/5990990983?se=XjI466Pw8RGeBt23hAuzJg&utm_medium=api&v=A38D47C7326CBF645A43FAC90C33A93CAD6B9489",
+   "description": "",
+   "key": "vodafonethree|vodafonethree sustainable business manager human rights and partnerships",
+   "sources": [
+    "adzuna"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-28",
+   "is_new": false
+  },
+  {
    "title": "Anthropologie - Digital Marketing Manager",
    "company": "Anthropologie Europe",
    "location": "London, England, UK",
@@ -1621,7 +1655,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Retail, Retail Apparel and Fashion, and Consumer Services",
+   "company_industry": "",
    "key": "anthropologie europe|anthropologie digital marketing manager",
    "sources": [
     "linkedin"
@@ -1652,30 +1686,6 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-13",
-   "is_new": false
-  },
-  {
-   "title": "Brand Experience Manager UK & Ireland",
-   "company": "Nordberg Medical",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4490345006",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Biotechnology Research",
-   "key": "nordberg medical|brand experience manager ireland",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-12",
    "is_new": false
   },
   {
@@ -1722,9 +1732,7 @@
    "sources": [
     "linkedin"
    ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4489237297"
-   ],
+   "other_urls": [],
    "first_seen": "2026-11-12",
    "is_new": false
   },
@@ -1761,7 +1769,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-04",
    "url": "https://www.linkedin.com/jobs/view/4494563169",
    "description": "",
@@ -1839,7 +1847,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Personal Care Product Manufacturing",
    "key": "mammoth brands|harry s brand manager international",
    "sources": [
     "linkedin"
@@ -1897,30 +1905,6 @@
    "is_new": false
   },
   {
-   "title": "Internal Communications Manager",
-   "company": "Multiverse",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4480072105",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Higher Education",
-   "key": "multiverse|internal communications manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-13",
-   "is_new": false
-  },
-  {
    "title": "Lead Product Marketing Manager",
    "company": "DT",
    "location": "London, England, UK",
@@ -1953,13 +1937,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "temporary",
+   "contract": "",
    "date_posted": "2026-12-04",
    "url": "https://www.linkedin.com/jobs/view/4498518990",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Computer Games",
+   "company_industry": "",
    "key": "people first recruitment|lifecycle marketing manager",
    "sources": [
     "linkedin"
@@ -2007,37 +1991,13 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Technology, Information and Internet",
+   "company_industry": "",
    "key": "waymo|marketing lead",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-18",
-   "is_new": false
-  },
-  {
-   "title": "Marketing Manager",
-   "company": "Bite Talent",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4495282773",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "bite talent|marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-07",
    "is_new": false
   },
   {
@@ -2049,7 +2009,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-04",
    "url": "https://www.linkedin.com/jobs/view/4452858392",
    "description": "",
@@ -2065,32 +2025,8 @@
    "is_new": false
   },
   {
-   "title": "Partnerships and Country Support Manager",
-   "company": "World Resources Institute Europe",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4494585257",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Non-profit Organizations",
-   "key": "world resources institute europe|partnerships and country support manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-01",
-   "is_new": false
-  },
-  {
-   "title": "Personal Brand Lead",
-   "company": "Humanoid",
+   "title": "Principal Marketing Specialist, CXC Briefing Advisor",
+   "company": "NTT DATA, Inc.",
    "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
@@ -2099,89 +2035,17 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4481316708",
+   "url": "https://www.linkedin.com/jobs/view/4462541419",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "humanoid|personal brand lead",
+   "key": "ntt data|principal marketing specialist cxc briefing advisor",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-11-13",
-   "is_new": false
-  },
-  {
-   "title": "Policy Communications Lead, UK Stores & Corporate Communications",
-   "company": "Amazon",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4455901518",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Software Development",
-   "key": "amazon|policy communications lead stores corporate communications",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-13",
-   "is_new": false
-  },
-  {
-   "title": "Seller Product Operations & Marketing Manager - TikTok Shop",
-   "company": "TikTok",
-   "location": "London, ENG, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-04",
-   "url": "https://uk.indeed.com/viewjob?jk=db76e8c863f21c66",
-   "description": "",
-   "apply_url": "https://lifeattiktok.com/search/7526807728984115463",
-   "company_size": "10,000+",
-   "company_industry": "",
-   "key": "tiktok|seller product operations marketing manager tiktok shop",
-   "sources": [
-    "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-04",
-   "is_new": false
-  },
-  {
-   "title": "Senior Communications Manager",
-   "company": "World Wide Technology",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4489292717",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "world wide technology|senior communications manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-13",
+   "first_seen": "2026-11-14",
    "is_new": false
   },
   {
@@ -2209,6 +2073,30 @@
    "is_new": false
   },
   {
+   "title": "Senior Field Marketing Manager",
+   "company": "Ping Identity",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4465070054",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "ping identity|senior field marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-14",
+   "is_new": false
+  },
+  {
    "title": "Senior Marketing Manager, MACI UK",
    "company": "Vericel® Corporation",
    "location": "City Of London, England, UK",
@@ -2233,6 +2121,30 @@
    "is_new": false
   },
   {
+   "title": "Senior Product Marketing Manager",
+   "company": "Procore Technologies",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4498579016",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "procore technologies|senior product marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-01",
+   "is_new": false
+  },
+  {
    "title": "Senior Product Marketing Manager, AI Compute",
    "company": "Telnyx",
    "location": "London, England, UK",
@@ -2254,78 +2166,6 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-13",
-   "is_new": false
-  },
-  {
-   "title": "Senior Social Media Manager - Leading Premium Contemporary Fashion & Lifestyle Brand",
-   "company": "MODE SEARCH Ltd.",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4497520560",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Retail Luxury Goods and Jewelry",
-   "key": "mode search|senior social media manager leading premium contemporary fashion lifestyle brand",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-17",
-   "is_new": false
-  },
-  {
-   "title": "Social Marketing Manager",
-   "company": "Zombie Snacks I B Corp™",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4497572386",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Food and Beverage Manufacturing, Food and Beverage Services, and Wellness and Fitness Services",
-   "key": "zombie snacks i b corp|social marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-22",
-   "is_new": false
-  },
-  {
-   "title": "Social Media Manager & Content Creator",
-   "company": "Haypp Group",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-04",
-   "url": "https://www.linkedin.com/jobs/view/4489599181",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "haypp|social media manager content creator",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-14",
    "is_new": false
   },
   {
