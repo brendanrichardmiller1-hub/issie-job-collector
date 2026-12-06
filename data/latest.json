@@ -1,17 +1,38 @@
 {
- "generated_at": "2026-12-06T08:56:10.766075+00:00",
+ "generated_at": "2026-12-06T11:57:34.098196+00:00",
  "window_start": "2026-12-05",
  "counts": {
-  "raw": 849,
-  "after_filters": 58,
-  "new_in_window": 6,
+  "raw": 729,
+  "after_filters": 50,
+  "new_in_window": 3,
   "dropped": {
-   "title": 663,
+   "title": 619,
    "salary": 2,
    "location": 23
   }
  },
  "jobs": [
+  {
+   "title": "EUK Marketing Manager",
+   "company": "OX Tools",
+   "location": "Hackney, East London",
+   "salary_min": 55000.0,
+   "salary_max": 55000.0,
+   "salary_text": "£55,000",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "full_time",
+   "date_posted": "2026-12-06",
+   "url": "https://www.adzuna.co.uk/jobs/details/5992232723?utm_medium=api",
+   "description": "The Role: From a creator putting a new tool to the test on site to a product launch with a national retailer, you’ll lead how OX, TRACER, SMART and BORA reach tradespeople across the UK, Ireland and Europe. You’ll own the regional marketing plan, budget and campaign calendar, and lead the EUK marketing team. Working with Sales, Product and our global marketing teams, you’ll turn global strategy into campaigns that build demand and help our retail, merchant and distributor partners sell more pro…",
+   "key": "ox tools|euk marketing manager",
+   "sources": [
+    "adzuna"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-06",
+   "is_new": true
+  },
   {
    "title": "Brand & Creative Lead",
    "company": "Simmer",
@@ -29,30 +50,6 @@
    "company_size": "",
    "company_industry": "Food and Beverage Manufacturing",
    "key": "simmer|brand creative lead",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-06",
-   "is_new": true
-  },
-  {
-   "title": "Creator Marketing Manager (French-speaking)",
-   "company": "Whatnot",
-   "location": "London, England, UK",
-   "salary_min": 60000.0,
-   "salary_max": 90000.0,
-   "salary_text": "£60,000–£90,000",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-05",
-   "url": "https://www.linkedin.com/jobs/view/4446006033",
-   "description": "****🚀 Join the Future of Commerce with Whatnot!****\nWhatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the things you love. Whether it's trading cards, fashion, electronics, or live plants, our sellers are building real businesses across hundreds of categories. We're building live commerce at a scale that's never been done in the West, and there's no playbook to copy. The people here are shaping how an entirely new industry develops.\n  \n  \nAs a remote co-located team, we're inspired by our values and anchored in hubs across the US, UK, Ireland, Poland, Germany, and Australia. We move fast, stay close to our users, and focus on the work that drives the most impact.\n  \n  \nWe're one of the fastest growing marketplaces and were recently named the #1 Best Startup Employer in America by Forbes. Check out the latest Whatnot updates on our news and engineering blogs and join us as we enable anyone to turn their passion into a business and bring people together through commerce.\n  \n  \n****💻 Role****\n\n* We’re looking for a Creator Marketing Manager to join the EU marketing team at Whatnot and help scale the creator engine behind our paid ads. You’ll source, sign, brief, and manage creators across Europe to produce high-performing short-form video content for paid social.\n* This role sits at the intersection of creator partnerships, performance marketing, and creative strategy. You’ll work with creators of all sizes, from small UGC-style creators to larger category-relevant influencers, and turn those relationships into a consistent pipeline of native, scrappy, high-performing ad creative.\n* You’ll work closely with Performance Marketers, Creative Producers, and Category Marketers. The goal is simple: find creators who can tell sharp, authentic stories about Whatnot, get great content live quickly, learn from the data, and keep improving the system.\n\n**You Will**\n\n* Build and manage a scalable EU creator roster for paid performance creative.\n* Source and sign creators across priority markets and categories, from small UGC creators to larger influencers.\n* Own creator outreach end-to-end, using email, DMs, talent platforms, referrals, and whatever channels get results.\n* Negotiate creator deals across fees, usage rights, deliverables, and timelines.\n* Brief creators clearly so they understand Whatnot, the audience, the category, the creative angle, and the performance goal.\n* Partner with Performance Marketers, Creative Producers, and Category Marketers to understand what’s working, then turn those learnings into better briefs, stronger sourcing, and faster iteration.\n* Build the operating system for EU creator creative: tracking pipelines, rights, rates, performance learnings, and repeatable workflows.\n\n**We offer flexibility to work from home or from one of our global office hubs, and we value in-person time for planning, problem-solving, and connection. Team members in this role must live within commuting distance of either our London, UK, or our Berlin, Germany hubs.**\n****👋 You****\nYou’re a creator marketer with strong taste in internet-native short-form content and a clear eye for what makes creator-led ads work. You know how to find the right creators, understand what makes their content credible, and turn that instinct into content that can perform in paid channels.\n  \n  \nYou’re part talent scout, part dealmaker, part operator. You’re comfortable working across creator sizes, from small UGC creators who can produce at volume to larger influencers who need more hand-holding but can bring stronger reach or category credibility. You care about performance, not vanity metrics. You want to know what caught attention, what converted, what we should repeat, and what we should cut.\n  \n  \n**About**\nPeople who do well at Whatnot tend to be comfortable figuring things out as they go, biased toward action, and genuinely curious about what they're building. They care more about outcomes than credit and stay close to the product and the people using it. As our next creator marketing manager, you should have 3+ years of experience in creator marketing, influencer marketing, UGC, or performance creative, plus:\n  \n  \n\n* Proven experience sourcing, signing, and managing creators end-to-end\n* Experience briefing creators to self-produce content with performance in mind\n* Commercial instincts across creator fees, usage rights, deliverables, timelines, and renewals\n* Strong organisation and follow-through. You can run a high-volume creator pipeline without letting details slip\n* A test-and-learn mindset. You’re comfortable reading creative performance data and using it to decide what to repeat, cut, or try next\n* Comfort operating in ambiguity and building the playbook while executing every week.\n* Fluent English plus fluent French\n\n**Bonus If You Have**\n\n* A personal background as a creator, UGC maker, community builder, or social video producer\n* Light video editing skills and comfort with tools like CapCut, InShot, or Premiere\n* Interest in Whatnot categories like fashion, sneakers, trading cards, sports, toys, comics, or beauty\n\n**🎁 Benefits**\n\n* Generous Holiday and Time off Policy\n* Health Insurance options including Medical, Dental, Vision\n* Work From Home Support\n\n+ Home office setup allowance\n+ Monthly allowance for cell phone and internet\n\n* Care benefits\n\n+ Monthly allowance for wellness\n+ Annual allowance towards Childcare\n+ Lifetime benefit for family planning, such as adoption or fertility expenses\n\n* Retirement; Pension plans internationally\n* Monthly allowance to dogfood the app\n\n+ All Whatnauts are expected to develop a deep understanding of our product. We're passionate about building the best user experience, and all employees are expected to use Whatnot as both a buyer and a seller as part of their job (our dogfooding budget makes this fun and easy!).\n\n* Parental Leave\n\n+ 16 weeks of paid parental leave + one month gradual return to work \\*com",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "whatnot|creator marketing manager",
    "sources": [
     "linkedin"
    ],
@@ -85,76 +82,49 @@
    "is_new": true
   },
   {
-   "title": "Partnerships Manager",
-   "company": "Allied Global Marketing",
-   "location": "Greater London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-05",
-   "url": "https://www.linkedin.com/jobs/view/4491017857",
-   "description": "In business for over 30 years, Allied has built upon its roots in film advertising and publicity to become a global leader in\n**entertainment, culture, and lifestyle marketing**\n. Allied’s award-winning team of specialists, over\n**400 strong across 23 global offices**\n, create campaigns that drive conversion for some of the world’s biggest brands in film, TV, sports, gaming, live entertainment, cultural institutions, hospitality, and consumer brands. Our teams provide best-in-class marketing solutions across a range of services including integrated paid, owned, and earned media, creative solutions, and strategic consulting.\n\n**Partnerships Manager**\n\n**Location:**\nSoho, London\n\n**Working pattern:**\nHybrid\n\n**Reports to:**\nSenior Director, Partnerships\n\n**Start date:**\nJanuary 2027\n\n**About The Role**\n\nAllied Global Marketing is looking for an experienced Partnerships Manager to join our London-based Partnerships Team, developing and delivering brand partnership campaigns for entertainment, gaming and consumer brand clients.\n\nYou’ll take ownership of day-to-day partnership delivery, from identifying prospective brand partners and pitching creative ideas to negotiating agreements, activating campaigns and reporting results, with oversight from the Senior Director, Partnerships.\n\nCombining creative thinking with commercial judgement, you’ll turn client objectives into compelling collaborations, build strong partner relationships and keep multiple campaigns on track. You’ll also support wider earned media and promotional activations for select clients.\n\n**What You’ll Do**\n\n* Identify relevant brand partners, research contacts and maintain accurate prospect lists. Lead tailored outreach and regular follow-ups, refining concepts and exploring alternative brands to progress opportunities.\n* Develop and pitch creative partnership proposals that align with client objectives, target audiences and campaign priorities, clearly explaining the audience fit and value for each party.\n* Negotiate mutually beneficial agreements, with senior support where needed, and document partner contributions, deliverables, timelines and approvals. Build relationships that create opportunities for repeat collaborations.\n* Own campaign planning and delivery from creative development through activation, managing timelines, budgets, assets and approvals across clients, partners and internal teams. Resolve issues and escalate risks, scope changes or delays promptly.\n* Manage day-to-day client communication and meetings, anticipate needs, present well-informed recommendations and keep stakeholders aligned on priorities, progress and next steps.\n* Support wider earned media and promotional activations, including creator partnerships, preview and special screenings, and promotional events for select clients.\n* Agree campaign objectives and measures of success, monitor delivery and produce accurate reports on results, audience engagement and learning, with recommendations for future partnerships.\n* Share partner knowledge and campaign learning across the agency, contribute ideas and research to new-business pitches, and identify opportunities to grow existing client relationships.\n\n**What You’ll Bring**\n\n* At least 3 years of experience in marketing brand partnerships, promotions or a related field, including developing and delivering partnership or earned media campaigns.\n* Experience managing day-to-day client relationships and multiple campaigns or accounts, with strong organisation and attention to detail.\n* Confidence building relationships, pitching ideas and negotiating with clients, brands and other stakeholders.\n* Creative thinking and commercial judgement, with the tenacity to turn ideas into successful partnerships.\n* A proactive, resourceful approach, with the confidence to take ownership, find practical solutions and solve problems independently.\n* Strong written, verbal and presentation skills, and the ability to collaborate effectively in a fast-paced team.\n* A passion for entertainment, pop culture and brand partnerships.\n* Experience with entertainment, culture or lifestyle brands, screenings or events is an advantage.\n\n**Working arrangements**\n\nThis is a hybrid role with mandatory attendance at our Soho-based London office every Tuesday and Thursday. Additional in-person attendance may be required for client meetings and other business needs.\n\n**Equal opportunities**\n\nAllied Global Marketing is proud to be an equal opportunity workplace. We welcome applications from all candidates regardless of age, disability, gender reassignment, marriage and civil partnership, pregnancy and maternity, race, religion or belief, sex, or sexual orientation.\n\n*Allied Global Marketing is proud to be an equal opportunity workplace. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, or any other status protected under federal, state or local law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements.*",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Advertising Services and Marketing Services",
-   "key": "allied global marketing|partnerships manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-06",
-   "is_new": true
-  },
-  {
-   "title": "Senior UK VIP and Partnerships Manager",
-   "company": "Charlotte Tilbury Beauty",
+   "title": "Communications Manager - Europe",
+   "company": "Shield",
    "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-05",
-   "url": "https://www.linkedin.com/jobs/view/4490721324",
+   "contract": "fulltime",
+   "date_posted": "2026-12-06",
+   "url": "https://www.linkedin.com/jobs/view/4491097734",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "charlotte tilbury beauty|senior vip and partnerships manager",
+   "key": "shield|communications manager europe",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-06",
-   "is_new": true
+   "first_seen": "2026-11-13",
+   "is_new": false
   },
   {
-   "title": "Social Media Marketing Manager",
+   "title": "Content Manager",
    "company": "Morgan McKinley",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
+   "location": "London, UK",
+   "salary_min": 45000.0,
+   "salary_max": 50000.0,
+   "salary_text": "£45,000–£50,000",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-05",
-   "url": "https://www.linkedin.com/jobs/view/4497734995",
+   "contract": "full_time",
+   "date_posted": "2026-12-06",
+   "url": "https://www.adzuna.co.uk/jobs/details/5992270209?utm_medium=api",
    "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "morgan mckinley|social media marketing manager",
+   "key": "morgan mckinley|content manager",
    "sources": [
-    "linkedin"
+    "adzuna"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-06",
-   "is_new": true
+   "first_seen": "2026-11-24",
+   "is_new": false
   },
   {
    "title": "Digital Marketing Manager - German Speaking",
@@ -189,13 +159,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-06",
    "url": "https://www.linkedin.com/jobs/view/4488579636",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Financial Services",
+   "company_industry": "",
    "key": "macquarie|wealth product marketing manager",
    "sources": [
     "linkedin"
@@ -254,30 +224,6 @@
   },
   {
    "title": "Brand Manager",
-   "company": "Checkout.com",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-05",
-   "url": "https://www.linkedin.com/jobs/view/4488963074",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "checkout com|brand manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-14",
-   "is_new": false
-  },
-  {
-   "title": "Brand Manager",
    "company": "Edgewell Personal Care",
    "location": "London, England, UK",
    "salary_min": null,
@@ -293,6 +239,30 @@
    "company_size": "",
    "company_industry": "Personal Care Product Manufacturing",
    "key": "edgewell personal care|brand manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-14",
+   "is_new": false
+  },
+  {
+   "title": "Brand Manager",
+   "company": "Checkout.com",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4488963074",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "checkout com|brand manager",
    "sources": [
     "linkedin"
    ],
@@ -339,37 +309,13 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Artificial Intelligence",
    "key": "navan|field marketing manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-14",
-   "is_new": false
-  },
-  {
-   "title": "Field Marketing Manager",
-   "company": "ACAMS",
-   "location": "London, England, UK",
-   "salary_min": 60000.0,
-   "salary_max": 75000.0,
-   "salary_text": "£60,000–£75,000",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-05",
-   "url": "https://www.linkedin.com/jobs/view/4489014480",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "acams|field marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-11",
    "is_new": false
   },
   {
@@ -381,38 +327,14 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-05",
    "url": "https://www.linkedin.com/jobs/view/4489823967",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Software Development",
    "key": "dext|integrated campaigns manager b2b saas",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-05",
-   "is_new": false
-  },
-  {
-   "title": "Lifecycle Marketing Manager",
-   "company": "Sentinel",
-   "location": "London Area, UK",
-   "salary_min": 87750.0,
-   "salary_max": 92625.0,
-   "salary_text": "£87,750–£92,625",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "contract",
-   "date_posted": "2026-12-05",
-   "url": "https://www.linkedin.com/jobs/view/4496177028",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Entertainment Providers and Computer Games",
-   "key": "sentinel|lifecycle marketing manager",
    "sources": [
     "linkedin"
    ],
@@ -440,9 +362,7 @@
    "sources": [
     "linkedin"
    ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4490742285"
-   ],
+   "other_urls": [],
    "first_seen": "2026-11-14",
    "is_new": false
   },
@@ -495,30 +415,6 @@
    "is_new": false
   },
   {
-   "title": "Marketing Operations Manager",
-   "company": "Mimecast",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-05",
-   "url": "https://www.linkedin.com/jobs/view/4483138022",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "IT Services and IT Consulting, Software Development, and Computer and Network Security",
-   "key": "mimecast|marketing operations manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
    "title": "Marketing Strategist - EMEALA",
    "company": "Daktronics",
    "location": "London, England, UK",
@@ -527,7 +423,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-05",
    "url": "https://www.linkedin.com/jobs/view/4487556911",
    "description": "",
@@ -540,30 +436,6 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-14",
-   "is_new": false
-  },
-  {
-   "title": "Partner Marketing Manager",
-   "company": "Aries Global",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-05",
-   "url": "https://www.linkedin.com/jobs/view/4494766458",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "aries global|partner marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-25",
    "is_new": false
   },
   {
@@ -591,54 +463,6 @@
    "is_new": false
   },
   {
-   "title": "Retention Marketing Lead, Europe",
-   "company": "Vuori",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-05",
-   "url": "https://www.linkedin.com/jobs/view/4490776378",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "vuori|retention marketing lead europe",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-14",
-   "is_new": false
-  },
-  {
-   "title": "Senior Business Development Manager,, Amazon Devices sales and marketing",
-   "company": "Amazon.com",
-   "location": "London, ENG, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-05",
-   "url": "https://uk.indeed.com/viewjob?jk=e982faf841719a2a",
-   "description": "",
-   "apply_url": "https://www.amazon.jobs/jobs/10621213/senior-business-development-manager-amazon-devices-sales-and-marketing?cmpid=DA_INAD200785B",
-   "company_size": "10,000+",
-   "company_industry": "Internet And Software",
-   "key": "amazon com|senior business development manager amazon devices sales and marketing",
-   "sources": [
-    "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-05",
-   "is_new": false
-  },
-  {
    "title": "Senior Field Marketing & ABM Manager, EMEA",
    "company": "Serval",
    "location": "London, England, UK",
@@ -663,30 +487,6 @@
    "is_new": false
   },
   {
-   "title": "Senior Internal Communications Manager, EMEA & UK",
-   "company": "Ashurst Perkins Coie",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-05",
-   "url": "https://www.linkedin.com/jobs/view/4480669295",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Law Practice",
-   "key": "ashurst perkins coie|senior internal communications manager emea",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-14",
-   "is_new": false
-  },
-  {
    "title": "Senior Manager, Content (12m FTC)",
    "company": "Checkout.com",
    "location": "London, England, UK",
@@ -695,7 +495,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-05",
    "url": "https://www.linkedin.com/jobs/view/4488947773",
    "description": "",
@@ -719,13 +519,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "contract",
+   "contract": "",
    "date_posted": "2026-12-05",
    "url": "https://www.linkedin.com/jobs/view/4490753208",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Advertising Services",
+   "company_industry": "",
    "key": "mci|senior marketing manager maternity cover",
    "sources": [
     "linkedin"
@@ -773,7 +573,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Computer and Network Security",
    "key": "checkmarx|senior regional marketing manager",
    "sources": [
     "linkedin"
@@ -791,13 +591,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-05",
    "url": "https://www.linkedin.com/jobs/view/4474787564",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Manufacturing",
    "key": "church dwight|shopper marketing manager",
    "sources": [
     "linkedin"
