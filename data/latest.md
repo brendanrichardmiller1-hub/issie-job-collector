@@ -1,52 +1,8 @@
-# Jobs collected 2026-12-05 (50 new)
+# Jobs collected 2026-12-06 (6 new)
 
-- **AVP/Corporate Communications Manager** — AllianceBernstein — salary not stated — London, England, UK — posted 2026-12-05 — linkedin — https://www.linkedin.com/jobs/view/4490738800
-- **Ben's Original RTH Marketing Manager** — Mars — £62,466 — London, England, UK — posted 2026-12-05 — linkedin, indeed, adzuna — https://www.linkedin.com/jobs/view/4497515548
-- **Communications and Campaigns Officer** — London Borough of Barking and Dagenham — £47,262 — London, ENG, UK — posted 2026-12-05 — indeed — https://uk.indeed.com/viewjob?jk=e1539a7a3884e81b
-- **Integrated Campaigns Manager - B2B SaaS** — Dext — salary not stated — London, England, UK — posted 2026-12-05 — linkedin — https://www.linkedin.com/jobs/view/4489823967
-- **Lifecycle Marketing Manager** — Sentinel — salary not stated — London Area, UK — posted 2026-12-05 — linkedin — https://www.linkedin.com/jobs/view/4496177028
-- **Marketing Manager (Digital & Campaigns)** — Ballymore — salary not stated — London, England, UK — posted 2026-12-05 — linkedin — https://www.linkedin.com/jobs/view/4490768185
-- **Marketing Transformation Manager** — Barclays — salary not stated — London, ENG, UK — posted 2026-12-05 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=2192db2161d5eed5
-- **PR and Communications Manager** — Fieldfisher LLP — salary not stated — London, ENG, UK — posted 2026-12-05 — indeed — https://uk.indeed.com/viewjob?jk=a20b8bad5b0956dd
-- **Senior Brand Manager, Malts & Irish** — Brown-Forman — salary not stated — London, ENG, UK — posted 2026-12-05 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=6cb5c1fd8edf4853
-- **Senior Business Development Manager,, Amazon Devices sales and marketing** — Amazon.com — salary not stated — London, ENG, UK — posted 2026-12-05 — indeed — https://uk.indeed.com/viewjob?jk=e982faf841719a2a
-- **Brand & Social Specialist** — Wuffes — salary not stated — London, ENG, UK — posted 2026-12-04 — indeed — https://uk.indeed.com/viewjob?jk=e693faa682a17d58
-- **Brand Implementation Manager** — Pertemps London — £62,832–£80,250 — London — posted 2026-12-04 — reed — https://www.reed.co.uk/jobs/brand-implementation-manager/57652030
-- **Brand Implementation Project Manager** — Pertemps London — £52,047–£63,513 — London — posted 2026-12-04 — reed — https://www.reed.co.uk/jobs/brand-implementation-project-manager/57651998
-- **Brand Manager** — 3Search — salary not stated — London Area, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4496133831
-- **Brand Manager** — Pertemps Network Group — £62,832–£80,250 — London Area, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4496140330
-- **Brand Manager - Retail Hair** — Wella — salary not stated — London, ENG, UK — posted 2026-12-04 — indeed — https://uk.indeed.com/viewjob?jk=d057ec25b18e57df
-- **Brand Manager - Retail Hair** — Wella Company — salary not stated — London, England, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4496111626
-- **Brand and Marketing Manager** — Vertage — salary not stated — London Area, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4498547266
-- **Branding and Product Marketing Lead** — Orbio AI — salary not stated — London Area, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4498554005
-- **Campaigns Manager, Penguin General** — Penguin Random House UK — salary not stated — London Area, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4498559073
-- **Content & Partnerships Manager** — the7stars and Bountiful Cow — salary not stated — London, ENG, UK — posted 2026-12-04 — indeed — https://uk.indeed.com/viewjob?jk=13d73b17a2c6db84
-- **Corporate Communications Manager** — Version 1 — salary not stated — London, England, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4496104157
-- **Customer Comms Manager - Retention** — Sky — salary not stated — London Area, UK — posted 2026-12-04 — linkedin, indeed — https://www.linkedin.com/jobs/view/4498558196
-- **Digital Marketing Manager** — The AA — salary not stated — London, ENG, UK — posted 2026-12-04 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=7f8e576119ec6a2f
-- **Distribution Marketing Manager** — Exclaimer — salary not stated — London, England, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4496117141
-- **EUK Marketing Manager** — OX Group Global — salary not stated — Hackney, England, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4497551204
-- **Email Marketing Manager - Maternity Cover** — Victoria and Albert Museum — £45,000 — London, ENG, UK — posted 2026-12-04 — indeed — https://uk.indeed.com/viewjob?jk=4cb93f6aa1e481b9
-- **Founding Marketing Lead** — UK Startup Jobs — salary not stated — London, England, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4497578607
-- **IB Marketing - Operations Manager** — UBS — salary not stated — London, ENG, UK — posted 2026-12-04 — indeed — https://uk.indeed.com/viewjob?jk=468ac9ee4539a69b
-- **Integrated Marketing Manager** — VMA Group — salary not stated — City Of London, England, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4496130279
-- **Internal Communications Manager** — ABL group — £65,000 — London, ENG, UK — posted 2026-12-04 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=6a59477727501c13
-- **International Lifecycle Marketing Manager** — oura — salary not stated — London, ENG, UK — posted 2026-12-04 — indeed — https://uk.indeed.com/viewjob?jk=ef5a8fb7f07840e7
-- **Loyalty,Fleet & Marketing Analytics Head** — Shell — salary not stated — London, ENG, UK — posted 2026-12-04 — indeed — https://uk.indeed.com/viewjob?jk=fde21a47ecc859b4
-- **Marketing Executive** — Berkeley Group — salary not stated — London, ENG, UK — posted 2026-12-04 — indeed — https://uk.indeed.com/viewjob?jk=7de038f966c19e16
-- **Marketing Lead - London Market** — Markel Corporation — salary not stated — London, ENG, UK — posted 2026-12-04 — indeed — https://uk.indeed.com/viewjob?jk=7a4291ce421ec691
-- **Marketing Lead, Make-Ready Editions (12m FTC)** — Avant Arte — £60,000–£70,000 — London, ENG, UK — posted 2026-12-04 — indeed — https://uk.indeed.com/viewjob?jk=9565e01ac81b8359
-- **Marketing Manager** — Vertex Resourcing — £60,000–£70,000 — London Area, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4497536425
-- **Marketing Manager - FINEX** — WTW — salary not stated — London, England, UK — posted 2026-12-04 — linkedin, indeed — https://www.linkedin.com/jobs/view/4498829043
-- **Marketing Manager - Temporary Role** — Kisaco Research — salary not stated — London, ENG, UK — posted 2026-12-04 — indeed — https://uk.indeed.com/viewjob?jk=d46aa6c1ba4ecb6a
-- **Marketing Manager, EMEA** — CoreWeave — salary not stated — London, England, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4496141220
-- **Marketing Officer (Performance and Digital Marketing)** — UCL — £44,861–£55,099 — London, ENG, UK — posted 2026-12-04 — indeed — https://uk.indeed.com/viewjob?jk=064712f6cc9c407e
-- **Marketing Specialist** — VantagePoint — salary not stated — London, ENG, UK — posted 2026-12-04 — indeed — https://uk.indeed.com/viewjob?jk=da15a8e17e55846a
-- **PR & Communications Manager** — Joseph Hage Aaronson & Bremen LLP — salary not stated — London Area, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4498569691
-- **Regional Growth Marketing Leader, EMEA** — Chainalysis — salary not stated — London, England, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4498561164
-- **Senior Brand Manager** — Vertical Advantage — salary not stated — Greater London, England, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4498528989
-- **Senior Brand Manager (Rebrand) – Contract** — IntaPeople: STEM Recruitment — salary not stated — London Area, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4498588553
-- **Senior Customer Marketing Manager - Customer Growth** — HiBob — salary not stated — Greater London, England, UK — posted 2026-12-04 — linkedin — https://www.linkedin.com/jobs/view/4498547377
-- **Senior Marketing & Business Development Manager** — Ambition Europe Limited — salary not stated — London — posted 2026-12-04 — reed — https://www.reed.co.uk/jobs/senior-marketing-business-development-manager/57649192
-- **Social Creative Manager, Brand Creative Studio, EMEA** — Netflix — salary not stated — London, ENG, UK — posted 2026-12-04 — indeed — https://uk.indeed.com/viewjob?jk=a16609620680b8a1
-- **T-Ads Senior Manager, Regional Marketing (EMEA)** — Blis — salary not stated — London, ENG, UK — posted 2026-12-04 — indeed — https://uk.indeed.com/viewjob?jk=dddf2bcfc41c0fa1
+- **Brand & Creative Lead** — Simmer — £65,000–£85,000 — Greater London, England, UK — posted 2026-12-05 — linkedin — https://www.linkedin.com/jobs/view/4496170397
+- **Creator Marketing Manager (French-speaking)** — Whatnot — £60,000–£90,000 — London, England, UK — posted 2026-12-05 — linkedin — https://www.linkedin.com/jobs/view/4446006033
+- **Marketing Manager** — Digitas UK — salary not stated — London, England, UK — posted 2026-12-05 — linkedin — https://www.linkedin.com/jobs/view/4454281870
+- **Partnerships Manager** — Allied Global Marketing — salary not stated — Greater London, England, UK — posted 2026-12-05 — linkedin — https://www.linkedin.com/jobs/view/4491017857
+- **Senior UK VIP and Partnerships Manager** — Charlotte Tilbury Beauty — salary not stated — London, England, UK — posted 2026-12-05 — linkedin — https://www.linkedin.com/jobs/view/4490721324
+- **Social Media Marketing Manager** — Morgan McKinley — salary not stated — London Area, UK — posted 2026-12-05 — linkedin — https://www.linkedin.com/jobs/view/4497734995
