@@ -1,9 +1,12 @@
-# Jobs collected 2026-12-06 (7 new)
+# Jobs collected 2026-12-07 (10 new)
 
-- **Creative Marketing & Growth Lead** — Palava — salary not stated — London Area, UK — posted 2026-12-06 — linkedin — https://www.linkedin.com/jobs/view/4498963963
-- **SEO Marketing Manager [AQ-29890]** — Aquent — salary not stated — London, England, UK — posted 2026-12-06 — linkedin — https://www.linkedin.com/jobs/view/4496409340
-- **Senior Manager, EMEA Marketing** — Clio — salary not stated — London Area, UK — posted 2026-12-06 — linkedin — https://www.linkedin.com/jobs/view/4437539796
-- **Brand & Creative Lead** — Simmer — £65,000–£85,000 — Greater London, England, UK — posted 2026-12-05 — linkedin — https://www.linkedin.com/jobs/view/4496170397
-- **Creator Marketing Manager (French-speaking)** — Whatnot — salary not stated — London, England, UK — posted 2026-12-05 — linkedin — https://www.linkedin.com/jobs/view/4446006033
-- **Marketing Manager** — Digitas UK — salary not stated — London, England, UK — posted 2026-12-05 — linkedin — https://www.linkedin.com/jobs/view/4454281870
-- **Social Media Marketing Manager** — Morgan McKinley — salary not stated — London Area, UK — posted 2026-12-05 — linkedin — https://www.linkedin.com/jobs/view/4497734995
+- **Brand Implementation Manager** — Yolk Recruitment Ltd — £35–£44 — London — posted 2026-12-07 — reed — https://www.reed.co.uk/jobs/brand-implementation-manager/57655738
+- **Content & Social Strategist** — Journey Digital — £60,000–£90,000 — London, ENG, UK — posted 2026-12-07 — indeed — https://uk.indeed.com/viewjob?jk=37a5ed667b1ab76d
+- **Content Marketing Manager at Consumer Brands startup (£50-65k)** — Jumpstart — £50,000–£65,000 — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499238470
+- **Creative Content & Marketing Manager** — Blank Space Recruitment — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4496438798
+- **GroupCo - Product Marketing Manager** — Aries Global — salary not stated — London, ENG, UK — posted 2026-12-07 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=b1859c6385e81688
+- **Growth Marketing Manager** — Confidential Tech Jobs — salary not stated — Greater London, England, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4496452369
+- **Local Marketing Manager** — John Lewis & Partners — £47,000–£73,500 — London, ENG, UK — posted 2026-12-07 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=7215d0b7879a8627
+- **Marketing Strategist** — idpp — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4496450344
+- **Regional Senior Marketing Specialist** — ACROBiosystems — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4389079447
+- **Brand Partnerships Manager, Retail Lifestyle - Global Business Solutions - London** — TikTok — salary not stated — London, England, UK — posted 2026-12-06 — linkedin — https://www.linkedin.com/jobs/view/4488614159
