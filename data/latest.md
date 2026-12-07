@@ -1,12 +1,37 @@
-# Jobs collected 2026-12-07 (10 new)
+# Jobs collected 2026-12-07 (35 new)
 
+- **Brand Implementation Manager** — Morgan Hunt Recruitment — £62,783–£80,250 — London — posted 2026-12-07 — reed — https://www.reed.co.uk/jobs/brand-implementation-manager/57656631
 - **Brand Implementation Manager** — Yolk Recruitment Ltd — £35–£44 — London — posted 2026-12-07 — reed — https://www.reed.co.uk/jobs/brand-implementation-manager/57655738
+- **Brand Manager at Marketplace startup (£40-55k)** — Jumpstart — £40,000–£55,000 — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499233721
+- **Brand Manager at VC backed Health & Wellness startup (£40-55k)** — Jumpstart — £40,000–£55,000 — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499231906
+- **Campaign Manager** — Morgan McKinley — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4497734995
 - **Content & Social Strategist** — Journey Digital — £60,000–£90,000 — London, ENG, UK — posted 2026-12-07 — indeed — https://uk.indeed.com/viewjob?jk=37a5ed667b1ab76d
 - **Content Marketing Manager at Consumer Brands startup (£50-65k)** — Jumpstart — £50,000–£65,000 — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499238470
+- **Content Marketing Manager at Legal Tech startup** — Jumpstart — £50,000–£70,000 — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499247011
 - **Creative Content & Marketing Manager** — Blank Space Recruitment — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4496438798
-- **GroupCo - Product Marketing Manager** — Aries Global — salary not stated — London, ENG, UK — posted 2026-12-07 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=b1859c6385e81688
+- **Editorial and Content Manager** — Royal College of Paediatrics and Child Health (RCPCH) — salary not stated — City Of London, England, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499242520
+- **Global Customer Marketing Manager** — TOPdesk — £48,000–£66,000 — London, England, UK — posted 2026-12-07 — linkedin, indeed — https://www.linkedin.com/jobs/view/4498425365
+- **GroupCo - Product Marketing Manager** — Aries Global — salary not stated — London, England, UK — posted 2026-12-07 — linkedin, indeed — https://www.linkedin.com/jobs/view/4498042107
 - **Growth Marketing Manager** — Confidential Tech Jobs — salary not stated — Greater London, England, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4496452369
-- **Local Marketing Manager** — John Lewis & Partners — £47,000–£73,500 — London, ENG, UK — posted 2026-12-07 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=7215d0b7879a8627
+- **Growth Marketing Manager - Corporate Banking** — Evolution Growth Partners — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4498463712
+- **Growth Marketing Manager at PropTech startup** — Jumpstart — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499244202
+- **Local Marketing Manager** — John Lewis & Partners — £47,000–£73,500 — London, England, UK — posted 2026-12-07 — linkedin, indeed — https://www.linkedin.com/jobs/view/4498074513
+- **Marketing Advisor - Leading Global Law Firm** — Talent Frame — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4498473020
+- **Marketing Lead at Consumer Brands startup (£45-55k)** — Jumpstart — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499248115
+- **Marketing Manager at Consumer Brands startup (£40-50k)** — Jumpstart — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499239588
+- **Marketing Manager at Fitness Tech startup** — Jumpstart — £40,000–£50,000 — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499240589
+- **Marketing Manager at edtech startup** — Jumpstart — £40,000–£45,000 — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499245149
 - **Marketing Strategist** — idpp — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4496450344
-- **Regional Senior Marketing Specialist** — ACROBiosystems — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4389079447
+- **PR & Communications Manager at Consumer Brands startup** — Jumpstart — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499230936
+- **PR & Communications Manager at PropTech startup** — Jumpstart — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499243302
+- **PR & Communications Manager at VC backed Fintech startup (£35-45k)** — Jumpstart — £35,000–£45,000 — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499248112
+- **Performance Creative Strategist** — iwoca — salary not stated — London, England, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499241534
+- **Product Marketing Senior Lead** — The Economist — salary not stated — London, England, UK — posted 2026-12-07 — linkedin, indeed — https://www.linkedin.com/jobs/view/4496465118
+- **Senior Brand Marketing Manager** — Tottenham Hotspur Football Club — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4496453401
+- **Senior Communications Manager** — The Guardian — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499247526
+- **Senior Marketing Executive** — Optima Recruitment — £40,000–£45,000 — Kingston Upon Thames — posted 2026-12-07 — reed — https://www.reed.co.uk/jobs/senior-marketing-executive/57656918
+- **Senior Marketing Manager at Fintech startup (£60-85k)** — Jumpstart — salary not stated — London Area, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4499232680
+- **Senior Product Marketing Executive** — The Economist — salary not stated — London, England, UK — posted 2026-12-07 — linkedin, indeed — https://www.linkedin.com/jobs/view/4496449672
+- **Senior Regional Marketing Manager** — Deepki — salary not stated — London, England, UK — posted 2026-12-07 — linkedin — https://www.linkedin.com/jobs/view/4441199946
+- **Senior Staff Marketing Events Manager** — Shield — salary not stated — London, ENG, UK — posted 2026-12-07 — indeed — https://uk.indeed.com/viewjob?jk=b0657a8f5d79dd5b
 - **Brand Partnerships Manager, Retail Lifestyle - Global Business Solutions - London** — TikTok — salary not stated — London, England, UK — posted 2026-12-06 — linkedin — https://www.linkedin.com/jobs/view/4488614159
