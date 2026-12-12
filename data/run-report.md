@@ -1,15 +1,15 @@
-# Run report — 2026-12-12 15:39 UTC
+# Run report — 2026-12-12 18:17 UTC
 
 ## Sources
-- **linkedin**: 180 raw results — error: response status code 429 (blocked: use a proxy)
-- **indeed**: 203 raw results
+- **linkedin**: 170 raw results — error: response status code 429 (blocked: use a proxy)
+- **indeed**: 169 raw results
 - **reed**: 47 jobs posted in the last 2 days
 - **adzuna**: 50 results from the last day (1 call(s) max per run)
-- **employer job boards**: 9 boards read, 379 open roles in total (before filtering)
+- **employer job boards**: 9 boards read, 380 open roles in total (before filtering)
   - boards that failed (check the name in config.yml): Lendable (ashby/lendable: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-boa)
 
 ## Totals
-- raw results: 859
-- dropped by filters: {'location': 25, 'title': 597, 'salary': 2}
-- unique jobs after filters: 84
-- new in the last ~24h: 15
+- raw results: 816
+- dropped by filters: {'title': 594, 'location': 24, 'salary': 2}
+- unique jobs after filters: 71
+- new in the last ~24h: 14

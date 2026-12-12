@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-12T15:39:14.837509+00:00",
+ "generated_at": "2026-12-12T18:17:38.123707+00:00",
  "window_start": "2026-12-11",
  "counts": {
-  "raw": 859,
-  "after_filters": 84,
-  "new_in_window": 15,
+  "raw": 816,
+  "after_filters": 71,
+  "new_in_window": 14,
   "dropped": {
-   "location": 25,
-   "title": 597,
+   "title": 594,
+   "location": 24,
    "salary": 2
   }
  },
@@ -63,7 +63,7 @@
   {
    "title": "Integrated Marketing Manager, EMEA",
    "company": "Meta",
-   "location": "London, England, UK",
+   "location": "London, ENG, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -71,19 +71,43 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-12",
-   "url": "https://www.linkedin.com/jobs/view/4499564118",
+   "url": "https://uk.indeed.com/viewjob?jk=beb55960afc93cb3",
    "description": "Come help us bring our AI Wearables and Reality Labs products to the world. The UK will be your primary market, with opportunities to support other EMEA markets as the plans evolve. You will help shape the UK marketing strategy for AI Wearables, leading integrated campaigns and product launches. You will bridge global and local teams, adapting Global work to resonate with UK audiences as well as developing UK campaigns from the ground up. You'll thrive in this role if you’re someone who thinks big and enjoys getting hands-on to deliver world-class work in a fast-moving environment.  \n  \n  \n\n### **Integrated Marketing Manager, EMEA Responsibilities:**\n\n* Contribute to the integrated marketing strategy for Wearables in the UK, translating global brand priorities and product launch plans into locally relevant marketing plans\n* Identify and shape opportunities to grow Wearables in the UK by working with internal and external research partners to understand how consumers think about and use emerging technology\n* Lead defined go-to-market workstreams for new product launches and existing-product growth, translating positioning and messaging into UK channel and activation plans\n* Lead full-funnel campaigns from brief through activation across relevant channels (digital, content, social, PR and communications, events, and retail) localizing global assets where relevant\n* Coordinate cross-functional teams for UK Wearables, bringing together product marketing, product, comms, creative, media, research, retail, and agencies to ensure alignment\n* Drive creative development, managing external agencies and creative partners to deliver work that meets defined campaign objectives on time and on budget\n* Support Wearables activations at selected UK industry and cultural events and build relationships with relevant partners and stakeholders\n* Coordinate campaign measurement with insights and analytics partners, using the results to optimise spend and improve outcomes\n* Effectively communicate up/down/across the organization to foster partnerships and advocacy of marketing plans\n\n  \n  \n  \n\n### **Minimum Qualifications:**\n\n* Experience operating across global, matrixed, cross-functional teams, influencing stakeholders and aligning points of view\n* Experience making decisions and driving projects forward when requirements or priorities are evolving, by defining scope, identifying risks, and aligning stakeholders\n\n  \n  \n  \n\n### **Preferred Qualifications:**\n\n* Experience developing EMEA regional strategies and leading multi country initiatives\n* Experience developing original creative concepts for positioning and campaigns at scale\n* Experience adhering to and implementing responsible, ethical AI practices (e.g., risk assessment, bias mitigation, quality and accuracy reviews)\n* Demonstrated ability to integrate AI tools to optimize/redesign workflows and drive measurable impact (e.g., efficiency gains, quality improvements)\n* Experience delivering integrated launches that include experiential, retail, or telecom partner marketing\n* Demonstrated ongoing AI skill development (e.g., prompt/context engineering, agent orchestration) and staying current with emerging AI technologies\n* Experience marketing consumer hardware, wearables, or new/emerging technology categories\n* Experience localising global brand and product platforms for the UK, including adapting messaging, creative assets, and channel strategies to align with the UK media, marketing, creative, and retail landscape\n* Creative flair to bring fresh ideas to positioning and campaigns at scale\n\n  \n  \n  \n\n### **About Meta:**\n\nMeta builds technologies that help people connect, find communities, and grow businesses. When Facebook launched in 2004, it changed the way people connect. Apps like Messenger, Instagram and WhatsApp further empowered billions around the world. Now, Meta is moving beyond 2D screens toward immersive experiences like augmented and virtual reality to help build the next evolution in social technology. People who choose to build their careers by building with us at Meta help shape a future that will take us beyond what digital connection makes possible today—beyond the constraints of screens, the limits of distance, and even the rules of physics.  \n  \n  \n  \n  \n  \n  \nIndividual compensation is determined by skills, qualifications, experience, and location. Compensation details listed in this posting reflect the base hourly rate, monthly rate, or annual salary only, and do not include bonus, equity or sales incentives, if applicable. In addition to base compensation, Meta offers benefits. Learn more about benefits at Meta.",
-   "apply_url": "",
-   "company_size": "",
+   "apply_url": "https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000006Z37UAE&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1494988839238671%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3Dba131826-f5a1-11f1-bda7-3b12ca4fca53%26rx_job%3Da1KiE0000006Z37UAE%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261212T180408Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic",
+   "company_size": "10,000+",
    "company_industry": "",
    "key": "meta|integrated marketing manager emea",
    "sources": [
-    "linkedin",
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "other_urls": [
-    "https://uk.indeed.com/viewjob?jk=beb55960afc93cb3"
+    "https://www.linkedin.com/jobs/view/4499564118"
    ],
+   "first_seen": "2026-12-12",
+   "is_new": true
+  },
+  {
+   "title": "Marketing & E-commerce Manager",
+   "company": "Peak 21",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4500564958",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "peak 21|marketing e commerce manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
    "first_seen": "2026-12-12",
    "is_new": true
   },
@@ -144,14 +168,38 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-12",
    "url": "https://www.linkedin.com/jobs/view/4501707330",
-   "description": "**We're on a mission**\nEvery business grows through a CRM and a direct line to its customers. Healthcare, and pharmacy most of all, is the one place that never happened. It was too hard to build, too hard to distribute, and too hard to do compliantly. Customer data sits idle whilst running a community healthcare business continues to become structurally tighter.\n  \n  \nWe're on a mission to change that. We are the compliant data layer for community healthcare: the system that lets a pharmacy use the patient data it already holds to grow revenue and relationships, compliantly, on the clinical system it already runs.\n  \n  \nThis is already working. Pharmlogic is NHS-assured, integrated and lives in hundreds of pharmacies nationwide, and we've powered millions of patient communications.\n  \n  \n**The role**\nYou will run marketing across the board: brand and social, the website, copy across everything we put out, how we explain the product, and the campaigns that keep our pharmacy customers engaged. You own the channels and you set the standard for how Pharmlogic sounds and looks.\n  \n  \nYou report to the CEO and work closely with the founding team. This is a hands-on role for a generalist who can write, ship, and run several channels at once without waiting to be told. You are early, and the function is yours to shape.\n  \n  \n**The problems you'll own**\n\n* Carrying the message: Take our vision, the why behind Pharmlogic, and make it land with the people we exist for. You translate what we believe into words that busy healthcare teams trust and can act on.\n* Communicating in a regulated space: Everything we put out can be read by healthcare professionals, other stakeholders and by patients. You write with the clarity, accuracy and care that demands, where compliant and compelling are the same standard, not a trade-off.\n* Our voice, everywhere: Own how Pharmlogic sounds across social, the website, campaigns and the product itself. One voice, centred on the vision, consistent wherever someone meets us.\n* From product to message: Turn what we build into messaging tailored to all stakeholders in a busy healthcare team that can be immediately understood. You make the complex simple without sacrificing value.\n* The customer journey: Own the communications that take a pharmacy from signed to thriving, engaged, getting full value, and staying, so the story we tell is the experience they have.\n* Knowing what works: Measure what you put out, double down on what performs, and feed what you learn back into how we market, sell and build.\n* Pharmlogic in the room: with the team at sector events, from the stand and the materials to the follow-up, so the people we meet in person get the same clear story as everyone else, and conversations turn into pipeline.\n\n**This could be for you if**\n\n* You're an excellent communicator, above all. Writing is the craft at the centre of this job. You make complex things simple without making them shallow, you have taste, and it shows in everything you put out.\n* You've done lifecycle and product marketing in high-pace SaaS. You know how to take what a product does and turn it into a message people act on, and how to run the journey from signed customer to engaged advocate. That experience is what lets you move fast here from day one.\n* You thrive on the team's success. You get more from a customer win or a teammate's great launch than from your own byline. Small team, shared scoreboard.\n* You share the vision. You believe every healthcare business should be able to understand its customers and improve care for them while staying viable. If that sentence resonates rather than reads as marketing, this will feel like your work, not just a job.\n* You ship at startup pace. You put things out, learn, and go again, rather than polishing one thing for a month, and you do it without waiting for a brief.\n* Tooling fluency helps. Comfort with a CMS, email platforms, CRMs and basic design is a real advantage.\n\n**What You'll Get**\nYou'll be joining a fast-growing company and a small, sharp team focused on making community healthcare thrive.\n  \n  \n\n* Competitive salary + up to £5,000 in share options\n* Private medical insurance\n* Flexible, hybrid working\n* 28 days of holiday plus bank holidays, and up to 4 weeks a year working from anywhere",
+   "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
    "key": "pharmlogic|product marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-12",
+   "is_new": true
+  },
+  {
+   "title": "Product Marketing Manager [AQ-30763]",
+   "company": "Aquent",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4499560442",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "aquent|product marketing manager aq 30763",
    "sources": [
     "linkedin"
    ],
@@ -184,27 +232,6 @@
    "is_new": true
   },
   {
-   "title": "Senior Event Marketing Manager",
-   "company": "Rubrik",
-   "location": "London, UK",
-   "salary_min": 59834.47,
-   "salary_max": 59834.47,
-   "salary_text": "£59,834",
-   "salary_is_estimate": true,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-12",
-   "url": "https://www.adzuna.co.uk/jobs/details/6001357935?utm_medium=api",
-   "description": "The team works on creating meaningful face-to-face connections with customers through events that generate pipeline and build relationships. What you will do Lead creative concept, budget and delivery of flagship in-person event Forward EMEA Plan and execute major tradeshows like it-sa and Infosec from start to finish Shape quarterly virtual summits around regional needs and drive follow-up Partner with sales leaders to build event plans with… Full job description and one-click apply on Keyword…",
-   "key": "rubrik|senior event marketing manager",
-   "sources": [
-    "adzuna"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-12",
-   "is_new": true
-  },
-  {
    "title": "Senior Marketing Executive PNE",
    "company": "CloserStill Media Germany GmbH",
    "location": "London, England, UK",
@@ -213,13 +240,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-12",
    "url": "https://www.linkedin.com/jobs/view/4499517442",
-   "description": "",
+   "description": "**Who We Are**\nAt CloserStill, we strive to deliver the best. We’re on a mission to be the most dynamic B2B events and communities business in every market we serve, bringing people together to learn, connect and grow.\n  \n  \nOperating across five regions, we power over 200 market-leading events, publications and brands across Technology, Healthcare, Learning and HR, and Future Transport & Infrastructure.\n  \n  \nBut what truly sets us apart is our people.\n  \n  \nOur teams are diverse, driven, and united by a shared commitment to excellence. Rooted in our core values of ownership, empathy, teamwork, integrity, and determination, we empower every employee to grow, shape their own path and make a meaningful impact.\n  \n  \nJoining CloserStill means being part of something bigger - not just building events, but creating opportunities, connections, and lasting value for the communities we serve.\n  \n  \n**The Role**\n**WHO WE ARE LOOKING FOR:**\n**About You**\nCloserStill Media reserves the right to request a DBS or credit check should the role require it.\n  \n  \n**Diversity And Inclusion**\n*CloserStill Media embrace diversity in all its forms and are committed to continuing to develop a diverse and inclusive environment that encourages collaboration and innovation.*\n*We are an equal opportunity employer. All applicants will be considered for employment based on merit without attention to age, ethnicity, religion or beliefs, sexual orientation, gender identity, family or parental status or disability status.*\n*We are committed to ensuring an inclusive and accessible recruitment process. If you require any reasonable adjustments at any stage, don't hesitate to get in touch with our HR team at*\n*hr@closerstillmedia.com*\n*.*",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Events Services",
    "key": "closerstill media germany gmbh|senior marketing executive pne",
    "sources": [
     "linkedin"
@@ -325,52 +352,28 @@
    "is_new": true
   },
   {
-   "title": "Senior Creative Strategist",
-   "company": "Soar With Us",
-   "location": "Greater London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
+   "title": "Brand and Content Manager",
+   "company": "Canvas Offices",
+   "location": "London, England, UK",
+   "salary_min": 48000.0,
+   "salary_max": 58000.0,
+   "salary_text": "£48,000–£58,000",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500137964",
+   "contract": "fulltime",
+   "date_posted": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4490153514",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
-   "key": "soar with us|senior creative strategist",
+   "company_industry": "Leasing Non-residential Real Estate",
+   "key": "canvas offices|brand and content manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-12",
-   "is_new": true
-  },
-  {
-   "title": "Senior Marketing Account Manager (maternity cover)",
-   "company": "Mobius Industries",
-   "location": "Greater London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501374189",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "mobius industries|senior marketing account manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-12",
-   "is_new": true
+   "first_seen": "2026-11-17",
+   "is_new": false
   },
   {
    "title": "Communications & Design Manager",
@@ -381,13 +384,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-12",
    "url": "https://www.linkedin.com/jobs/view/4485643182",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Insurance",
    "key": "lockton|communications design manager",
    "sources": [
     "linkedin"
@@ -397,24 +400,27 @@
    "is_new": false
   },
   {
-   "title": "Field Marketing Manager",
-   "company": "Convera",
-   "location": "London, UK",
-   "salary_min": 38260.26,
-   "salary_max": 38260.26,
-   "salary_text": "£38,260",
-   "salary_is_estimate": true,
+   "title": "Creative Lead",
+   "company": "LemFi",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "full_time permanent",
+   "contract": "",
    "date_posted": "2026-12-12",
-   "url": "https://www.adzuna.co.uk/jobs/details/6001357924?utm_medium=api",
+   "url": "https://www.linkedin.com/jobs/view/4492980121",
    "description": "",
-   "key": "convera|field marketing manager",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "lemfi|creative lead",
    "sources": [
-    "adzuna"
+    "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-08",
+   "first_seen": "2026-11-21",
    "is_new": false
   },
   {
@@ -445,24 +451,27 @@
    "is_new": false
   },
   {
-   "title": "Manager, Client Marketing",
-   "company": "WPP Media",
-   "location": "London, UK",
-   "salary_min": 35174.23,
-   "salary_max": 35174.23,
-   "salary_text": "£35,174",
-   "salary_is_estimate": true,
+   "title": "LAB Marketing Manager",
+   "company": "Boston Consulting Group (BCG)",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-12",
-   "url": "https://www.adzuna.co.uk/jobs/details/6001357932?utm_medium=api",
+   "url": "https://www.linkedin.com/jobs/view/4492824213",
    "description": "",
-   "key": "wpp media|manager client marketing",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Business Consulting and Services",
+   "key": "boston consulting|lab marketing manager",
    "sources": [
-    "adzuna"
+    "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-09",
+   "first_seen": "2026-11-21",
    "is_new": false
   },
   {
@@ -504,7 +513,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Software Development",
+   "company_industry": "",
    "key": "synthesia|principal product marketing manager",
    "sources": [
     "linkedin",
@@ -517,24 +526,54 @@
    "is_new": false
   },
   {
-   "title": "Product Marketing Manager",
-   "company": "Orbus Software",
-   "location": "London, UK",
-   "salary_min": 71335.95,
-   "salary_max": 71335.95,
-   "salary_text": "£71,336",
-   "salary_is_estimate": true,
-   "work_pattern": "",
-   "contract": "",
+   "title": "Principal Product Marketing Manager, API",
+   "company": "Synthesia",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "Hybrid",
+   "contract": "FullTime",
    "date_posted": "2026-12-12",
-   "url": "https://www.adzuna.co.uk/jobs/details/6001357934?utm_medium=api",
+   "url": "https://www.linkedin.com/jobs/view/4459645047",
    "description": "",
-   "key": "orbus software|product marketing manager",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "synthesia|principal product marketing manager api",
    "sources": [
-    "adzuna"
+    "linkedin",
+    "Synthesia careers"
+   ],
+   "other_urls": [
+    "https://jobs.ashbyhq.com/synthesia/9126e40f-ff2c-4cf7-b696-67c3787983cc"
+   ],
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "title": "Product Marketing Manager, AI Governance (EMEA)",
+   "company": "Kong",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4485223810",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "kong|product marketing manager ai governance",
+   "sources": [
+    "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-10",
+   "first_seen": "2026-11-20",
    "is_new": false
   },
   {
@@ -552,7 +591,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Software Development",
+   "company_industry": "",
    "key": "lovable|product marketing manager growth",
    "sources": [
     "linkedin"
@@ -683,44 +722,20 @@
   },
   {
    "title": "Brand Manager",
-   "company": "Lindt & Sprungli UK&I",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501372428",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "lindt sprungli i|brand manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
-   "title": "Brand Manager",
    "company": "WeAreAspire",
    "location": "City Of London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
+   "salary_min": 40000.0,
+   "salary_max": 55000.0,
+   "salary_text": "£40,000–£55,000",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "contract",
    "date_posted": "2026-12-11",
    "url": "https://www.linkedin.com/jobs/view/4499167745",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Consumer Services",
    "key": "weareaspire|brand manager",
    "sources": [
     "linkedin"
@@ -786,7 +801,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-11",
    "url": "https://www.linkedin.com/jobs/view/4501394158",
    "description": "",
@@ -802,54 +817,6 @@
    "is_new": false
   },
   {
-   "title": "Creative Operations Manager (12-15 month maternity cover)",
-   "company": "StudioXAG",
-   "location": "London, ENG, UK",
-   "salary_min": 45000.0,
-   "salary_max": 55000.0,
-   "salary_text": "£45,000–£55,000",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "contract",
-   "date_posted": "2026-12-11",
-   "url": "https://uk.indeed.com/viewjob?jk=ce22aa5b4be95c36",
-   "description": "",
-   "apply_url": "https://apply.workable.com/j/0502570CC4",
-   "company_size": "",
-   "company_industry": "",
-   "key": "studioxag|creative operations manager",
-   "sources": [
-    "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
-   "title": "Digital Marketing Manager",
-   "company": "AXA UK",
-   "location": "London, ENG, UK",
-   "salary_min": null,
-   "salary_max": 60000.0,
-   "salary_text": "£60,000",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-11",
-   "url": "https://uk.indeed.com/viewjob?jk=4334c9e21cd66857",
-   "description": "",
-   "apply_url": "https://careers.axa.co.uk/careers-uk/jobs/31998?lang=en-us&previousLocale=en-US",
-   "company_size": "5,001 to 10,000",
-   "company_industry": "",
-   "key": "axa|digital marketing manager",
-   "sources": [
-    "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
    "title": "Digital Marketing Manager 12 month FTC",
    "company": "Transport for London",
    "location": "London, England, UK",
@@ -858,7 +825,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "contract",
    "date_posted": "2026-12-11",
    "url": "https://www.linkedin.com/jobs/view/4500177746",
    "description": "",
@@ -874,9 +841,9 @@
    "is_new": false
   },
   {
-   "title": "Field/Partner Marketing Manager - EMEA",
-   "company": "Teleport",
-   "location": "London, England, UK",
+   "title": "Digital Marketing Performance Manager - £65,000 - £70,000",
+   "company": "Blu Digital",
+   "location": "London Area, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -884,17 +851,17 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4492771728",
+   "url": "https://www.linkedin.com/jobs/view/4494563169",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "teleport|field partner marketing manager emea",
+   "key": "blu digital|digital marketing performance manager 65 000 70 000",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-11-20",
+   "first_seen": "2026-12-01",
    "is_new": false
   },
   {
@@ -912,7 +879,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Computer and Network Security",
    "key": "tryhackme|growth product marketing manager",
    "sources": [
     "linkedin"
@@ -922,39 +889,15 @@
    "is_new": false
   },
   {
-   "title": "Growth Marketing & Demand Generation Manager",
-   "company": "Sagacity",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501385133",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "sagacity|growth marketing demand generation manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
    "title": "In-House PR & Communications Manager | Creative Agency",
    "company": "Reuben Sinclair | Sales, Marketing, PR, Data and Digital Recruitment",
    "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
+   "salary_min": 55000.0,
+   "salary_max": 65000.0,
+   "salary_text": "£55,000–£65,000",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-11",
    "url": "https://www.linkedin.com/jobs/view/4499503363",
    "description": "",
@@ -984,37 +927,13 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "IT Services and IT Consulting",
+   "company_industry": "",
    "key": "eclerx|integrated marketing lead telecom media entertainment",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-20",
-   "is_new": false
-  },
-  {
-   "title": "International Senior Trade Marketing Manager (SEPHORA)",
-   "company": "Fable and Mane",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499170233",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Personal Care Product Manufacturing",
-   "key": "fable and mane|international senior trade marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-11",
    "is_new": false
   },
   {
@@ -1049,13 +968,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-11",
    "url": "https://www.linkedin.com/jobs/view/4488147094",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Hospitality",
+   "company_industry": "",
    "key": "bite talent|local marketing manager",
    "sources": [
     "linkedin"
@@ -1065,81 +984,9 @@
    "is_new": false
   },
   {
-   "title": "Marketing Content Manager",
-   "company": "Omnea",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500154419",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Software Development",
-   "key": "omnea|marketing content manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
-   "title": "Marketing Manager",
-   "company": "FMCG HQ™",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500161118",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "fmcg hq|marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
-   "title": "Marketing Manager",
-   "company": "Epsilon",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4492514795",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Advertising Services",
-   "key": "epsilon|marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
    "title": "Marketing Manager",
    "company": "Regent College London",
-   "location": "London, England, UK",
+   "location": "London, ENG, UK",
    "salary_min": null,
    "salary_max": 55000.0,
    "salary_text": "£55,000",
@@ -1147,19 +994,16 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4500153927",
+   "url": "https://uk.indeed.com/viewjob?jk=d8c6bf5a622141c9",
    "description": "",
-   "apply_url": "",
+   "apply_url": "https://regentcollegelondon.applytojob.com/apply/KGw5GXfrY0/Marketing-Manager?source=INDE&~",
    "company_size": "",
-   "company_industry": "Higher Education",
+   "company_industry": "",
    "key": "regent college london|marketing manager",
    "sources": [
-    "linkedin",
     "indeed"
    ],
-   "other_urls": [
-    "https://uk.indeed.com/viewjob?jk=d8c6bf5a622141c9"
-   ],
+   "other_urls": [],
    "first_seen": "2026-11-18",
    "is_new": false
   },
@@ -1178,7 +1022,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Food and Beverage Services",
+   "company_industry": "",
    "key": "bol foods|marketing manager",
    "sources": [
     "linkedin"
@@ -1188,36 +1032,33 @@
    "is_new": false
   },
   {
-   "title": "Marketing Manager - Asset Owners - EMEA",
-   "company": "Clearwater Analytics",
+   "title": "Marketing Manager",
+   "company": "Epsilon",
    "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4499198058",
+   "url": "https://www.linkedin.com/jobs/view/4492514795",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Software Development",
-   "key": "clearwater analytics|marketing manager asset owners emea",
+   "company_industry": "",
+   "key": "epsilon|marketing manager",
    "sources": [
-    "linkedin",
-    "indeed"
+    "linkedin"
    ],
-   "other_urls": [
-    "https://uk.indeed.com/viewjob?jk=39f3cf7522eac288"
-   ],
+   "other_urls": [],
    "first_seen": "2026-12-11",
    "is_new": false
   },
   {
-   "title": "Marketing and Business Development Manager",
-   "company": "Walkers",
-   "location": "London Area, UK",
+   "title": "Marketing Manager - Asset Owners - EMEA",
+   "company": "Clearwater Analytics (CWAN)",
+   "location": "London, ENG, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -1225,17 +1066,20 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4492738558",
+   "url": "https://uk.indeed.com/viewjob?jk=39f3cf7522eac288",
    "description": "",
-   "apply_url": "",
-   "company_size": "",
+   "apply_url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---London/Field-Marketing-Specialist---Asset-Owners---EMEA_R12531-1",
+   "company_size": "1,001 to 5,000",
    "company_industry": "",
-   "key": "walkers|marketing and business development manager",
+   "key": "clearwater analytics|marketing manager asset owners emea",
    "sources": [
+    "indeed",
     "linkedin"
    ],
-   "other_urls": [],
-   "first_seen": "2026-11-20",
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4499198058"
+   ],
+   "first_seen": "2026-12-11",
    "is_new": false
   },
   {
@@ -1277,7 +1121,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Technology, Information and Internet",
    "key": "charlotte tilbury beauty|product marketing manager",
    "sources": [
     "linkedin"
@@ -1295,7 +1139,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-11",
    "url": "https://www.linkedin.com/jobs/view/4501379774",
    "description": "",
@@ -1305,54 +1149,6 @@
    "key": "forsyth barnes|product marketing manager",
    "sources": [
     "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
-   "title": "Regional Marketing Lead - UKI",
-   "company": "Amplitude",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501383273",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "amplitude|regional marketing lead uki",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-01",
-   "is_new": false
-  },
-  {
-   "title": "Rimmel Brand Manager - 1 Year Contract",
-   "company": "Coty",
-   "location": "London, ENG, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "internship",
-   "date_posted": "2026-12-11",
-   "url": "https://uk.indeed.com/viewjob?jk=24e090c37ead526d",
-   "description": "",
-   "apply_url": "https://careers.coty.com/job/London-Rimmel-Brand-Manager-1-Year-Contract-LND-SW19-4DR/1465423533/",
-   "company_size": "10,000+",
-   "company_industry": "",
-   "key": "coty|rimmel brand manager 1 year contract",
-   "sources": [
-    "indeed"
    ],
    "other_urls": [],
    "first_seen": "2026-12-11",
@@ -1385,7 +1181,7 @@
   {
    "title": "Senior Associate - International Impact Marketing, Firmwide Impact Marketing & Communications (FIMC)",
    "company": "JPMorganChase",
-   "location": "London, ENG, UK",
+   "location": "Greater London, England, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -1393,19 +1189,16 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-11",
-   "url": "https://uk.indeed.com/viewjob?jk=148ac9e90eeca545",
+   "url": "https://www.linkedin.com/jobs/view/4501388553",
    "description": "",
-   "apply_url": "https://JPMorganChase.contacthr.com/154505013",
-   "company_size": "10,000+",
-   "company_industry": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Financial Services",
    "key": "jpmorganchase|senior associate international impact marketing firmwide impact marketing communications",
    "sources": [
-    "indeed",
     "linkedin"
    ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4501388553"
-   ],
+   "other_urls": [],
    "first_seen": "2026-12-11",
    "is_new": false
   },
@@ -1434,30 +1227,6 @@
    "is_new": false
   },
   {
-   "title": "Senior Digital Marketing Executive",
-   "company": "Larbey Evans",
-   "location": "City Of London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501364809",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Staffing and Recruiting",
-   "key": "larbey evans|senior digital marketing executive",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
    "title": "Senior Digital Marketing Specialist - Up to £45k - Political Party",
    "company": "Blu Digital",
    "location": "London Area, UK",
@@ -1466,13 +1235,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-11",
    "url": "https://www.linkedin.com/jobs/view/4496482597",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Public Policy Offices, Marketing Services, and Professional Services",
+   "company_industry": "",
    "key": "blu digital|senior digital marketing specialist up to 45k political party",
    "sources": [
     "linkedin"
@@ -1496,7 +1265,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Staffing and Recruiting",
    "key": "planet pharma|senior manager haem car t brand manager",
    "sources": [
     "linkedin"
@@ -1538,7 +1307,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-11",
    "url": "https://www.linkedin.com/jobs/view/4499196140",
    "description": "",
@@ -1551,30 +1320,6 @@
    ],
    "other_urls": [],
    "first_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
-   "title": "Senior Technical Product Marketing Manager, Inference",
-   "company": "Verda",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501358889",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Technology, Information and Internet",
-   "key": "verda|senior technical product marketing manager inference",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-10",
    "is_new": false
   },
   {
@@ -1644,30 +1389,6 @@
    "key": "wearegrip|social media manager",
    "sources": [
     "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
-   "title": "Social Media Marketing Manager",
-   "company": "UKLASH",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-11",
-   "url": "https://www.linkedin.com/jobs/view/4501360237",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "uklash|social media marketing manager",
-   "sources": [
-    "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-11",
@@ -1883,27 +1604,6 @@
    "key": "deliveroo|strategy operations manager subscription partnerships",
    "sources": [
     "Deliveroo careers"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "title": "Principal Product Marketing Manager, API",
-   "company": "Synthesia",
-   "location": "London",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "Hybrid",
-   "contract": "FullTime",
-   "date_posted": "2026-08-26",
-   "url": "https://jobs.ashbyhq.com/synthesia/9126e40f-ff2c-4cf7-b696-67c3787983cc",
-   "description": "",
-   "key": "synthesia|principal product marketing manager api",
-   "sources": [
-    "Synthesia careers"
    ],
    "other_urls": [],
    "first_seen": "2026-11-07",
