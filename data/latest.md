@@ -1,10 +1,33 @@
-# Jobs collected 2026-12-13 (8 new)
+# Jobs collected 2026-12-14 (31 new)
 
-- **Content Planner** — Whalar — £37,736 (estimate) — London, UK — posted 2026-12-13 — adzuna — https://www.adzuna.co.uk/jobs/details/6002667537?utm_medium=api
-- **Marketing Communications Manager** — euNetworks — £47,229 (estimate) — London, UK — posted 2026-12-13 — adzuna — https://www.adzuna.co.uk/jobs/details/6002667543?utm_medium=api
-- **Marketing Programs Specialist EMEA** — Rubrik — £62,039 (estimate) — London, UK — posted 2026-12-13 — adzuna — https://www.adzuna.co.uk/jobs/details/6002667555?utm_medium=api
-- **Principal Medical Writer - Healthcare Communications** — Dynamic Talent Consulting — £60,000–£70,000 — London Area, UK — posted 2026-12-13 — linkedin — https://www.linkedin.com/jobs/view/4499905585
-- **Senior Account Manager - Medical Communications** — Dynamic Talent Consulting — £46,000–£55,000 — London Area, UK — posted 2026-12-13 — linkedin — https://www.linkedin.com/jobs/view/4499597866
-- **Strategic Partnerships Development Manager [AQ-30920]** — Aquent — £103,350 — London, England, UK — posted 2026-12-13 — linkedin — https://www.linkedin.com/jobs/view/4499907273
-- **Business Development and Marketing Manager** — Montessori Community School — £30,000–£45,000 — London, ENG, UK — posted 2026-12-12 — indeed — https://uk.indeed.com/viewjob?jk=279a97ebeaccf519
-- **Campaign Monetization Specialist – TikTok Shop (Third Party Associate)** — TikTok — salary not stated — London, England, UK — posted 2026-12-12 — linkedin — https://www.linkedin.com/jobs/view/4500588448
+- **Acting Marketing and Brand Lead** — Battersea — salary not stated — London Area, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4499978158
+- **Brand Activation Lead - UK (m/f/d)** — HOLY — salary not stated — London, England, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4500301128
+- **Commercial Marketing Manager** — Major Players | B Corp™ — salary not stated — London, England, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4501934916
+- **Content Marketing Manager at AI startup (£50-65k)** — Jumpstart — £50,000–£65,000 — London Area, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4501946778
+- **Digital Communications Manager** — MADE Careers — £60,000–£80,000 — London Area, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4501984068
+- **Digital Marketing Manager 12 mth FTC** — Stopgap - Marketing, Digital & Creative Recruitment — salary not stated — Greater London, England, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4499967200
+- **Embedded Creative Programme Manager - FTC** — Monks — salary not stated — London, ENG, UK — posted 2026-12-14 — indeed — https://uk.indeed.com/viewjob?jk=4f084868d2974f64
+- **Employer Branding Specialist (Remote)** — Adecco  — £25 — London — posted 2026-12-14 — reed — https://www.reed.co.uk/jobs/employer-branding-specialist-remote/57682153
+- **Finance Manager (Global Marketing)** — Charlotte Tilbury — £55,365 (estimate) — London, UK — posted 2026-12-14 — adzuna — https://www.adzuna.co.uk/jobs/details/6003838304?utm_medium=api
+- **Growth & Creator Marketing Manager at menstrual health startup (£30-40k)** — Jumpstart — salary not stated — London Area, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4501948701
+- **Growth Marketing Lead - UK (m/f/d)** — HOLY — salary not stated — London, England, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4499986697
+- **Marketing Campaign Manager** — Armstrong Lloyd - Marketing & Sales Recruitment — £65,000–£70,000 — London Area, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4500963925
+- **Marketing Executive** — carwow — salary not stated — London, ENG, UK — posted 2026-12-14 — indeed — https://uk.indeed.com/viewjob?jk=cf7e45bc4ee35fe9
+- **Marketing Lead - Crypto / Digital Assets Platform** — Atherton Stone — salary not stated — London Area, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4499991485
+- **Marketing Lead at EdTech startup (£45-55k)** — Jumpstart — £45,000–£55,000 — London Area, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4501963212
+- **Marketing Manager at Sport & Fitness startup (£40-50k)** — Jumpstart — salary not stated — London Area, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4501958190
+- **Marketing Operations Manager** — Disguise — salary not stated — London Area, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4499984905
+- **PR & Communications Manager at Fintech startup (£35-45k)** — Jumpstart — salary not stated — London Area, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4501953590
+- **PR & Communications Manager at Health & Wellness startup (£35-45k)** — Jumpstart — salary not stated — London Area, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4501947532
+- **Product Marketing Manager** — TOPdesk — £70,000–£75,000 — London, England, UK — posted 2026-12-14 — linkedin, indeed — https://www.linkedin.com/jobs/view/4501245233
+- **Public Affairs & Campaigns Manager** — Nest Pensions — salary not stated — Greater London, England, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4501218889
+- **Public Relations Account Manager, Fashion Communications** — KARLA OTTO — salary not stated — London, England, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4501949648
+- **Senior Campaign Manager** — dunnhumby — salary not stated — London, ENG, UK — posted 2026-12-14 — indeed — https://uk.indeed.com/viewjob?jk=35b61359177d60df
+- **Senior Communications Manager - Channel 4 News** — ITN — salary not stated — London Area, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4501964256
+- **Senior Corporate Communications Manager (12-month maternity cover)** — 3Search — £50,000–£55,000 — London Area, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4499961794
+- **Senior Manager, Enterprise Content Marketing** — Multiverse — salary not stated — London, ENG, UK — posted 2026-12-14 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=de6d47be8c7fcabd
+- **Senior Manager, Integrated Marketing, Hotels.com (UK & France)** — Expedia Group — salary not stated — London, ENG, UK — posted 2026-12-14 — indeed — https://uk.indeed.com/viewjob?jk=ed644dea38e7e114
+- **Senior Marketing Executive - 12 Month FTC** — Better Placed — salary not stated — Greater London, England, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4501946929
+- **Senior Marketing and Communications Business Partner - Group Protection** — Jobs via eFinancialCareers — salary not stated — London, England, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4500974485
+- **Senior, Channel and Commercial Marketing** — Dr. Martens plc — salary not stated — London Area, UK — posted 2026-12-14 — linkedin — https://www.linkedin.com/jobs/view/4485145916
+- **Supervisor, Content Marketing, UK&I** — The Walt Disney Company — salary not stated — London, ENG, UK — posted 2026-12-14 — indeed — https://uk.indeed.com/viewjob?jk=fa4f3ac34e9c57c8
