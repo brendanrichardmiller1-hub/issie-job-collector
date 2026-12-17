@@ -1,29 +1,32 @@
-# Jobs collected 2026-12-17 (27 new)
+# Jobs collected 2026-12-17 (30 new)
 
-- **Area Manager in London - London's Leading Boutique Fitness Brand** — Love Recruitment — £38,287 (estimate) — Waterloo, South East London — posted 2026-12-17 — adzuna — https://www.adzuna.co.uk/jobs/details/6007713879?utm_medium=api
+- **Brand Manager - Relocate to Gibraltar** — Entain — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=49a6f2421b682b6a
 - **Category Manager, Indirect Procurement – Marketing & Professional Services** — World Fuel — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=362d7ccb3cc3661b
-- **Change & Communications Lead** — BDO — £63,927 (estimate) — Farringdon, Central London — posted 2026-12-17 — adzuna — https://www.adzuna.co.uk/jobs/land/ad/6007893591?se=EBp37-r58RGPctMhXdx7aA&utm_medium=api&v=5DD2001A0DFCE3E0CBCF7FE446BCE60211D6898F
-- **Finance Transformation Change and Comms Manager** — Bupa — £65,604 (estimate) — Central London, London — posted 2026-12-17 — adzuna — https://www.adzuna.co.uk/jobs/details/6007708273?utm_medium=api
-- **Freelance Communications Consultant (NGO & International Development)** — Hire Digital — £54,840 (estimate) — London, UK — posted 2026-12-17 — adzuna — https://www.adzuna.co.uk/jobs/details/6007716239?utm_medium=api
+- **Marketing Manager** — Qing Fibre ltd. — salary not stated — Greater London, England, UK — posted 2026-12-17 — linkedin — https://www.linkedin.com/jobs/view/4502159515
+- **Marketing Manager** — The Zetter — salary not stated — London, England, UK — posted 2026-12-17 — linkedin — https://www.linkedin.com/jobs/view/4503461213
+- **Marketing Manager, Housing Events** — Ocean Media Group Ltd. — salary not stated — London Area, UK — posted 2026-12-17 — linkedin — https://www.linkedin.com/jobs/view/4501655845
+- **Partner Marketing Manager** — Convera — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=0998a82f367b3276
+- **Partnerships Executive** — Hertz — £47,584 (estimate) — Uxbridge, London — posted 2026-12-17 — adzuna — https://www.adzuna.co.uk/jobs/details/6007949277?utm_medium=api
 - **Project Communications Manager** — Groundwork London — salary not stated — London, England, UK — posted 2026-12-17 — linkedin — https://www.linkedin.com/jobs/view/4501641394
 - **Brand & Campaign Manager** — LGH Hotels Management Ltd — salary not stated — London, England, UK — posted 2026-12-16 — linkedin — https://www.linkedin.com/jobs/view/4503295265
-- **Brand Go-To-Market Manager** — FitFlop — £50,000–£55,000 — Hammersmith, England, UK — posted 2026-12-16 — linkedin — https://www.linkedin.com/jobs/view/4503235357
+- **Brand Go-To-Market Manager** — FitFlop — salary not stated — Hammersmith, England, UK — posted 2026-12-16 — linkedin — https://www.linkedin.com/jobs/view/4503235357
 - **Brand Manager, Campaigns EMEAI** — Sandisk — salary not stated — London, England, UK — posted 2026-12-16 — linkedin — https://www.linkedin.com/jobs/view/4503215984
 - **Campaign Manager** — JCDecaux — salary not stated — London, ENG, UK — posted 2026-12-16 — indeed — https://uk.indeed.com/viewjob?jk=479e5fd3b829f9be
+- **Communications & Campaign Manager (12 Month FTC)** — Smart Pension — salary not stated — London, England, UK — posted 2026-12-16 — linkedin — https://www.linkedin.com/jobs/view/4502195513
 - **Communications Manager** — QTS Data Centers — salary not stated — London, England, UK — posted 2026-12-16 — linkedin — https://www.linkedin.com/jobs/view/4503293194
 - **Digital Communications Lead** — Public Sector Resourcing — salary not stated — London, ENG, UK — posted 2026-12-16 — indeed — https://uk.indeed.com/viewjob?jk=95e697c23353fff3
-- **EMEA Marketing Manager, Actimize** — NiCE — salary not stated — London, ENG, UK — posted 2026-12-16 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=d3725b009cdb927b
+- **EMEA Marketing Manager, Actimize** — NiCE — salary not stated — London, ENG, UK — posted 2026-12-16 — indeed — https://uk.indeed.com/viewjob?jk=d3725b009cdb927b
+- **Finance Transformation Change and Comms Manager** — Bupa UK — salary not stated — London, England, UK — posted 2026-12-16 — linkedin — https://www.linkedin.com/jobs/view/4503236114
 - **Integrated Marketing Campaign Manager** — eClerx — salary not stated — London, ENG, UK — posted 2026-12-16 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=bfe01b1d35a795d5
-- **Partner Marketing Manager, Restaurants** — Deliveroo — salary not stated — London, England, UK — posted 2026-12-16 — linkedin, indeed, Deliveroo careers — https://www.linkedin.com/jobs/view/4502152980
-- **Principal Product Marketing Manager, Creation** — synthesia — salary not stated — London, ENG, UK — posted 2026-12-16 — indeed, linkedin, Synthesia careers — https://uk.indeed.com/viewjob?jk=339a801a36caaff5
+- **Partner Marketing Manager, Restaurants** — Deliveroo — salary not stated — London, ENG, UK — posted 2026-12-16 — indeed, linkedin, Deliveroo careers — https://uk.indeed.com/viewjob?jk=fc19529eb36c6e8b
+- **Principal Product Marketing Manager, Creation** — synthesia — salary not stated — London, ENG, UK — posted 2026-12-16 — indeed, Synthesia careers — https://uk.indeed.com/viewjob?jk=339a801a36caaff5
 - **Product Marketing Manager (Midweight)** — Chesamel Group — salary not stated — London Area, UK — posted 2026-12-16 — linkedin — https://www.linkedin.com/jobs/view/4502154352
-- **Senior Brand Specialist** — AMOREPACIFIC — salary not stated — London Area, UK — posted 2026-12-16 — linkedin — https://www.linkedin.com/jobs/view/4501196737
+- **Senior Brand Specialist** — AMOREPACIFIC — £35,000–£45,000 — London Area, UK — posted 2026-12-16 — linkedin — https://www.linkedin.com/jobs/view/4501196737
 - **Senior Brand and Content Marketing Manager** — NORY — salary not stated — London, ENG, UK — posted 2026-12-16 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=94a2c3a542da19a1
 - **Senior Content Manager** — CSC — salary not stated — London, ENG, UK — posted 2026-12-16 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=2ac415ec16fc9abd
-- **Senior Internal Communications Manager** — Sizewell C — £72,000–£75,000 — London, ENG, UK — posted 2026-12-16 — indeed — https://uk.indeed.com/viewjob?jk=1c8b3d48bfd38ebd
-- **Senior Marketing Manager - EMEA Executive Programs** — Datadog — salary not stated — London, ENG, UK — posted 2026-12-16 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=800a566981ebd41b
+- **Senior Internal Communications Manager** — Sizewell C — £72,000–£75,000 — London, ENG, UK — posted 2026-12-16 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=1c8b3d48bfd38ebd
+- **Senior Marketing Manager - EMEA Executive Programs** — Datadog — salary not stated — London, ENG, UK — posted 2026-12-16 — indeed — https://uk.indeed.com/viewjob?jk=800a566981ebd41b
 - **Senior Marketing Manager, Acquisition** — DMG Media — salary not stated — London, ENG, UK — posted 2026-12-16 — indeed — https://uk.indeed.com/viewjob?jk=08102249df27765a
-- **Senior Marketing Manager, Acquisition** — Daily Mail — salary not stated — London Area, UK — posted 2026-12-16 — linkedin — https://www.linkedin.com/jobs/view/4503225315
 - **Senior Product Marketing Manager** — Mistral AI — salary not stated — London, ENG, UK — posted 2026-12-16 — indeed — https://uk.indeed.com/viewjob?jk=c9dc34d8396dcfca
 - **Senior Product Marketing Manager** — Mistral — salary not stated — London, England, UK — posted 2026-12-16 — linkedin — https://www.linkedin.com/jobs/view/4503270980
 - **Senior Trade Marketing Manager** — Wella — salary not stated — London, ENG, UK — posted 2026-12-16 — indeed — https://uk.indeed.com/viewjob?jk=25333a5db214f7ed
