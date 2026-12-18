@@ -1,15 +1,20 @@
-# Jobs collected 2026-12-18 (35 new)
+# Jobs collected 2026-12-18 (40 new)
 
+- **Brand and Project Manager** — CDP — £39,525–£49,407 — London Area, UK — posted 2026-12-18 — linkedin — https://www.linkedin.com/jobs/view/4502090479
 - **Internal Communications Manager** — Balfour Beatty plc — salary not stated — London, England, UK — posted 2026-12-18 — linkedin, indeed — https://www.linkedin.com/jobs/view/4502030129
-- **Marketing & Partnerships Associate** — Metalchemy — £43,319 (estimate) — London, UK — posted 2026-12-18 — adzuna — https://www.adzuna.co.uk/jobs/details/6009138068?utm_medium=api
-- **ABM & Campaigns Manager** — Mention Me — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=74c8796fc8d3ed7b
+- **International Publicity Campaigns Manager (12-month Fixed Term Contract), International Publicity, Events and Creative Experiences** — Amazon.com — salary not stated — London, ENG, UK — posted 2026-12-18 — indeed — https://uk.indeed.com/viewjob?jk=590a16be04c4ec36
+- **International Publicity Campaigns Manager (12-month Fixed Term Contract), International Publicity, Events and Creative Experiences** — Amazon UK Services Ltd. — £41,112 (estimate) — London, UK — posted 2026-12-18 — adzuna — https://www.adzuna.co.uk/jobs/details/6009337984?utm_medium=api
+- **Marketing Lead (B482DE9)** — Referment — salary not stated — London, England, UK — posted 2026-12-18 — linkedin — https://www.linkedin.com/jobs/view/4503916122
+- **Marketing Manager (2E9D1C0)** — Referment — salary not stated — London, England, UK — posted 2026-12-18 — linkedin — https://www.linkedin.com/jobs/view/4503909523
+- **Trade Marketing Manager (Injectables)** — Healthxchange — salary not stated — London, England, UK — posted 2026-12-18 — linkedin — https://www.linkedin.com/jobs/view/4502051950
+- **ABM & Campaigns Manager** — Mention Me — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=74c8796fc8d3ed7b
 - **Brand Activation & Experience Manager** — Fashion Executive Search Co — salary not stated — London Area, UK — posted 2026-12-17 — linkedin — https://www.linkedin.com/jobs/view/4503772222
 - **Campaigns Performance Manager - FTC until Feb 2028** — RX — salary not stated — Richmond, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=d550f95ac90be3a1
 - **Communications Manager** — Condé Nast — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=3dfac4d65992799a
 - **Communications Manager** — Consumer Additions and Consumer Exec — salary not stated — London Area, UK — posted 2026-12-17 — linkedin — https://www.linkedin.com/jobs/view/4501689596
 - **Communications Officer** — Health Services Laboratories (HSL) — £50,000 — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=0a373b483dfdd5d4
 - **Content and Communications Manager** — Liv-ex — salary not stated — London Area, UK — posted 2026-12-17 — linkedin — https://www.linkedin.com/jobs/view/4503480644
-- **Corporate Communications & PR Manager – Global Toys & Entertainment** — Premier — £65,000–£70,000 — London Area, UK — posted 2026-12-17 — linkedin — https://www.linkedin.com/jobs/view/4501687900
+- **Corporate Communications & PR Manager – Global Toys & Entertainment** — Premier — salary not stated — London Area, UK — posted 2026-12-17 — linkedin — https://www.linkedin.com/jobs/view/4501687900
 - **Creative Project Manager (Content Production), London Req# 13268** — HH Global — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=b8d5944f3d1a5538
 - **European Lead - PR and Communications, CoStar Group - London** — CoStar Group — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=cba83a0b5dc715b8
 - **Global Brand Manager – Unibet** — FDJ UNITED — salary not stated — Greater London, England, UK — posted 2026-12-17 — linkedin — https://www.linkedin.com/jobs/view/4503708764
@@ -17,21 +22,21 @@
 - **International Communications Manager (London, United Kingdom)** — Figma — salary not stated — London, England, UK — posted 2026-12-17 — linkedin — https://www.linkedin.com/jobs/view/4502444422
 - **Manager, Events & Partnerships** — Universal Music Group — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=0d7acfafc29254be
 - **Marketing & BD Manager** — Ryder Reid Legal Ltd — salary not stated — London — posted 2026-12-17 — reed — https://www.reed.co.uk/jobs/marketing-bd-manager/57693774
+- **Marketing & BD Manager – Global Risks - Insurance Services** — DWF — salary not stated — London, England, UK — posted 2026-12-17 — linkedin — https://www.linkedin.com/jobs/view/4503490349
 - **Marketing Lead** — 10Pearls — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=9d14672df346422e
-- **Marketing Lead** — SAVA — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=eeaf587304aea27c
+- **Marketing Lead** — SAVA — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=eeaf587304aea27c
 - **Marketing Manager, Cell Press** — Elsevier — £49,000–£81,700 — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=7add3e5a84570b47
 - **Marketing Manager, Merchant Funded Promotions** — Deliveroo — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed, Deliveroo careers — https://uk.indeed.com/viewjob?jk=2aec9fe227b298e1
 - **Marketing and Events Manager - Flex by Grosvenor** — The Arterial Group — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=9020bd62b33bac77
 - **Senior Communications Manager, Global Beauty** — Dyson — salary not stated — London, England, UK — posted 2026-12-17 — linkedin — https://www.linkedin.com/jobs/view/4503721922
 - **Senior Manager, Enterprise Restaurant Partnerships** — Deliveroo — salary not stated — London, United Kingdom - Deliveroo — posted 2026-12-17 — Deliveroo careers — https://job-boards.greenhouse.io/deliveroo/jobs/8202454
 - **Senior Manager, Global Social & Influencer Marketing** — WeWork — salary not stated — London, England, UK — posted 2026-12-17 — linkedin — https://www.linkedin.com/jobs/view/4502006592
-- **Senior Manager, Product Marketing (London)** — Global Relay — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=11e4af1c178bdc1d
+- **Senior Manager, Product Marketing (London)** — Global Relay — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=11e4af1c178bdc1d
 - **Senior Marketing Manager** — The Zetter Hotel — £75,000 — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=6120a2628d585737
 - **Senior Marketing Manager - Events, 12 Month FTC** — Future — £35,000–£45,000 — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=9e10a4dc74f4c8c8
 - **Senior Marketing Manager - Trans-Global Events** — CLOSERSTILL MEDIA — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=d97d7340a1a629ce
 - **Senior Programmatic Campaign Manager** — JELLYFISH — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=41d6b15ff73a0808
 - **Social Content Strategist** — Dr Rasha Clinic — £50,000 — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=97c15e786307a1d4
 - **Social Creative Lead** — LIGANOVA GROUP GmbH — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=d36d0d28dc0f4d1b
-- **Social Media & Content Manager** — Ottolenghi Group — salary not stated — London, England, UK — posted 2026-12-17 — linkedin — https://www.linkedin.com/jobs/view/4503454627
 - **Trade Marketing Manager (Injectables)** — Healthxchange Pharmacy — salary not stated — London, ENG, UK — posted 2026-12-17 — indeed — https://uk.indeed.com/viewjob?jk=74ae3a70217f6d01
 - **UK Marketing & Growth Manager - FMCG / Beauty** — Allexo Search — £70,000–£80,000 — London, England, UK — posted 2026-12-17 — linkedin — https://www.linkedin.com/jobs/view/4503704498
