@@ -1,58 +1,16 @@
 {
- "generated_at": "2026-12-20T06:30:00.976119+00:00",
+ "generated_at": "2026-12-20T09:25:44.442536+00:00",
  "window_start": "2026-12-19",
  "counts": {
-  "raw": 744,
-  "after_filters": 49,
-  "new_in_window": 10,
+  "raw": 713,
+  "after_filters": 44,
+  "new_in_window": 8,
   "dropped": {
-   "title": 550,
+   "title": 558,
    "location": 20
   }
  },
  "jobs": [
-  {
-   "title": "Global Communications & Change Lead",
-   "company": "Jones Lang LaSalle Limited",
-   "location": "London, UK",
-   "salary_min": 78746.77,
-   "salary_max": 78746.77,
-   "salary_text": "£78,747",
-   "salary_is_estimate": true,
-   "work_pattern": "",
-   "contract": "contract",
-   "date_posted": "2026-12-20",
-   "url": "https://www.adzuna.co.uk/jobs/details/6011854190?utm_medium=api",
-   "description": "JLL empowers you to shape a brighter way . Our people at JLL are shaping the future of real estate for a better world by combining world class services, advisory and technology for our clients. We are committed to hiring the best, most talented people and empowering them to thrive, grow meaningful careers and to find a place where they belong. Whether you've got deep experience in commercial real estate, skilled trades or technology, or you're looking to apply your relevant experience to a new …",
-   "key": "jones lang lasalle|global communications change lead",
-   "sources": [
-    "adzuna"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-20",
-   "is_new": true
-  },
-  {
-   "title": "Media and Campaigns Officer",
-   "company": "Brackenberry",
-   "location": "London, UK",
-   "salary_min": 39368.48,
-   "salary_max": 39368.48,
-   "salary_text": "£39,368",
-   "salary_is_estimate": true,
-   "work_pattern": "",
-   "contract": "contract",
-   "date_posted": "2026-12-20",
-   "url": "https://www.adzuna.co.uk/jobs/details/6011852604?utm_medium=api",
-   "description": "We are working closely alongside a Local Authority in Lewisham to assist with the appointment of a Media and Campaigns Officer , on a 3-month contract , highly likely to be extended at clients discretion. Please apply with your CV for immediate consideration. Rate of Pay: £193.81 - £255.18 per day Summary: Lewisham Council is seeking an experienced Media and Campaigns Officer to support the planning and delivery of communications and creative marketing campaigns for Lewisham Council's flagship …",
-   "key": "brackenberry|media and campaigns officer",
-   "sources": [
-    "adzuna"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-20",
-   "is_new": true
-  },
   {
    "title": "Senior Marketing Manager | Luxury",
    "company": "Cranberry Panda",
@@ -102,30 +60,6 @@
    "is_new": true
   },
   {
-   "title": "Fractional Performance Creative Strategist",
-   "company": "TechNET",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-19",
-   "url": "https://www.linkedin.com/jobs/view/4496668331",
-   "description": "Fractional Performance Creative Strategist\n  \n  \n  \n  \nUnited Kingdom - London\n  \n  \nPosted: 01/12/2026\n  \n  \nSalary: £0.00 to £500.00 per Day\n  \n  \nID: 38210\\_BH\n  \n  \nSave\n  \n  \nShare\n  \n  \nApply\n  \n  \n  \nLogin\n**OR**\nRegister and apply\n  \n  \n**Fractional Creative Strategist | DTC Ecom Brand**\n**Remote (UK)**\n**3-Month Contract (Day Rate)**\nI'm working with a fast-growing, well-funded DTC brand looking for an experienced Creative Strategist to take ownership of its paid social creative strategy and help drive its next phase of growth.\n  \n  \n**The Role**\n\n* Own the creative strategy for Meta, across static, video and UGC content\n* Develop original, insight-led creative concepts, hooks and messaging\n* Build a structured creative testing framework\n* Write clear, actionable briefs for designers & creators\n* Analyse creative performance\n* Establish a repeatable creative process\n\n**Requirements**\n\n* 3+ years' experience in paid social creative strategy\n* Track record of developing successful Meta creative\n* Experience across both static and video advertising, including UGC.\n* Excellent creative briefing skills\n* Subscription experience is preferred\n\nSave\n  \n  \nShare\n  \n  \nApply\n  \n  \n  \nLogin\n**OR**\nRegister and apply",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "IT Services and IT Consulting",
-   "key": "technet|fractional performance creative strategist",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-20",
-   "is_new": true
-  },
-  {
    "title": "President - Sales and Marketing (Worldwide)",
    "company": "An Innovation-Driven Multinational with a Strong Global Footprint",
    "location": "London Area, UK",
@@ -142,6 +76,30 @@
    "company_size": "",
    "company_industry": "",
    "key": "an innovation driven multinational with a strong global footprint|president sales and marketing",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "title": "Senior Account Manager (Creative & Advertising)",
+   "company": "VodafoneThree",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-19",
+   "url": "https://www.linkedin.com/jobs/view/4502585769",
+   "description": "**Location:**\nThe Speechmark, London + Hybrid\n  \n  \n**Salary:**\nExcellent basic salary plus bonus and Vodafone benefits\n  \n  \n**Working hours:**\nFull time 37.5 hours per week – Monday to Friday\n  \n  \n**Hybrid**\nWe believe that through collaboration and connection with our colleagues we can achieve great things. Our hybrid working approach allows our people to work both in the office and at home, providing the flexibility and resources you need to succeed in your role. We don't require you to be in on specific days; instead, we ask people to come into the office 2-3 days each week, for at least 8 days per month. You should work with your line manager to understand what their expectations are for you, your specific role and your team.\n  \n  \n**Who We Are**\nWe’re here to build a network the UK can count on – one that connects people, places and potential. Because no matter where you live, what your background is, or how you get online – we think everyone deserves the same chance to stay connected, and with VodafoneThree, that future’s being built – today.\n  \n  \nWe’re creating more than the UK’s best network. We’re helping close the digital divide, empower communities and drive meaningful progress.\n  \n  \nWe believe that everyone should feel they belong. Whoever you are and whatever your story, there’s space for you here. We’re building a workplace where different perspectives are welcomed, voices are heard, and everyone feels safe to show up as themselves.\n  \n  \nYou’ll join a team that genuinely cares – about each other, about our customers, and about the future we’re building. From day one, you’ll be welcomed, valued and encouraged to bring your whole self to work.\n  \n  \n**Why VodafoneThree**\nJoin us and you’ll be at the heart of change. That means building responsibly, investing sustainably and creating opportunities that last.\n  \n  \nWe’re not just expanding connectivity; we’re reimagining what a connected nation looks like. With £11bn invested in 5G and digital infrastructure, your work will directly power businesses, services, and communities across the country.\n  \n  \nYou’ll work on real challenges, with real impact, across every corner of the country. Wherever you join us, whatever your role, you’ll be helping to build a future that works better for everyone.\n  \n  \nWe move at pace, because what we’re building matters – and we’re learning as we go. We’re proud of the progress we’ve made, but we’re just getting started.\n  \n  \nBe a part of our Consumer team where creating and developing products, services and propositions is at the forefront. From the way we interact with our customers, to how we communicate in our campaigns and create data-driven propositions, this is where some of our best ideas are brought to life.\n  \n  \n**What You'll Do**\nWe're looking for a Senior Account Manager to join Generation, VodafoneThree's in-house creative agency.\n  \n  \nThis is a creative and advertising agency account management role, rather than a sales-focused account management position.\n  \n  \nYou'll play a key role in bringing creative campaigns and projects to life, working closely with internal stakeholders and our creative, strategy, production and project management teams.\n  \n  \nFrom shaping briefs through to delivering multi-channel campaigns, you'll make sure projects run smoothly, creative work stays on track and everyone is working towards the same goal.\n  \n  \nYou'll have the opportunity to take ownership of your projects, build strong relationships across the business and support the development of more junior colleagues along the way.\n  \n  \n**Your key responsibilities will include:**\n\n* Manage the end-to-end delivery of multi-channel creative and advertising projects, ensuring work is delivered on time, on brief and within budget.\n* Build and manage relationships with internal stakeholders, acting as a key day-to-day contact throughout the creative process.\n* Work with stakeholders to develop and refine creative briefs, ensuring objectives, expectations and deliverables are clear before work begins.\n* Collaborate with creative, strategy, production and project management teams to keep projects moving and ensure everyone has the information they need.\n* Proactively identify potential challenges, manage day-to-day delivery issues and work with senior colleagues to resolve more complex challenges.\n* Oversee project timelines, budgets, status updates and reporting, keeping stakeholders informed throughout.\n* Support and guide junior account management colleagues, sharing knowledge and helping them develop their understanding of agency processes.\n\n**Who You Are**\nYou'll have experience working in a creative, advertising, integrated or in-house agency environment, with a strong understanding of how creative campaigns are developed and delivered.\n  \n  \nWe're looking for someone who understands the relationship between clients, account management and creative teams, and has experience managing projects from the initial brief through to final delivery.\n  \n  \n**You'll bring:**\n\n* Experience in a creative or advertising agency account management role, either within an external agency or an in-house creative team.\n* A track record of independently managing multi-channel creative or advertising projects from brief through to delivery.\n* Experience managing day-to-day client or stakeholder relationships, including communicating project progress and managing expectations.\n* An understanding of the creative development process, including how to interpret, challenge and develop effective creative briefs.\n* Experience coordinating multiple projects, managing timelines and balancing competing deadlines.\n* An understanding of project budgets, scope and the commercial considerations involved in delivering creative work.\n* Experience working collaboratively with creative, strategy, production and project management teams.\n* Experience supporting or guiding junior colleagues within an account management team.\n\n*Worri",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Information Services, IT Services and IT Consulting, and Telecommunications",
+   "key": "vodafonethree|senior account manager",
    "sources": [
     "linkedin"
    ],
@@ -249,6 +207,30 @@
    "is_new": true
   },
   {
+   "title": "Senior Marketing Manager, Europe",
+   "company": "Mindspace",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-20",
+   "url": "https://www.linkedin.com/jobs/view/4494489903",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Hospitality",
+   "key": "mindspace|senior marketing manager europe",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-16",
+   "is_new": false
+  },
+  {
    "title": "AI & Data-Led Growth Marketing Manager",
    "company": "Barclays",
    "location": "London, England, UK",
@@ -287,7 +269,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Software Development",
    "key": "underwriteme|avp marketing",
    "sources": [
     "linkedin"
@@ -311,32 +293,8 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Software Development",
+   "company_industry": "",
    "key": "strava|campaign operations manager emea",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-27",
-   "is_new": false
-  },
-  {
-   "title": "Creative Strategist",
-   "company": "Atherton Stone",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-19",
-   "url": "https://www.linkedin.com/jobs/view/4502584424",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Retail and Online and Mail Order Retail",
-   "key": "atherton stone|creative strategist",
    "sources": [
     "linkedin"
    ],
@@ -377,13 +335,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "parttime",
+   "contract": "",
    "date_posted": "2026-12-19",
    "url": "https://www.linkedin.com/jobs/view/4453385824",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Technology, Information and Internet",
+   "company_industry": "",
    "key": "begun|expert opportunity group brand manager",
    "sources": [
     "linkedin"
@@ -410,12 +368,10 @@
    "company_industry": "",
    "key": "ramp|field and events marketing manager",
    "sources": [
-    "indeed",
-    "linkedin"
+    "indeed"
    ],
    "other_urls": [
-    "https://uk.indeed.com/viewjob?jk=925709ee212f0646",
-    "https://www.linkedin.com/jobs/view/4504354008"
+    "https://uk.indeed.com/viewjob?jk=925709ee212f0646"
    ],
    "first_seen": "2026-12-19",
    "is_new": false
@@ -459,7 +415,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Technology, Information and Internet",
+   "company_industry": "",
    "key": "faculty|lead product marketing manager",
    "sources": [
     "linkedin"
@@ -483,7 +439,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Law Practice",
+   "company_industry": "",
    "key": "greenberg traurig london|marketing business development manager",
    "sources": [
     "linkedin"
@@ -517,30 +473,6 @@
    "is_new": false
   },
   {
-   "title": "OCE & Marketing Manager",
-   "company": "Takeda",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-19",
-   "url": "https://www.linkedin.com/jobs/view/4503331963",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "takeda|oce marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-19",
-   "is_new": false
-  },
-  {
    "title": "Principal Product Marketing Manager - B2B SaaS",
    "company": "Intuit",
    "location": "London, England, UK",
@@ -566,30 +498,6 @@
   },
   {
    "title": "Product Marketing Manager",
-   "company": "Easee",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-19",
-   "url": "https://www.linkedin.com/jobs/view/4501253426",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "easee|product marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-14",
-   "is_new": false
-  },
-  {
-   "title": "Product Marketing Manager",
    "company": "Duetto",
    "location": "London, England, UK",
    "salary_min": null,
@@ -603,7 +511,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Technology, Information and Internet",
+   "company_industry": "",
    "key": "duetto|product marketing manager",
    "sources": [
     "linkedin"
@@ -723,7 +631,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Technology, Information and Internet",
+   "company_industry": "",
    "key": "index exchange|senior field marketing manager ireland",
    "sources": [
     "linkedin"
@@ -747,37 +655,13 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Financial Services",
+   "company_industry": "",
    "key": "checkout com|senior manager events experiential marketing 18m ftc",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-28",
-   "is_new": false
-  },
-  {
-   "title": "Senior Manager, Office of the CEO - Executive Communications & Thought Leadership",
-   "company": "FactSet",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-19",
-   "url": "https://www.linkedin.com/jobs/view/4502590020",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Financial Services",
-   "key": "factset|senior manager office of the ceo executive communications thought leadership",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-19",
    "is_new": false
   },
   {
