@@ -1,16 +1,37 @@
 {
- "generated_at": "2026-12-20T09:25:44.442536+00:00",
+ "generated_at": "2026-12-20T11:04:43.854606+00:00",
  "window_start": "2026-12-19",
  "counts": {
-  "raw": 713,
-  "after_filters": 44,
-  "new_in_window": 8,
+  "raw": 779,
+  "after_filters": 47,
+  "new_in_window": 10,
   "dropped": {
-   "title": 558,
-   "location": 20
+   "location": 20,
+   "title": 598
   }
  },
  "jobs": [
+  {
+   "title": "Brand Manager RTD - Jack Daniels",
+   "company": "Brown-Forman Corporation",
+   "location": "London, UK",
+   "salary_min": 47863.46,
+   "salary_max": 47863.46,
+   "salary_text": "£47,863",
+   "salary_is_estimate": true,
+   "work_pattern": "",
+   "contract": "full_time",
+   "date_posted": "2026-12-20",
+   "url": "https://www.adzuna.co.uk/jobs/details/6012183976?utm_medium=api",
+   "description": "CURRENT EMPLOYEES, CONSULTANTS, AND AGENCY PARTNERS: If you currently work for Brown-Forman, please apply by clicking the Careers icon on the Workday portal. For best results, use Google Chrome to view this page. Quote from Hiring Manager Living life under your own terms is part of Jack Daniel’s maverick mantra and one the team lives and upholds daily. The pride and joy working for an iconic world class badge brand is purposeful, fun and rewarding! Meaningful Work From Day One As part of our am…",
+   "key": "brown forman corporation|brand manager rtd jack daniels",
+   "sources": [
+    "adzuna"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-20",
+   "is_new": true
+  },
   {
    "title": "Senior Marketing Manager | Luxury",
    "company": "Cranberry Panda",
@@ -26,7 +47,7 @@
    "description": "**Senior Marketing Manager | Luxury Beauty**\n\n**London – 4 days in office**\n\n**£70–75k + excellent benefits**\n\nI'm working with an internationally recognised luxury beauty brand with a strong heritage and a loyal customer base.\n\nThis is an exciting opportunity for someone who loves the world of luxury, is fascinated by consumer behaviour and enjoys finding creative ways to connect with customers and grow a brand.\n\nThere's a great balance of creativity, strategy and commercial ownership in this role. You'll have the opportunity to bring new ideas to the table, challenge existing approaches and influence the direction of the brand in the local market.\n\n**Why this is exciting:**\n\n* **A brand to be passionate about:**\n  Work with an established luxury brand where the customer experience and every interaction with the brand matter.\n* **Freedom to think creatively:**\n  Explore new partnerships, experiential marketing, retail activations and innovative ways to reach and engage customers.\n* **Commercial influence:**\n  This goes beyond delivering marketing campaigns. You'll have a voice in wider business decisions and influence how and where the brand invests.\n* **Variety:**\n  A broad marketing remit spanning brand, retail, digital and consumer marketing, with plenty of opportunity to get involved in different areas of the business.\n* **Leadership:**\n  Lead a dedicated marketing team, developing talent and encouraging new ideas.\n* **Excellent benefits:**\n  Including a generous bonus, equity, private medical cover, staff discounts and more.\n\n**What you'll be doing**\n\n* Shaping the local marketing strategy, identifying new opportunities to grow the brand and its customer base.\n* Bringing product launches and brand campaigns to life across retail and digital touchpoints.\n* Developing creative, targeted marketing initiatives that resonate with the luxury consumer.\n* Building strong relationships with retail partners and exploring new ways to elevate the customer experience.\n* Using consumer insights and commercial data to inform decisions, challenge ideas and identify growth opportunities.\n* Taking ownership of marketing budgets, forecasting and investment decisions.\n* Working closely with global teams and senior stakeholders to bring ideas to life and ensure marketing and commercial strategies work together.\n* Leading and developing the marketing team.\n\n**What we're looking for**\n\n* Strong marketing leadership experience within luxury beauty, luxury retail or the wider luxury consumer space.\n* An understanding of the luxury consumer – what motivates them, how they shop and what builds brand loyalty.\n* Experience developing local marketing strategies and bringing global brand initiatives to life in a way that's relevant to the market.\n* A strong understanding of retail marketing and experience working with retail partners.\n* Someone who is equally comfortable talking about creative ideas and commercial performance, with experience across budgets, forecasting and P&L.\n* A leader who enjoys developing people and bringing out the best in their team.\n* An excellent communicator who can influence decisions, build relationships and bring people on the journey.\n* Someone who is curious, commercially minded and excited by the opportunity to do things differently.\n\n**Interested? Get in touch to find out more.**",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Staffing and Recruiting",
    "key": "cranberry panda|senior marketing manager luxury",
    "sources": [
     "linkedin"
@@ -54,6 +75,30 @@
    "key": "jpmorganchase|business management communications and delivery associate",
    "sources": [
     "indeed"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "title": "Fractional Performance Creative Strategist",
+   "company": "TechNET",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-19",
+   "url": "https://www.linkedin.com/jobs/view/4496668331",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "technet|fractional performance creative strategist",
+   "sources": [
+    "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-20",
@@ -122,7 +167,7 @@
    "description": "With millions of diners, 70,000+ restaurant partners and 25+ years of experience, OpenTable, part of Booking Holdings, Inc. (NASDAQ: BKNG), is an industry leader with a passion for helping restaurants thrive. Our world-class technology empowers restaurants to focus on what matters most – their team, their guests, and their bottom line – while enabling diners to discover and book the perfect restaurant for every occasion.\n  \n  \nEvery employee at OpenTable has a tangible impact on what we do and how we do it. You’ll also be part of a global team and its portfolio of metasearch brands. Hospitality is all about taking care of others, and it defines our culture.\n  \n  \n**About The Job**\nOpenTable connects diners with restaurants, and this role helps us grow that network across Spain, Italy and Portugal. As a Senior Marketing Specialist on our International Marketing team, you will lead campaigns for restaurants and diners, deliver events and build local partnerships that create qualified sales opportunities and revenue. You will work closely with regional sales and international marketing colleagues to shape restaurant acquisition programmes that resonate with local audiences. The role is based in central London, with two days a week in the office. It combines careful campaign management with an interest in the restaurant industry to strengthen our presence in Europe.\n  \n  \n**Responsibilities**\n\n* Plan and run digital marketing campaigns aimed at restaurant owners in Spain, Italy and Portugal, generating qualified sales opportunities and measurable revenue.\n* Plan, deliver and measure events, trade shows and opportunities to share our industry expertise, increasing visibility and speeding up restaurant sign-ups.\n* Build industry partnerships, event sponsorships and agency relationships that strengthen OpenTable's brand in the hospitality sector.\n* Adapt messaging for brand and launch campaigns to suit each market, working with local teams so it is culturally relevant and engaging.\n* Coordinate search, email and paid advertising work with the owners of each channel, and partner with sales, account management, product marketing and international marketing teams to align programmes with commercial goals and support restaurant acquisition and retention.\n* Analyse campaign, event and partnership results, including return on investment, to improve marketing spend and strengthen regional growth plans.\n\n**Minimum Qualifications**\n\n* 5 or more years of relevant experience in marketing aimed at businesses, demand generation, brand marketing, regional field marketing or partnerships across European markets.\n* Track record of planning and running business events and building local partnerships that deliver measurable growth in sales opportunities.\n* Fluent Spanish and business-level English, to work effectively in an international team.\n* Success in working with colleagues across teams and delivering complex projects.\n* Strong analytical skills, with experience using data, marketing platforms and reporting tools to guide decisions.\n\n**Preferred Qualifications**\n\n* Marketing experience in the hospitality, lifestyle or technology sectors.\n* Business-level proficiency in an additional European language, such as Italian or French.\n* Understanding of the Spanish restaurant industry and the wider hospitality sector.\n* Experience building a joined-up partnership strategy across owned and sponsored formats to raise awareness in growth markets.\n* Experience using artificial intelligence tools to work more efficiently.\n\n**OpenTable Benefits And Perks**\n\n* 5 weeks paid vacation\n* Private health & dental insurance\n* Work from (almost) anywhere for up to 20 days per year\n* Focus on mental health and well-being:\n\n+ Company-paid therapy sessions through SpringHealth\n+ Company-paid subscription to Headspace\n+ Annual company-wide week off a year - the whole team fully recharges (and returns without a pile-up of work!)\n\n* Paid parental leave\n* Time off for your birthday\n* Paid volunteer time\n* Focus on your career growth:\n\n+ Development Dollars\n+ Leadership development\n+ Access to thousands of on-demand e-learnings\n\n* Travel Discounts\n* Employee Resource Groups\n* Income protection and life assurance\n* Employee Assistance Program - including 24/7 GP & free legal advice\n* Pension plan contributions\n* Discounted gym membership\n* Bike2Work\n* Season ticket loan\n* Social events & Thursday happy hours\n* Free lunch 2 days per week\n\nThe best connections happen face-to-face, whether you’re sitting down to dinner or having coffee with a coworker. That’s why OpenTable has adopted a hybrid workplace model. This role aligns with that approach, with an expectation of coming into the office two days a week, giving employees the best of both worlds: in-person collaboration and flexibility.\n  \n  \n**Work Environment & Flexibility**\nAt OpenTable, we pride ourselves on fostering a global and dynamic work environment. As a team member with us, you will benefit from a schedule tailored to accommodate a global workforce operating across multiple time zones. While the majority of your responsibilities may align with conventional business hours, there will be instances where you are expected to manage communications - via calls, Slack messages, or emails - outside of regular working hours to effectively collaborate with international colleagues, respond to restaurant partners, and/or address urgent matters. OpenTable will always abide by and consider local laws and regulations.\n  \n  \n**Inclusion**\nWe’re committed to creating a workplace where everyone feels they belong and can thrive. We know the best ideas come when we bring different voices to the table, so we're building a team as dynamic as the diners and restaurants we serve and fostering a culture where everyone feels welcome to be themselves.\n  \n  \n📌 If you need any reasonable adjustments during the application/interview process, or on the job, we’re here to support you. Please reach out to ",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Hospitality, Technology, Information and Internet, and Restaurants",
+   "company_industry": "",
    "key": "opentable|senior marketing specialist emea growth",
    "sources": [
     "linkedin"
@@ -173,7 +218,7 @@
    "description": "**Responsibilities**\nThe Regional Product & Client Solutions (RPCS) organisation drives strategic alignment and commercial excellence across EUI. The team elevates product and client solution strategy across the GBS region, ensuring consistent, high-quality go-to-market execution. RPCS partners closely with EUI markets to surface growth opportunities, accelerate product adoption, and unlock incremental revenue. Through deep collaboration with Sales and Product stakeholders, the team brings clarity, cohesion, and commercial momentum to the region.\n  \n  \nThe Vertical Strategy team is a strategic program management and enablement function within RPCS C&S, with dedicated vertical coverage across EUI markets. The team turns vertical strategy into working operating rhythms, playbooks, and enablement that equip GBS to activate and grow verticals in every market.\n  \n  \nThe Vertical Strategy Lead consolidates vertical ownership under a single leader and builds the operating system for vertical specialization in EUI C&S: the virtual pods, the frameworks, the enablement engine, and the reporting cadence. The Lead also personally owns cross-vertical programs.\n  \n  \nResponsibilities\n  \n- Lead the vertical Strategy:\n  \n- Manage and develop three Vertical Strategies. Set priorities, quality standards, and one consistent way of working across Apps, Gaming, and L&S / T&E.\n  \n- Match coverage depth to vertical complexity, and rebalance capacity as the portfolio shifts, including SMB.\n  \n  \n- Run the vertical virtual pod model:\n  \n- Own the pod operating model end to end: membership, mandate, and decision rights across Strategy, Vertical & Product Enablement, Data and Tooling, SolEng, Product PMM, Product Champions, Marketing Science, MPO, SCS, MSO, and Marketing.\n  \n- Institutionalize the monthly vertical review as the single forum where status, progress, and blockers surface, and make it the source of truth feeding monthly and quarterly business reviews.\n  \n- Hold XFN partners accountable to pod commitments without formal authority over them.\n  \n  \n- Own cross-vertical programs:\n  \n- Directly lead cross-vertical initiatives.\n  \n- Decide what scales across verticals and what stays vertical-specific.\n  \n  \n**Qualifications**\nMinimum Qualifications:\n  \n- Significant experience in strategy and operations, strategy/program role in digital advertising or a platform business or a vertical GTM, PMM.\n  \n- Track record of XFN teams collaboration and delivering outcomes through influence.\n  \n- Strong program management discipline: turns ambiguity into a repeatable operating rhythm.\n  \n- Data fluency. Understands the KPI set, challenges a dashboard, and translates numbers into a commercial narrative.\n  \n  \nPreferred Qualifications:\n  \n- Experience managing a high-performing, dispersed team\n  \n  \n**About TikTok**\nTikTok is the leading destination for short-form mobile video. At TikTok, our mission is to inspire creativity and bring joy. TikTok's global headquarters are in Los Angeles and Singapore, and we also have offices in New York City, London, Dublin, Paris, Berlin, Dubai, Jakarta, Seoul, and Tokyo.​\n  \n  \n  \n**Why Join Us**\nInspiring creativity is at the core of TikTok's mission. Our innovative product is built to help people authentically express themselves, discover and connect – and our global, diverse teams make that possible. Together, we create value for our communities, inspire creativity and bring joy - a mission we work towards every day.​\n  \nWe strive to do great things with great people. We lead with curiosity, humility, and a desire to make impact in a rapidly growing tech company. Every challenge is an opportunity to learn and innovate as one team. We're resilient and embrace challenges as they come. By constantly iterating and fostering an \"Always Day 1\" mindset, we achieve meaningful breakthroughs for ourselves, our company, and our users. When we create and grow together, the possibilities are limitless. Join us.​\n  \n​\n  \nDiversity & Inclusion​\n  \nTikTok is committed to creating an inclusive space where employees are valued for their skills, experiences, and unique perspectives. Our platform connects people from across the globe and so does our workplace. At TikTok, our mission is to inspire creativity and bring joy. To achieve that goal, we are committed to celebrating our diverse voices and to creating an environment that reflects the many communities we reach. We are passionate about this and hope you are too.​",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Advertising Services",
+   "company_industry": "",
    "key": "tiktok|vertical strategy lead rpcs eui content services",
    "sources": [
     "linkedin"
@@ -205,6 +250,27 @@
    "other_urls": [],
    "first_seen": "2026-12-20",
    "is_new": true
+  },
+  {
+   "title": "Senior Field Marketing Manager",
+   "company": "Perk",
+   "location": "London, UK",
+   "salary_min": 52038.16,
+   "salary_max": 52038.16,
+   "salary_text": "£52,038",
+   "salary_is_estimate": true,
+   "work_pattern": "",
+   "contract": "full_time",
+   "date_posted": "2026-12-20",
+   "url": "https://www.adzuna.co.uk/jobs/details/6012184204?utm_medium=api",
+   "description": "",
+   "key": "perk|senior field marketing manager",
+   "sources": [
+    "adzuna"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-19",
+   "is_new": false
   },
   {
    "title": "Senior Marketing Manager, Europe",
@@ -293,8 +359,32 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Software Development",
    "key": "strava|campaign operations manager emea",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-27",
+   "is_new": false
+  },
+  {
+   "title": "Creative Strategist",
+   "company": "Atherton Stone",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-19",
+   "url": "https://www.linkedin.com/jobs/view/4502584424",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Retail and Online and Mail Order Retail",
+   "key": "atherton stone|creative strategist",
    "sources": [
     "linkedin"
    ],
@@ -335,13 +425,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "parttime",
    "date_posted": "2026-12-19",
    "url": "https://www.linkedin.com/jobs/view/4453385824",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Technology, Information and Internet",
    "key": "begun|expert opportunity group brand manager",
    "sources": [
     "linkedin"
@@ -361,42 +451,19 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-19",
-   "url": "https://uk.indeed.com/viewjob?jk=2f7ffa037c663576",
+   "url": "https://uk.indeed.com/viewjob?jk=925709ee212f0646",
    "description": "",
-   "apply_url": "https://jobs.ashbyhq.com/ramp/e963a548-bf8f-4788-8a5f-25f25926def1?utm_source=0EO2LxnYM1",
-   "company_size": "51 to 200",
+   "apply_url": "https://jobs.ashbyhq.com/ramp/e963a548-bf8f-4788-8a5f-25f25926def1",
+   "company_size": "",
    "company_industry": "",
    "key": "ramp|field and events marketing manager",
    "sources": [
-    "indeed"
-   ],
-   "other_urls": [
-    "https://uk.indeed.com/viewjob?jk=925709ee212f0646"
-   ],
-   "first_seen": "2026-12-19",
-   "is_new": false
-  },
-  {
-   "title": "Games and Brand Communications Lead",
-   "company": "Supercell",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-19",
-   "url": "https://www.linkedin.com/jobs/view/4503355123",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Computer Games",
-   "key": "supercell|games and brand communications lead",
-   "sources": [
+    "indeed",
     "linkedin"
    ],
-   "other_urls": [],
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4504354008"
+   ],
    "first_seen": "2026-12-19",
    "is_new": false
   },
@@ -415,7 +482,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Technology, Information and Internet",
    "key": "faculty|lead product marketing manager",
    "sources": [
     "linkedin"
@@ -439,7 +506,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Law Practice",
    "key": "greenberg traurig london|marketing business development manager",
    "sources": [
     "linkedin"
@@ -487,37 +554,13 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Software Development",
    "key": "intuit|principal product marketing manager b2b saas",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-29",
-   "is_new": false
-  },
-  {
-   "title": "Product Marketing Manager",
-   "company": "Duetto",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-19",
-   "url": "https://www.linkedin.com/jobs/view/4503363387",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "duetto|product marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-19",
    "is_new": false
   },
   {
@@ -545,6 +588,30 @@
    "is_new": false
   },
   {
+   "title": "Product Marketing Manager",
+   "company": "Duetto",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-19",
+   "url": "https://www.linkedin.com/jobs/view/4503363387",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Technology, Information and Internet",
+   "key": "duetto|product marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-19",
+   "is_new": false
+  },
+  {
    "title": "Product Marketing Manager - Brand",
    "company": "Snap Inc.",
    "location": "London, England, UK",
@@ -559,7 +626,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Software Development",
    "key": "snap|product marketing manager brand",
    "sources": [
     "linkedin"
@@ -583,7 +650,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Financial Services",
    "key": "pleo|senior campaign manager",
    "sources": [
     "linkedin"
@@ -655,7 +722,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Financial Services",
    "key": "checkout com|senior manager events experiential marketing 18m ftc",
    "sources": [
     "linkedin"
