@@ -1,18 +1,27 @@
-# Jobs collected 2026-12-22 (35 new)
+# Jobs collected 2026-12-22 (44 new)
 
 - **AI & Data-Led Growth Marketing Manager** — Archer — salary not stated — London, England, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4504425407
 - **Assc Dir-Marketing** — Archer — salary not stated — London, England, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4504434207
-- **Campaign Manager** — Archer — salary not stated — London, England, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4504434217
 - **Campaign Manager - Senior Associate** — JPMorganChase — salary not stated — London, ENG, UK — posted 2026-12-22 — indeed — https://uk.indeed.com/viewjob?jk=37791398b7935a8b
 - **Change Communications Lead** — The London School of Economics and Political Science (LSE) — salary not stated — London, England, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4505126086
-- **Content and Events Lead** — Stop Scams UK — £40,000–£45,000 — Greater London, England, UK — posted 2026-12-22 — linkedin, adzuna — https://www.linkedin.com/jobs/view/4504846241
+- **Digital Marketing Specialist** — Believ — salary not stated — London Area, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4454659992
+- **Expert Opportunity - Senior Brand Manager ($80/hr, up to $1,600/week)** — Begun — salary not stated — London, England, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4455151554
+- **Greenwich Neighbourhoods Communications Manager** — Oxleas NHS Foundation Trust — salary not stated — Greenwich, England, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4505407071
+- **Marketing Communications Manager UK & Ireland** — DNV — salary not stated — London, England, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4503182992
+- **Marketing Executive** — Australasian Recruitment Company — £16–£18 — London — posted 2026-12-22 — reed — https://www.reed.co.uk/jobs/marketing-executive/57706007
+- **Marketing Manager** — Albaray — salary not stated — London Area, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4504835325
 - **Product Marketing Leader** — EASOL — salary not stated — London, ENG, UK — posted 2026-12-22 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=414ec6256059633c
-- **Research Marketing Lead – Remote (Worldwide)** — RemoteJobsOne — salary not stated — London, England, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4504422218
-- **Sr. Product Marketing Manager** — Pebl — salary not stated — London Area, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4504418539
+- **Research Marketing Lead – Remote (Worldwide)** — RemoteJobsOne — £250,000–£350,000 — London, England, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4504422218
+- **Senior Communications Manager | Growth Businesses** — inDrive — £62,000 — London, ENG, UK — posted 2026-12-22 — indeed — https://uk.indeed.com/viewjob?jk=a0d36c2965e9e1ba
+- **Senior Marketing & Communications Manager (f/m/d) - DUKES London -  Minor Reserve Collection** — Minor Hotels Europe and Americas — salary not stated — London, England, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4505182748
+- **Senior Marketing Engagement Manager (12-Month Maternity Cover)** — Climate Impact Partners — salary not stated — London Area, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4504459346
+- **Senior Talent & Fashion Communications Manager** — Primark — salary not stated — London, ENG, UK — posted 2026-12-22 — indeed — https://uk.indeed.com/viewjob?jk=c7ba9812426d3c0b
+- **Sr. Product Marketing Manager** — Pebl — £135,000–£165,000 — London Area, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4504418539
 - **5668-E - Senior Digital Content Officer** — University of Greenwich — salary not stated — London, England, UK — posted 2026-12-21 — linkedin — https://www.linkedin.com/jobs/view/4504819749
 - **5670-E - Senior Marketing & Recruitment Officer** — University of Greenwich — salary not stated — London, England, UK — posted 2026-12-21 — linkedin — https://www.linkedin.com/jobs/view/4504816809
 - **Acquisition Marketing Manager, iwocaPay** — iwoca — salary not stated — London, England, UK — posted 2026-12-21 — linkedin — https://www.linkedin.com/jobs/view/4504818885
 - **Campaign Specialist** — Department for Environment, Food and Rural Affairs — salary not stated — London, England, UK — posted 2026-12-21 — linkedin — https://www.linkedin.com/jobs/view/4504043552
+- **Content and Events Lead** — Stop Scams UK — salary not stated — Greater London, England, UK — posted 2026-12-21 — linkedin — https://www.linkedin.com/jobs/view/4504846241
 - **Corporate Communications & PR Manager** — Wonderful Recruitment & Development — £55,000–£70,000 — London Area, UK — posted 2026-12-21 — linkedin — https://www.linkedin.com/jobs/view/4502895298
 - **Creative Lead (Brand & Licensing) – Maternity Cover** — Banijay Kids and Family — salary not stated — Greater London, England, UK — posted 2026-12-21 — linkedin — https://www.linkedin.com/jobs/view/4503103306
 - **Digital Content Manager** — English National Opera — salary not stated — London, England, UK — posted 2026-12-21 — linkedin — https://www.linkedin.com/jobs/view/4504083290
@@ -20,9 +29,9 @@
 - **Marketing & Communications Manager** — Circle Control & Design Systems (Part of the Empower Group) — £50,000–£60,000 — London, ENG, UK — posted 2026-12-21 — indeed — https://uk.indeed.com/viewjob?jk=24b3e08653fc5aca
 - **Marketing Lead** — Sava Technologies — salary not stated — London, ENG, UK — posted 2026-12-21 — indeed — https://uk.indeed.com/viewjob?jk=c819f24df060d974
 - **Marketing Lead [EMEA]** — Luma — salary not stated — London, England, UK — posted 2026-12-21 — linkedin — https://www.linkedin.com/jobs/view/4505103078
-- **Marketing Manager** — One Harley Street — £55,000–£65,000 — London Area, UK — posted 2026-12-21 — linkedin — https://www.linkedin.com/jobs/view/4503101252
-- **Marketing Manager** — JCW Group — salary not stated — London Area, UK — posted 2026-12-21 — linkedin — https://www.linkedin.com/jobs/view/4503132419
 - **Marketing Manager** — ECALM LIMITED — £50,100 — London, ENG, UK — posted 2026-12-21 — indeed — https://uk.indeed.com/viewjob?jk=9aa1ea5318f224cb
+- **Marketing Manager** — JCW Group — salary not stated — London Area, UK — posted 2026-12-21 — linkedin — https://www.linkedin.com/jobs/view/4503132419
+- **Marketing Manager** — One Harley Street — £55,000–£65,000 — London Area, UK — posted 2026-12-21 — linkedin — https://www.linkedin.com/jobs/view/4503101252
 - **Marketing and Communications Manager** — Prospectus | B Corp — salary not stated — Greater London, England, UK — posted 2026-12-21 — linkedin — https://www.linkedin.com/jobs/view/4504113861
 - **Product Marketing Manager** — Adecco  — £187–£208 — London — posted 2026-12-21 — reed — https://www.reed.co.uk/jobs/product-marketing-manager/57703417
 - **Product Marketing Manager (f/m/d)** — Mercanis — salary not stated — London, England, UK — posted 2026-12-21 — linkedin — https://www.linkedin.com/jobs/view/4504842493
