@@ -1,10 +1,15 @@
-# Jobs collected 2026-12-23 (43 new)
+# Jobs collected 2026-12-23 (49 new)
 
+- **Account Based Marketing Manager** — Newforma Inc — salary not stated — London, ENG, UK — posted 2026-12-23 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=2caed961e5058f42
+- **Brand Partnerships Lead** — London North Eastern Railway — salary not stated — London Area, UK — posted 2026-12-23 — linkedin — https://www.linkedin.com/jobs/view/4505913639
 - **Crisis Communications Lead** — Barclays — salary not stated — London, England, UK — posted 2026-12-23 — linkedin, indeed — https://www.linkedin.com/jobs/view/4503564766
 - **Field Marketing Lead** — Juicebox — salary not stated — London, England, UK — posted 2026-12-23 — linkedin — https://www.linkedin.com/jobs/view/4505618495
+- **Internal Communications Channel Manager** — Barnardo's — £40,435–£49,023 — London Area, UK — posted 2026-12-23 — linkedin — https://www.linkedin.com/jobs/view/4504652747
+- **Manager, Product Marketing – Interactive Content** — Hackajob Ltd — £61,104 (estimate) — Charing Cross, Central London — posted 2026-12-23 — adzuna — https://www.adzuna.co.uk/jobs/details/6018022869?utm_medium=api
+- **Marketing Manager** — FRESH PROPERTY GROUP — salary not stated — London, ENG, UK — posted 2026-12-23 — indeed — https://uk.indeed.com/viewjob?jk=54ce6cc07074b948
 - **Marketing Project Manager x2** — GSMA — salary not stated — London, ENG, UK — posted 2026-12-23 — indeed — https://uk.indeed.com/viewjob?jk=3c8e4f17098a6563
+- **Senior Digital Communications Manager** — General Dental Council — £61,136–£71,131 — London Area, UK — posted 2026-12-23 — linkedin — https://www.linkedin.com/jobs/view/4505914629
 - **Workforce Solutions - Change Management, Comms and Culture Manager** — PwC UK — salary not stated — London, England, UK — posted 2026-12-23 — linkedin — https://www.linkedin.com/jobs/view/4505492937
-- **Account Based Marketing Manager** — Newforma Inc — salary not stated — London, ENG, UK — posted 2026-12-22 — indeed — https://uk.indeed.com/viewjob?jk=2caed961e5058f42
 - **Attraction Campaign Manager** — GROUP GTI — salary not stated — London, ENG, UK — posted 2026-12-22 — indeed — https://uk.indeed.com/viewjob?jk=81ad6f22bef666aa
 - **Attraction Campaign Manager** — GradBay — salary not stated — London Area, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4505465066
 - **Brand Manager** — MATTA — salary not stated — London, England, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4503525265
@@ -15,12 +20,13 @@
 - **Communications Lead** — RISE — £52,500 — London, England, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4504476655
 - **Content Executive** — re:act marketing ltd — salary not stated — London, ENG, UK — posted 2026-12-22 — indeed — https://uk.indeed.com/viewjob?jk=b54c3850b60b88d1
 - **Digital Marketing Lead** — Cisilion — salary not stated — London Area, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4503523162
-- **Event Content & Programme Manager 6221** — Career Update — salary not stated — London, England, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4504456927
 - **Go-to-Market and Marketing Lead, baringa.ai** — Baringa — salary not stated — London, England, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4504600841
-- **Growth Marketing Lead (B2C Fintech)** — Santa Monica Talent — salary not stated — London Area, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4505417295
+- **Growth Marketing Lead (B2C Fintech)** — Santa Monica Talent — £100,000–£120,000 — London Area, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4505417295
+- **Influencer Marketing Campagin Lead/Account Supervisor** — SAMY UK — salary not stated — London, England, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4496536829
 - **Integrated Campaign Manager** — Sage — salary not stated — London, ENG, UK — posted 2026-12-22 — indeed, linkedin — https://uk.indeed.com/viewjob?jk=d5e020beaee77a66
 - **Marketing Campaign Manager** — GradBay — salary not stated — London Area, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4505467107
 - **Marketing Campaign Manager (Campus & Ambassadors)** — GROUP GTI — salary not stated — London, ENG, UK — posted 2026-12-22 — indeed — https://uk.indeed.com/viewjob?jk=3070bccf943e5ec8
+- **Marketing Communications Specialist, Senior - Qualcomm - Hammersmith, London** — Qualcomm — salary not stated — London, England, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4504487002
 - **Marketing Manager** — ATTEST — £50,000–£65,000 — London, ENG, UK — posted 2026-12-22 — indeed — https://uk.indeed.com/viewjob?jk=6e4852075d825943
 - **Marketing Manager** — Buchanan — salary not stated — London Area, UK — posted 2026-12-22 — linkedin — https://www.linkedin.com/jobs/view/4504488648
 - **Marketing Manager (EMEA) - 6 Month Contract** — AIRS Medical Inc — salary not stated — London, ENG, UK — posted 2026-12-22 — indeed — https://uk.indeed.com/viewjob?jk=e58ba86f5b2ace94

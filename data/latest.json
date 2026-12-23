@@ -1,17 +1,68 @@
 {
- "generated_at": "2026-12-23T07:18:58.314590+00:00",
+ "generated_at": "2026-12-23T10:05:15.195305+00:00",
  "window_start": "2026-12-22",
  "counts": {
-  "raw": 956,
-  "after_filters": 109,
-  "new_in_window": 43,
+  "raw": 950,
+  "after_filters": 114,
+  "new_in_window": 49,
   "dropped": {
-   "title": 575,
-   "location": 33,
-   "salary": 2
+   "title": 579,
+   "location": 35,
+   "salary": 7
   }
  },
  "jobs": [
+  {
+   "title": "Account Based Marketing Manager",
+   "company": "Newforma Inc",
+   "location": "London, ENG, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "Remote",
+   "contract": "fulltime",
+   "date_posted": "2026-12-23",
+   "url": "https://uk.indeed.com/viewjob?jk=2caed961e5058f42",
+   "description": "At Newforma, you’ll help shape the future of project information management for architects, engineers, and contractors worldwide. Join a team that’s trusted by over 1,500 firms to simplify how they work. Together, we’re creating tools that connect people to the information they need, faster and smarter. Let’s build something great.\n\n  \n\nAs an ABM manager, you own account-based work across the whole market. The TAL is the top tier. Below it sit accounts showing 6sense buying-stage signals, clusters like sister companies, and existing customers. You set the tiers, choose the plays and decide where effort goes.\n\nProject managers and project delivery leaders are the buyers. Principals, COOs, CIOs, CFOs and risk and legal leaders are the gatekeepers. Your plays win both. You reach every person on the buying committee, and you show how far each account moved.\n\n**What you’ll own**\n\n* Account strategy and tiering across the whole market, with the TAL as Tier 1\n* Plans for Tier 1 accounts, built with the seller. Lighter plays for the tiers below\n* 6sense buying-stage campaigns: the plays that move accounts from one stage to the nex\n* Plays for account clusters, like sister companies and shared parents\n* Expansion and cross-sell with the account managers into existing customers, covering both Newforma Konekt and Newforma Project Center users\n* Intent triage: read 6sense and G2 signals, move accounts between tiers and send sellers only the accounts worth a call\n* Multi-channel plays across each buying committee: email, events, direct mail and direct outreach\n* Briefs to the performance marketer for the paid reach each play needs\n* Briefs to the people producing content and the Events Manager\n* Event plays, including the AECO Connected Mixer cities in your region\n* A weekly account review with sellers, and a pipeline view that credits marketing for what it moves\n\n  \n\n**How you’ll work**\n\n* Sellers don’t read raw intent feeds, and they shouldn’t have to. You filter the noise and send them the accounts that matter. They chase what you send.\n* You brief the performance marketer for paid reach and the content producers for what each account needs. You use the marketing team’s AI agents for account research and first-draft plans, then rewrite them with what the seller knows.\n\n  \n\n**The first 90 days**\n\n* Days 1 to 30: meet every North American seller. Learn the TAL and the buying committee at each Tier 1 account.\n* Days 31 to 60: put a live plan on every Tier 1 account and launch the first plays.\n* Days 61 to 90: report account progression for the first time. Agree with each seller which accounts to push next.\n\n  \n\n**What success looks like in year one**\n\n* Accounts move through the 6sense buying stages, tracked in Salesforce where sellers can see them\n* Tier 1 accounts have a live plan\n* Accounts in ABM plays progress faster than accounts outside them\n* Pipeline from ABM accounts is tracked and credited to marketing\n* Expansion plays are running with the account managers, with results reported\n* Sellers work the accounts you send them, not raw intent feeds\n\n  \n\n**What you bring**\n\n* 3+ years in ABM or account-based programs at a B2B SaaS company\n* Experience working side by side with enterprise sellers\n* Comfort with 6sense or a similar intent tool, plus HubSpot and Salesforce data\n* Plain, direct writing that architects and engineers respect\n* You use AI tools for research and drafts, and you check the work\n* AEC, A&E or construction tech experience is a plus\n* Some travel for events and account visits\n\n  \n\n**What this role isn’t**\n\n* Not paid media management. You brief the performance marketer.\n* Not marketing operations. You don’t build workflows or run the website platform.\n* Not sales. Sellers own the deal, and you own the account plan around it.\n\n  \n\n**Why Work at Newforma?**\n\n* Purpose-driven work: Help professionals in the AECO industry solve real-world challenges.\n* Global impact: Our tools are used on over 16 million projects worldwide.\n* Collaborative culture: Work alongside talented teammates who value your input.\n* Room to grow: We support your career development through learning opportunities and mentorship.\n* Innovation at its core: Be part of a company that’s always evolving to meet industry needs.",
+   "apply_url": "https://newforma.rec.pro.ukg.net/NEW1505NFOR/JobBoard/6b757ebb-e055-4115-8a70-61a653a80730/OpportunityDetail?opportunityId=1180cd60-2eac-4d73-b5f7-b279758d5f75&postingId=c727faa3-c9ca-4ca7-ae1c-d1d29db96b20",
+   "company_size": "51 to 200",
+   "company_industry": "",
+   "key": "newforma|account based marketing manager",
+   "sources": [
+    "indeed",
+    "linkedin"
+   ],
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4505475854"
+   ],
+   "first_seen": "2026-12-23",
+   "is_new": true
+  },
+  {
+   "title": "Brand Partnerships Lead",
+   "company": "London North Eastern Railway",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-23",
+   "url": "https://www.linkedin.com/jobs/view/4505913639",
+   "description": "**Please note, this is a 12 month fixed term contract.**\n\n**Great journeys start with great people**\n\nHere at LNER, we're shaping the future of rail on one of the UK's most iconic routes. From our high-speed Azuma fleet, redefining long-distance travel, to our next generation of trains, Serenza, this is a moment of real transformation for LNER. We're investing in cutting-edge technology, sustainability, and most importantly our people, to deliver outstanding experiences for our customers. There has never been a more exciting time to grow your career with LNER! Are you onboard?\n\n**So, what exactly does our Brand Partnerships Lead do?**\n\nWe're looking for a Brand Partnerships Lead to shape and deliver our brand partnerships strategy, helping us reach new audiences, build brilliant relationships and inspire more people to choose LNER, more often. You'll take the lead on some of our most exciting national and regional partnerships, spotting new opportunities, bringing ideas to life and making sure every brand partnership delivers real value for our customers and our business.\n\nYou'll also lead and develop a small team, encouraging fresh thinking, collaboration and creativity to deliver stand-out brand partnerships that make a difference. And with the rail industry going through an exciting period of change as we move towards Great British Railways (GBR), you'll have the opportunity to help shape how we work with partners across the wider industry.\n\nNo two days will be quite the same, but here's some of the things you'll get involved in:\n\n* Developing and delivering brand partnership plans that support our wider marketing ambitions and business goals.\n* Identifying and securing national and regional partnerships that are a great fit for LNER and help us reach new audiences.\n* Building brilliant relationships, nurturing existing partnerships, negotiating new agreements and making sure we're getting the very best from every opportunity.\n* Bringing partnerships to life by planning and delivering engaging events, campaigns and activations that create memorable experiences and encourage more people to travel with us.\n* Working with tourism organisations and colleagues across the business to showcase the fantastic places along our East Coast route.\n* Collaborating with our Brand, Communications, Digital, Customer Experience, Revenue and Commercial teams to create campaigns, content and customer experiences that deliver results.\n* Working with colleagues across the industry, including other train operators and GBR stakeholders, to explore opportunities for collaboration as the industry evolves.\n* Setting clear objectives, reviewing performance and finding new ways to make our partnerships even more effective.\n* Leading and inspiring your team, providing direction, support and development to help them do their best work.\n* Overseeing partnership spend, contracts and commercial arrangements to ensure we're delivering great value for money and protecting the LNER brand.\n* Being a brilliant ambassador for LNER, representing us at events, building relationships with key stakeholders and championing everything that makes our brand special.\n\n**What you'll need**\n\nWe're looking for someone who knows how to bring great brand partnerships to life. You'll have a real passion for building relationships, spotting new opportunities and making things happen.\n\nYou'll also have;\n\n* Extensive experience in partnerships, with a great understanding of how partnerships can support and strengthen a wider marketing strategy.\n* A proven track record of delivering successful partnership activity against clear objectives.\n* Strong commercial awareness, with significant experience in managing budgets, negotiating agreements and overseeing contracts.\n* Experience in leading and motivating teams, bringing people together and encouraging collaboration across the business.\n* Excellent relationship building and stakeholder management skills, with the confidence to influence, engage and present ideas to different audiences.\n* Strong analytical and numerical skills, with experience of developing detailed business cases to support decisions.\n* Great project management skills, with the ability to juggle priorities, stay organised and deliver results.\n* A positive, proactive attitude, with the determination and enthusiasm to make things happen.\n* A curious and creative mindset, always looking for fresh ideas, new opportunities and better ways of doing things.\n\n**You'll enjoy**\n\n* Free travel on LNER, plus 75% off other companies' tickets (for you and your dependents).\n* Discounted international train tickets (after one year's service).\n* 50% discount on LNER tickets for friends and family.\n* Generous pension scheme.\n* Annual cycle to work schemes/electric vehicle scheme.\n* Discount, savings and cashback scheme from top retailers.\n* Health and wellbeing schemes and discounts.\n* A host of training opportunities to help further your career.\n* Rewards and awards to recognise when you shine.",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Rail Transportation",
+   "key": "london north eastern railway|brand partnerships lead",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-23",
+   "is_new": true
+  },
   {
    "title": "Crisis Communications Lead",
    "company": "Barclays",
@@ -21,13 +72,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-23",
    "url": "https://www.linkedin.com/jobs/view/4503564766",
-   "description": "Date live: 22/12/2026\n\nBusiness Area: Resilience\n\nArea of Expertise: Corporate Affairs\n\nContract: Permanent\n\nReference Code: JR-0000144358\n\n  \n\nJoin us as a Crisis Communications Lead, where you will play a key role in strengthening Barclays' ability to prepare for and respond to major incidents. Working across Group functions, business units and regions, you will help ensure crisis communications are timely, accurate and coordinated, supporting operational resilience and protecting the bank's reputation.\n  \n  \nYou will have the opportunity to work closely with senior stakeholders, contribute to crisis preparedness and response strategies, and deputise for the Director of Crisis Communications, taking responsibility for coordinating the Crisis Communications Team during critical incidents. This is an opportunity to make a meaningful impact in a high-profile role where sound judgement, effective communication and the ability to navigate high-pressure situations situations are essential.\n\nWorking arrangements: This role requires flexibility to work extended hours, including evenings, weekends and public holidays, when significant incidents arise. This may involve supporting prolonged incidents, coordinating activities across global time zones and deputising for the Director of Crisis Communications when require.\n\nTo be successful as a Crisis Communications Lead, you must have the following essential skills:\n\n* Experience coordinating significant incidents or crisis situations in high-pressure, time-sensitive environments, with the ability to take responsibility, exercise sound judgement and oversee crisis response activities when required.\n* Excellent senior stakeholder engagement and influencing skills, with the ability to build effective relationships, provide clear advice and coordinate activities across multiple functions, business areas and geographies.\nEffective written and verbal communication skills, with the ability to interpret detailed information, develop clear and appropriate messaging and exercise sound judgement during sensitive and rapidly evolving situations.  \n\nSome other highly valued skills may include:\n\n* Experience in corporate, crisis, internal or external communications, with an understanding of communications strategy, messaging and stakeholder engagement.\n* Experience developing and enhancing crisis preparedness capabilities, including crisis response frameworks, response plans, exercises and the implementation of lessons learned.\nUnderstanding of reputational risk, media and regulatory communications, including governance, oversight and approval processes within financial services or other highly regulated environments.  \n\nYou may be assessed on the key critical skills relevant for success in the role, such as risk and controls, change and transformation, business acumen, strategic thinking and digital and technology, as well as job-specific technical skills.\n\nThis role will be based in London.\n\n**Purpose of the role**\n\nTo build strong and effective partnerships with the senior leadership of the organisation, advising on how to engage and influence employees to achieve the business’s goals, through an insight-based employee communications strategy, backed up with outstanding execution capability.\n\n**Accountabilities**\n\n* Leadership communication, using detailed, systematic insight research to help senior leaders understand employee sentiment, and empower them to communicate empathetically with their people.\n* Business strategy alignment, building belief in the strategy of the organisation, and the progress being made, with a strong focus on the impact employees have on the client experience.\n* Culture and employee proposition communication, designing and implementing communication interventions that influence individual behaviour to create a culture built on the Barclays Mindset; demonstrate why the organisation is a great place to work.\n* Change delivery, creating communication interventions that build employee commitment and capability through organisational change.\n* Crisis and issues management, working closely with the senior team as part of the management response, focused on the role of employees in engaging clients.\n* Capability building, leading and developing a high-performing team, building individual skills and team capabilities.\n\n**Vice President Expectations**\n\n* To contribute or set strategy, drive requirements and make recommendations for change. Plan resources, budgets, and policies; manage and maintain policies/ processes; deliver continuous improvements and escalate breaches of policies/procedures..\n* If managing a team, they define jobs and responsibilities, planning for the department’s future needs and operations, counselling employees on performance and contributing to employee pay decisions/changes. They may also lead a number of specialists to influence the operations of a department, in alignment with strategic as well as tactical priorities, while balancing short and long term goals and ensuring that budgets and schedules meet corporate requirements..\n* If the position has leadership responsibilities, People Leaders are expected to demonstrate a clear set of leadership behaviours to create an environment for colleagues to thrive and deliver to a consistently excellent standard. The four LEAD behaviours are: L – Listen and be authentic, E – Energise and inspire, A – Align across the enterprise, D – Develop others..\n* OR for an individual contributor, they will be a subject matter expert within own discipline and will guide technical direction. They will lead collaborative, multi-year assignments and guide team members through structured assignments, identify the need for the inclusion of other areas of specialisation to complete assignments. They will train, guide and coach less experienced specialists and provide information affecting long term profits, organisational risks and strategic decisions..\n* Advise key stakeholders, including ",
+   "description": "Join us as a Crisis Communications Lead, where you will play a key role in strengthening Barclays' ability to prepare for and respond to major incidents. Working across Group functions, business units and regions, you will help ensure crisis communications are timely, accurate and coordinated, supporting operational resilience and protecting the bank's reputation.\n  \n  \nYou will have the opportunity to work closely with senior stakeholders, contribute to crisis preparedness and response strategies, and deputise for the Director of Crisis Communications, taking responsibility for coordinating the Crisis Communications Team during critical incidents. This is an opportunity to make a meaningful impact in a high-profile role where sound judgement, effective communication and the ability to navigate high-pressure situations situations are essential.\n  \n  \nWorking arrangements: This role requires flexibility to work extended hours, including evenings, weekends and public holidays, when significant incidents arise. This may involve supporting prolonged incidents, coordinating activities across global time zones and deputising for the Director of Crisis Communications when require.\n  \n  \nTo be successful as a Crisis Communications Lead, you must have the following essential skills:\n  \n  \n  \n\n* Experience coordinating significant incidents or crisis situations in high-pressure, time-sensitive environments, with the ability to take responsibility, exercise sound judgement and oversee crisis response activities when required.\n* Excellent senior stakeholder engagement and influencing skills, with the ability to build effective relationships, provide clear advice and coordinate activities across multiple functions, business areas and geographies.\n* Effective written and verbal communication skills, with the ability to interpret detailed information, develop clear and appropriate messaging and exercise sound judgement during sensitive and rapidly evolving situations.\n\n**Some Other Highly Valued Skills May Include**\n\n* Experience in corporate, crisis, internal or external communications, with an understanding of communications strategy, messaging and stakeholder engagement.\n* Experience developing and enhancing crisis preparedness capabilities, including crisis response frameworks, response plans, exercises and the implementation of lessons learned.\n* Understanding of reputational risk, media and regulatory communications, including governance, oversight and approval processes within financial services or other highly regulated environments.\n\nYou may be assessed on the key critical skills relevant for success in the role, such as risk and controls, change and transformation, business acumen, strategic thinking and digital and technology, as well as job-specific technical skills.\n  \n  \nThis role will be based in London.\n  \n  \n**Purpose of the role**\nTo build strong and effective partnerships with the senior leadership of the organisation, advising on how to engage and influence employees to achieve the business’s goals, through an insight-based employee communications strategy, backed up with outstanding execution capability.\n  \n  \n**Accountabilities**\n\n* Leadership communication, using detailed, systematic insight research to help senior leaders understand employee sentiment, and empower them to communicate empathetically with their people.\n* Business strategy alignment, building belief in the strategy of the organisation, and the progress being made, with a strong focus on the impact employees have on the client experience.\n* Culture and employee proposition communication, designing and implementing communication interventions that influence individual behaviour to create a culture built on the Barclays Mindset; demonstrate why the organisation is a great place to work.\n* Change delivery, creating communication interventions that build employee commitment and capability through organisational change.\n* Crisis and issues management, working closely with the senior team as part of the management response, focused on the role of employees in engaging clients.\n* Capability building, leading and developing a high-performing team, building individual skills and team capabilities.\n\n**Vice President Expectations**\n\n* To contribute or set strategy, drive requirements and make recommendations for change. Plan resources, budgets, and policies; manage and maintain policies/ processes; deliver continuous improvements and escalate breaches of policies/procedures..\n* If managing a team, they define jobs and responsibilities, planning for the department’s future needs and operations, counselling employees on performance and contributing to employee pay decisions/changes. They may also lead a number of specialists to influence the operations of a department, in alignment with strategic as well as tactical priorities, while balancing short and long term goals and ensuring that budgets and schedules meet corporate requirements..\n* If the position has leadership responsibilities, People Leaders are expected to demonstrate a clear set of leadership behaviours to create an environment for colleagues to thrive and deliver to a consistently excellent standard. The four LEAD behaviours are: L – Listen and be authentic, E – Energise and inspire, A – Align across the enterprise, D – Develop others..\n* OR for an individual contributor, they will be a subject matter expert within own discipline and will guide technical direction. They will lead collaborative, multi-year assignments and guide team members through structured assignments, identify the need for the inclusion of other areas of specialisation to complete assignments. They will train, guide and coach less experienced specialists and provide information affecting long term profits, organisational risks and strategic decisions..\n* Advise key stakeholders, including functional leadership teams and senior management on functional and cross functional areas of impact and ali",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Banking and Financial Services",
    "key": "barclays|crisis communications lead",
    "sources": [
     "linkedin",
@@ -64,6 +115,75 @@
    "is_new": true
   },
   {
+   "title": "Internal Communications Channel Manager",
+   "company": "Barnardo's",
+   "location": "London Area, UK",
+   "salary_min": 40435.0,
+   "salary_max": 49023.0,
+   "salary_text": "£40,435–£49,023",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-23",
+   "url": "https://www.linkedin.com/jobs/view/4504652747",
+   "description": "**Are you passionate about creating digital communications that connect, inform and inspire people?**\n\nAt Barnardo's, we're looking for a creative Internal Communications Channel Manager to help us make our internal communications channels the best they can be.\n\nWe're looking for someone with experience in communications channel management and moderation, excellent digital content skills, and a passion for innovation.\n\nThe successful candidate will:\n\n* lead the development and management of our internal communications channels, including our intranet, mobile app, newsletters and digital communications.\n* devise and own an internal communications channel strategy and own the internal content calendar.\n* use data, colleague insights and emerging technologies, including AI, to drive innovation, improve accessibility of our channels and content, and create engaging, inclusive communications for our colleagues.\n* work with teams across Barnardo's to support content editors and help build vibrant online communities.\n* be a confident collaborator, creative problem-solver and champion of accessible, user-centred communications.\n\nThis is an exciting time for this role as we continue the rollout and optimisation of a newly introduced intranet, providing a unique opportunity to shape how colleagues connect, collaborate and access the information they need as we work together to change childhoods and change lives.\n\n**If you're excited about the opportunity to connect thousands of colleagues and make a meaningful difference, we'd love to hear from you.**\n\n***Please note due to the high volume of applications for some posts, this advert might close before the displayed closing date. We recommend that you apply for this role as soon as possible***",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Non-profit Organizations",
+   "key": "barnardo s|internal communications channel manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-23",
+   "is_new": true
+  },
+  {
+   "title": "Manager, Product Marketing – Interactive Content",
+   "company": "Hackajob Ltd",
+   "location": "Charing Cross, Central London",
+   "salary_min": 61104.33,
+   "salary_max": 61104.33,
+   "salary_text": "£61,104",
+   "salary_is_estimate": true,
+   "work_pattern": "",
+   "contract": "contract",
+   "date_posted": "2026-12-23",
+   "url": "https://www.adzuna.co.uk/jobs/details/6018022869?utm_medium=api",
+   "description": "Our client is a global gaming content and technology company. Our goal is to bring joy to life through the power of play. As the Manager, Product Marketing – Interactive Content, you will have a central role in connecting our outstanding interactive content with the right customers. This position is a key member of our Global Regulated Marketing team, based in London, and reports directly to the Director, Product Marketing – Interactive Content. You'll be at the core of translating product, stu…",
+   "key": "hackajob|manager product marketing interactive content",
+   "sources": [
+    "adzuna"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-23",
+   "is_new": true
+  },
+  {
+   "title": "Marketing Manager",
+   "company": "FRESH PROPERTY GROUP",
+   "location": "London, ENG, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-23",
+   "url": "https://uk.indeed.com/viewjob?jk=54ce6cc07074b948",
+   "description": "Annual salary: Competitive with Company Benefits\n\nAt Fresh we pride ourselves on our innovative approach and exceptional marketing strategies. As we continue to grow and evolve, we’re looking for a creative and driven Marketing Manager to join our team. This role requires a passion for brand-building, a flair for creativity, and the ability to apply a strategic lens to marketing campaigns across multiple audiences and products. If you’re a proactive, results-driven marketing professional ready to take on new challenges, we want to hear from you!\n\n**Role Overview:**\n\nAs Marketing Manager, you will play a pivotal role in shaping and delivering Fresh’s brand vision and marketing strategy. Working closely with key stakeholders across the marketing leadership team, you will lead the delivery of impactful marketing initiatives across both B2C and B2B audiences. This is a dynamic, fast-paced and highly collaborative position with the opportunity to take ownership of campaigns, enhance brand presence, and drive commercial performance across multiple channels. You will engage with stakeholders across the business as well as external clients, ensuring alignment and consistency in all marketing and brand-related activities.\n\nYou will lead and manage the Graphic Designer, providing day-to-day support, setting clear objectives and KPIs, and ensuring ongoing development and training. Reporting into the Group Director of Marketing, Brand & Communications alongside the marketing leadership team with appropriate senior oversight.\n\nTo support strong collaboration and team connection, the position is based in the office three days per week, with Monday as a core team day.\n\n**Key Responsibilities**\n\nAs Marketing Manager you will lead and deliver non-divisional marketing campaigns across B2C and B2B audiences, ensuring strong multichannel execution and brand consistency. You will build awareness of Fresh’s offering, develop key stakeholder relationships, and identify new commercial opportunities including partnerships and additional revenue streams.\n\nYou will oversee internal and external communications, coordinate events and planning processes, and contribute to the ongoing development of Fresh’s Be Programme. The role includes responsibility for marketing budgets, forecasting, and reporting on campaign performance to both clients and internal teams.\n\nYou will also support wider strategic projects, lead on awards and industry initiatives, and ensure all marketing activity reflects and embeds the “Fresh Difference” across the business.\n\n**Skills & Experience:**\n\n* Proven track record of managing and executing brand campaigns with a creative flair.\n* Strong understanding of brand strategy and experience applying brand execution models.\n* Experience in implementing brand changes and ideally being part of a rebrand process.\n* Exceptional written communication skills with the ability to create compelling content for various marketing channels.\n* Experience in working for a group company or managing multiple products/brands.\n* Proficient in Canva (ability to create marketing collateral and promotional content).\n\n**Benefits of working at Fresh?**\n\n**We offer:**\n\n* A dedicated Training team to assist you with development of your on-job training.\n* A generous holiday entitlement of 25 days from day one to recharge and enjoy life beyond work.\n* An in-house Learning & Development team to support you with personal and professional development including vocational qualifications.\n* Health cash plan to contribute to everyday healthcare expenses.\n* Access to ‘Your Wellbeing’ programme & OpenUp – a confidential wellbeing platform.\n* Stay active and take advantage of our cycle to work scheme.\n* Life Insurance for peace of mind.\n* Access to exclusive shopping discounts\n\n**About Fresh:**\n\nFresh are a multi award-winning student accommodation provider with over 20,000 beds in our portfolio across the UK & Ireland. We’re looking for someone to support their residents and the wider operational team.\n\nWe create great places to live, built on the simple principle that the people around you can make a huge difference to your way of life. If you’re a people person who loves working collaboratively and is great at making things happen, then you’ll fit right in!",
+   "apply_url": "https://careers.thisisfresh.com/job/1006912?utm_source=indeed",
+   "company_size": "",
+   "company_industry": "",
+   "key": "fresh property|marketing manager",
+   "sources": [
+    "indeed"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-23",
+   "is_new": true
+  },
+  {
    "title": "Marketing Project Manager x2",
    "company": "GSMA",
    "location": "London, ENG, UK",
@@ -88,6 +208,30 @@
    "is_new": true
   },
   {
+   "title": "Senior Digital Communications Manager",
+   "company": "General Dental Council",
+   "location": "London Area, UK",
+   "salary_min": 61136.0,
+   "salary_max": 71131.0,
+   "salary_text": "£61,136–£71,131",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-23",
+   "url": "https://www.linkedin.com/jobs/view/4505914629",
+   "description": "**Senior Digital Communications Manager**\n\n**Location**\n: London / Hybrid (2 days in office / 3 days at home)\n\n**Salary**\n: £61,136 - £71,131 per annum (Basic salary including £4,500 location allowance).\n\n**Hours**\n: Full-time – 35 hours per week\n\n**Contract**\n: 12-14 month fixed-term contract maternity cover\n\n**About the role:**\n\nThis is the most senior digital communications role in the organisation and a central role in the communications and engagement team. The purpose of the role is to lead the transformation of the General Dental Council’s (GDC) digital communications, through the replacement of the GDC and Dental Complaints Service (DCS) websites, while ensuring the organisation’s existing websites are effective digital services that meet users’ needs and support delivery of our strategy and objectives. We are modernising how we regulate and deliver services and replacing these websites using modern digital tools and effective, user-centred design is at the core of this journey.\n\nWe are looking for a Senior Digital Communications Manager on a fixed-term basis to lead the next phase of the website replacement programme and deliver against the strategy, providing strategic direction, governance and oversight of external digital partners, while ensuring users’ needs and modern content management remain at the centre of delivery.\n\n**About us:**\n\nThere are around 130,000 dental professionals in the UK and, every year, around 8,500 students take up places in the UK to train to become dental professionals. How we communicate and provide information to them, their patients, the public and stakeholder organisations in the dental sector are key to achieving our vision.\n\n**About you:**\n\n- Significant experience of working at a senior level in a digital communication role, preferably in a regulated environment or public interest organisation.\n\n- Proven ability to lead and oversee the procurement and contract management of external web agencies and partners.\n\n- Proven ability to set and lead strategies to modernise and replace websites that serve both the public and stakeholder organisations.\n\n- Proven ability to provide robust and deliverable digital communication advice to senior leaders, including policy and IT.\n\n- Ability to examine organisational priorities to identify the role for digital communication and translate those priorities into measurable objectives.\n\n- Ability to build ongoing relationships with key stakeholders to gather intelligence and build awareness of the overall context for digital communication.\n\n**Benefits:**\n\nThe GDC is committed to creating a diverse and inclusive workplace that provides an environment that reflects our values and culture and allows employees to flourish.\n\nTo support this, we offer a range of family friendly, inclusive employment policies, including flexible working arrangements from day one and employee networks that aid growth and development.\n\nSome of our benefits include:\n\n- 27 days’ holiday (plus 8 bank holidays) - rising to 30 days (plus 8 bank holidays) after 2 years’ service\n\n- Flexi-time scheme\n\n- Employer pension contributions up to 10%\n\n- Buy/Sell annual leave\n\n- Enhanced Maternity, Paternity and Adoption leave from 1 years’ service\n\n- Life assurance, income protection plan and enhanced sick leave policy\n\n- Staff discounts, including eye care contributions and discounted gym membership\n\nWe encourage and support the recruitment, retention, and career development of people from as wide a range as possible of ethnic, cultural and social backgrounds.\n\n**How to apply:**\n\n**As part of your supporting statement, please provide examples of your work experience that align to the role and person specification below, using the STAR format:**\n\n- Set and led strategies to modernise and replace websites that meet users' needs and support organisational objectives.\n\n- Experience of leading complex website transformation programmes and establishing productive relationships with external digital partners to deliver agreed outcomes.\n\n- Building increased in-house digital content design and capability within the team.\n\n- Building and leading relationships with GDC’s senior stakeholders and operational teams to drive digital transformation and improve user outcomes.\n\n- Experience of establishing and leading content governance, publishing standards and sustainable content management, demonstrating best practice and encouraging others to learn.\n\nFor further details and to apply, please click the apply button.\n\n**Deadline for applications: 23:59 on Sunday 17 January 2027**\n\n**In-person interviews will be held in London on Tuesday 2 February 2027**\n\nIdeally, we would like a smooth handover with the current post holder; therefore, a prompt start is required by 15 February at the latest.\n\nPlease note that we reserve the right to bring this recruitment campaign to an end without notice, and we encourage all interested candidates to apply as soon as possible.\n\nNo agencies unless otherwise instructed.",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Public Safety",
+   "key": "general dental council|senior digital communications manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-23",
+   "is_new": true
+  },
+  {
    "title": "Workforce Solutions - Change Management, Comms and Culture Manager",
    "company": "PwC UK",
    "location": "London, England, UK",
@@ -106,30 +250,6 @@
    "key": "pwc|workforce solutions change management comms and culture manager",
    "sources": [
     "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-23",
-   "is_new": true
-  },
-  {
-   "title": "Account Based Marketing Manager",
-   "company": "Newforma Inc",
-   "location": "London, ENG, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "Remote",
-   "contract": "",
-   "date_posted": "2026-12-22",
-   "url": "https://uk.indeed.com/viewjob?jk=2caed961e5058f42",
-   "description": "At Newforma, you’ll help shape the future of project information management for architects, engineers, and contractors worldwide. Join a team that’s trusted by over 1,500 firms to simplify how they work. Together, we’re creating tools that connect people to the information they need, faster and smarter. Let’s build something great.\n\n  \n\nAs an ABM manager, you own account-based work across the whole market. The TAL is the top tier. Below it sit accounts showing 6sense buying-stage signals, clusters like sister companies, and existing customers. You set the tiers, choose the plays and decide where effort goes.\n\nProject managers and project delivery leaders are the buyers. Principals, COOs, CIOs, CFOs and risk and legal leaders are the gatekeepers. Your plays win both. You reach every person on the buying committee, and you show how far each account moved.\n\n**What you’ll own**\n\n* Account strategy and tiering across the whole market, with the TAL as Tier 1\n* Plans for Tier 1 accounts, built with the seller. Lighter plays for the tiers below\n* 6sense buying-stage campaigns: the plays that move accounts from one stage to the nex\n* Plays for account clusters, like sister companies and shared parents\n* Expansion and cross-sell with the account managers into existing customers, covering both Newforma Konekt and Newforma Project Center users\n* Intent triage: read 6sense and G2 signals, move accounts between tiers and send sellers only the accounts worth a call\n* Multi-channel plays across each buying committee: email, events, direct mail and direct outreach\n* Briefs to the performance marketer for the paid reach each play needs\n* Briefs to the people producing content and the Events Manager\n* Event plays, including the AECO Connected Mixer cities in your region\n* A weekly account review with sellers, and a pipeline view that credits marketing for what it moves\n\n  \n\n**How you’ll work**\n\n* Sellers don’t read raw intent feeds, and they shouldn’t have to. You filter the noise and send them the accounts that matter. They chase what you send.\n* You brief the performance marketer for paid reach and the content producers for what each account needs. You use the marketing team’s AI agents for account research and first-draft plans, then rewrite them with what the seller knows.\n\n  \n\n**The first 90 days**\n\n* Days 1 to 30: meet every North American seller. Learn the TAL and the buying committee at each Tier 1 account.\n* Days 31 to 60: put a live plan on every Tier 1 account and launch the first plays.\n* Days 61 to 90: report account progression for the first time. Agree with each seller which accounts to push next.\n\n  \n\n**What success looks like in year one**\n\n* Accounts move through the 6sense buying stages, tracked in Salesforce where sellers can see them\n* Tier 1 accounts have a live plan\n* Accounts in ABM plays progress faster than accounts outside them\n* Pipeline from ABM accounts is tracked and credited to marketing\n* Expansion plays are running with the account managers, with results reported\n* Sellers work the accounts you send them, not raw intent feeds\n\n  \n\n**What you bring**\n\n* 3+ years in ABM or account-based programs at a B2B SaaS company\n* Experience working side by side with enterprise sellers\n* Comfort with 6sense or a similar intent tool, plus HubSpot and Salesforce data\n* Plain, direct writing that architects and engineers respect\n* You use AI tools for research and drafts, and you check the work\n* AEC, A&E or construction tech experience is a plus\n* Some travel for events and account visits\n\n  \n\n**What this role isn’t**\n\n* Not paid media management. You brief the performance marketer.\n* Not marketing operations. You don’t build workflows or run the website platform.\n* Not sales. Sellers own the deal, and you own the account plan around it.\n\n  \n\n**Why Work at Newforma?**\n\n* Purpose-driven work: Help professionals in the AECO industry solve real-world challenges.\n* Global impact: Our tools are used on over 16 million projects worldwide.\n* Collaborative culture: Work alongside talented teammates who value your input.\n* Room to grow: We support your career development through learning opportunities and mentorship.\n* Innovation at its core: Be part of a company that’s always evolving to meet industry needs.",
-   "apply_url": "https://newforma.rec.pro.ukg.net/NEW1505NFOR/JobBoard/6b757ebb-e055-4115-8a70-61a653a80730/OpportunityDetail?opportunityId=1180cd60-2eac-4d73-b5f7-b279758d5f75&postingId=c727faa3-c9ca-4ca7-ae1c-d1d29db96b20",
-   "company_size": "51 to 200",
-   "company_industry": "",
-   "key": "newforma|account based marketing manager",
-   "sources": [
-    "indeed"
    ],
    "other_urls": [],
    "first_seen": "2026-12-23",
@@ -168,13 +288,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-22",
    "url": "https://www.linkedin.com/jobs/view/4505465066",
-   "description": "This company is passionate about helping students realise their potential in the world of work through technology, content and tools.\n\nIt believes in understanding student needs and building partnerships with employers, educational institutions and technology providers.\n\nIts purpose is to help students find the right opportunities and employers connect with suitable candidates. Beyond recruitment, the organisation is committed to helping young people discover career options, develop their skills and build confidence in their futures.\n\nThe Marketing Operations team sits within a wider Student Success function, whose mission is to positively impact hundreds of thousands of students across the UK and internationally. Together, the team supports students throughout their career journey through digital platforms, social media, ambassador programmes and industry events.\n\nWorking collaboratively with Sales, Client Success and Marketing colleagues, the team develops and delivers attraction campaigns for employer partners. Combining audience insight, paid media, external marketing channels and engaging content, the team aims to achieve measurable results and connect employers with the right student audiences.\n\nThe role involves working across campaign planning and delivery, creating and coordinating marketing assets, managing external partners, analysing performance data and identifying opportunities to optimise campaigns.\n\nAbout the Role\n\nAs an Attraction Campaign Manager, you will own the strategy, planning and delivery of recruitment marketing and employer branding campaigns for employer partners across the UK and international markets.\n\nYou will work closely with clients to understand their objectives, identify target audiences and recommend the most effective channels, creative approaches and budget allocation.\n\nYou will be equally comfortable developing campaign strategies, building and optimising paid media campaigns, directing creative activity, managing external suppliers and translating performance data into actionable recommendations.\n\nYou will also contribute to the commercial development of the organisation's attraction marketing services.\n\nKey Metrics\n\n* Campaign delivery against agreed KPIs, timelines and budgets.\n* Campaign performance, return on investment and continuous optimisation.\n* Client satisfaction and the quality of recommendations and reporting.\n* Commercial performance and effectiveness of external marketing channels.\n\nKey Responsibilities\n\nCampaign Strategy and Planning\n\n* Own campaigns from initial brief and recommendation through to delivery and evaluation.\n* Translate recruitment objectives and audience insights into measurable strategies, channel plans and budget recommendations.\n* Develop compelling proposals and media plans with clear rationale, expected outcomes and KPIs.\n* Support commercial and client-facing teams with campaign scoping, pitches and commercially viable solutions.\n\nCampaign Delivery and Optimisation\n\n* Plan, build, launch and optimise paid media campaigns across multiple external channels and advertising platforms.\n* Manage multiple campaigns, timelines, approvals, budgets and external delivery partners.\n* Quality-assure targeting, tracking, creative and campaign configurations before launch.\n* Monitor performance proactively, test improvements and address underperformance early, communicating risks and corrective actions.\n\nSocial Media and Creative Strategy\n\n* Own content strategy and creative direction for employer social media campaigns and ongoing marketing partnerships.\n* Brief internal and external creative teams and content creators, ensuring assets are appropriate for the audience, platform and client brand.\n* Use creative performance, audience behaviours and emerging trends to inform content plans and test new formats.\n\nChannel Management and External Partnerships\n\n* Own relationships with external media suppliers, publishers, platforms and specialist audience partners.\n* Maintain detailed and accessible records of partner audiences, products, pricing, contacts, expenditure and historical performance.\n* Evaluate supplier effectiveness and commercial value, negotiate competitive rates and identify new or niche channels.\n\nCampaign Performance, Reporting and Insights\n\n* Take accountability for performance against agreed objectives and KPIs.\n* Produce accurate, insightful reports and present results and actionable recommendations to clients and internal stakeholders.\n* Ensure effective measurement and tracking, identifying and resolving discrepancies.\n* Develop benchmarks and use historical performance to improve forecasting, planning and future recommendations.\n* Share campaign learnings across the organisation.\n\nCommercial and Product Development\n\n* Scope campaigns against agreed pricing and margin expectations and manage media budgets and supplier expenditure.\n* Identify opportunities to extend campaigns, introduce new channels and grow employer partnerships.\n* Contribute to marketing product development and explore emerging platforms, advertising formats and AI tools.\n\nOperational Excellence and Ways of Working\n\n* Develop and maintain scalable processes, playbooks and templates for planning, delivery, optimisation and reporting.\n* Identify efficiencies through technology, automation and improved ways of working.\n* Ensure delivery complies with data protection requirements, advertising standards and internal policies.\n* Share expertise and collaborate across Marketing Operations and the wider organisation.\n\nWhat Success Looks Like\n\n* Evidence-led, commercially sound campaign recommendations and consistent delivery against agreed objectives.\n* Proactive performance improvement and clear, actionable client reporting.\n* A well-managed and continuously developing external channel portfolio.\n* Scalable delivery processes and confidence from internal and external stakeholders.\n\nPerson Specification\n\nEssential Experience and Skills\n\n* Demonstr",
+   "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Staffing and Recruiting",
+   "company_industry": "",
    "key": "gradbay|attraction campaign manager",
    "sources": [
     "linkedin"
@@ -318,7 +438,7 @@
    "description": "**Salary:**\n£52,500 per year\n\n**Contract type:**\nPermanent, Full-time\n\n**Organisation**\n\n  \n  \n\nRISE accelerates equality and progress for workers in global garment, footwear and home textile supply chains by bringing together workers, businesses, policymakers and workers’ representatives to spark change across the supply chain. Our collaborative approach creates life-changing results for workers, more resilient, sustainable businesses and stronger communities.\n\n  \n  \n\n**Position Overview**\n\n  \n  \n\nThe Communications Lead will shape and drive RISE’s communications function, ensuring that our visibility, reach and influence reflect the scale of our ambition. Having established ourselves as a credible global platform, RISE is entering a new phase of growth and development. We want to strengthen how we communicate who we are, what we do, the difference we make and why it matters, deepening engagement with our audiences and attracting new partners and investment in our work.\n\n  \n  \n\nReporting directly to the Executive Director and working closely with the Partnerships and Programmes teams, this is an exciting opportunity for an experienced communications professional ready to take ownership of a communications function, with considerable autonomy and creative freedom.\n\n  \n  \n\nThis is both a strategic and hands-on role, ranging from developing communications strategy and shaping organisational messaging to writing compelling content, publishing social media posts, reviewing presentations and delivering campaigns. The successful candidate will enjoy the craft of communications as much as shaping its direction.\n\n  \n  \n\nWe are looking for someone who brings energy, fresh ideas and intellectual curiosity, who spots opportunities, exercises sound judgement and moves quickly to capitalise on them. Resourceful and enterprising, they will know how to achieve ambitious results with modest resources.\n\n  \n  \n\nAs a multi-stakeholder initiative, RISE brings together organisations with different perspectives, interests and priorities around a shared ambition. The successful candidate will understand the opportunities and complexities this presents and know how to harness the collective expertise, voices and networks of our stakeholders. From major international conferences and corporate boardrooms to factory floors, they will know how to position RISE and communicate effectively with audiences ranging from senior corporate leaders and funders to garment workers and their representatives.\n\n  \n  \n\nWe are looking for someone who shares our commitment to gender equality and women’s empowerment and whose approach reflects our values of collaboration, equality and agency. Central to this is elevating women workers’ voices, experiences and priorities and influencing how others understand and act on the issues that matter to them.\n\n  \n  \n\nThe Communications Lead will work within a small, internationally distributed team, with responsibility for commissioning and managing external specialists but no direct reports.\n\n  \n  \n\n**Key Responsibilities**\n\n  \n  \n\n**Communications strategy, planning and delivery**\n\n  \n  \n\n* Develop and implement RISE’s communications strategy, aligned with its strategic plan, with clear objectives, audience priorities and measures of success.\n* Translate the strategy into focused annual workplans and budgets, prioritising activities and investments that deliver the greatest value for RISE.\n* Monitor and evaluate communications performance, measuring both outputs and outcomes and using insights to improve effectiveness.\n\n  \n  \n\n**Brand, positioning and visibility**\n\n  \n  \n\n* Strengthen RISE’s organisational narrative, value proposition and messaging on priority issues, ensuring these are compelling, distinctive, grounded in evidence and tailored to different audiences and contexts.\n* Act as the custodian of RISE’s brand, bringing its identity to life and ensuring consistency in visual identity, tone of voice and quality across communications, materials and templates.\n* Proactively raise the profile and influence of RISE and its leadership, particularly the Executive Director, through thought leadership, campaigns, media, events and by leveraging professional and stakeholder networks.\n* Work with the Executive Director to protect RISE’s reputation and anticipate and manage communications risks.\n* Develop and maintain practical communications tools, including messaging frameworks, brand guidance, presentation materials and templates, enabling colleagues and partners to communicate effectively about RISE.\n\n  \n  \n\n**Content development and cross-organisational collaboration**\n\n  \n  \n\n* Work closely with Programmes and Monitoring, Evaluation and Learning (MEL) colleagues to translate evidence and learning into compelling communications that demonstrate RISE’s impact and value, while elevating women workers’ voices, experiences and priorities in ways that respect their dignity and agency.\n* Work closely with the Partnerships team to strengthen communications that support membership engagement, fundraising and the case for investing in RISE.\n* Develop and deliver high-quality communications materials, campaigns and publications, including RISE’s Annual Report, and establish effective processes for gathering, managing and ethically sharing content across RISE and its partner network.\n* Commission and manage external consultants, contractors and agencies, drawing on specialist expertise to complement internal capabilities and maximise available resources.\n\n  \n  \n\n**Digital communications**\n\n  \n  \n\n* Lead the redevelopment and ongoing management of RISE’s website, ensuring it effectively serves its priority audiences.\n* Develop, manage and strengthen RISE’s digital presence, including social media, newsletters and other relevant channels, taking a hands-on approach to content creation and publishing.\n* Maintain a coordinated editorial calendar and use digital analytics and audience insights to improve",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Non-profit Organizations",
    "key": "rise|communications lead",
    "sources": [
     "linkedin"
@@ -376,30 +496,6 @@
    "is_new": true
   },
   {
-   "title": "Event Content & Programme Manager 6221",
-   "company": "Career Update",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-22",
-   "url": "https://www.linkedin.com/jobs/view/4504456927",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "career update|event content programme manager 6221",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-23",
-   "is_new": true
-  },
-  {
    "title": "Go-to-Market and Marketing Lead, baringa.ai",
    "company": "Baringa",
    "location": "London, England, UK",
@@ -427,6 +523,30 @@
    "title": "Growth Marketing Lead (B2C Fintech)",
    "company": "Santa Monica Talent",
    "location": "London Area, UK",
+   "salary_min": 100000.0,
+   "salary_max": 120000.0,
+   "salary_text": "£100,000–£120,000",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "parttime",
+   "date_posted": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4505417295",
+   "description": "* **Location:**\n  Central London (4 days/week in office)\n* **Package:**\n  £100K – £140K (DOE)\n* **Stage:**\n  Series A-backed B2C Fintech\n\nJoin a well-backed fintech transforming the Consumer Fintech market.\n\nHands-on\n**Growth Marketing IC role**\nfor a sharp, entrepreneurial operator who lives in the numbers, thinks from first principles, and knows how to build scalable consumer acquisition from scratch.\n\nWith an established UK footprint and ambitious international expansion underway, we’re looking for someone who has worked in a high-performing consumer fintech growth team to own full-funnel customer acquisition across a portfolio of global brand partners.\n\n**What You’ll Do:**\n\n* **Own full-funnel B2C growth:**\n  Drive consumer acquisition across UK and international markets—interrogating CAC, LTV, conversion rates, and unit economics daily.\n* **Run high-velocity growth experiments:**\n  Design, test, and iterate lean experiments across audiences, messaging, offers, and channels—no standard playbooks, just measurable impact.\n* **Build new distribution channels from 0 to 1:**\n  Unlock scalable acquisition through affiliates, aggregators, publishers, loyalty communities, and partner ecosystems.\n* **Turn partners into growth engines:**\n  Challenge global consumer brands commercially, unlock their audiences, and secure partner-funded growth investment.\n\n**What We’re Looking For:**\n\n* **Consumer Fintech Growth pedigree:**\n  Hands-on experience in a growth team at a high-bar B2C fintech\n* **End-to-end funnel & numerical rigour:**\n  Deep fluency in CAC economics, attribution, conversion funnels, pricing models, and P&L impact—you own the numbers, not just the creative.\n* **First-principles energy:**\n  You’ve personally originated and scaled B2C growth without a big budget, and you thrive on creative problem-solving rather than repeating a rehearsed playbook.\n* **Commercial grit & autonomy:**\n  Comfortable pitching senior external stakeholders, pushing back with data, and moving fast in a VC-backed scale-up",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Staffing and Recruiting",
+   "key": "santa monica talent|growth marketing lead",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-23",
+   "is_new": true
+  },
+  {
+   "title": "Influencer Marketing Campagin Lead/Account Supervisor",
+   "company": "SAMY UK",
+   "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -434,12 +554,12 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-22",
-   "url": "https://www.linkedin.com/jobs/view/4505417295",
+   "url": "https://www.linkedin.com/jobs/view/4496536829",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "santa monica talent|growth marketing lead",
+   "key": "samy|influencer marketing campagin lead account supervisor",
    "sources": [
     "linkedin"
    ],
@@ -483,13 +603,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-22",
    "url": "https://www.linkedin.com/jobs/view/4505467107",
-   "description": "This company is passionate about helping students realise their potential in the world of work through technology, content and tools.\n\nIt believes in understanding student needs and building partnerships with employers, educational institutions and technology providers.\n\nIts purpose is to help students find the right opportunities and employers connect with suitable candidates. Beyond recruitment, the organisation is committed to helping young people discover career options, develop their skills and build confidence in their futures.\n\nAbout the Team\n\nThe Marketing Operations team sits within a wider Student Success function, acting as a marketing agency to employer partners. Its mission is to positively impact hundreds of thousands of students across the UK, Europe and international markets.\n\nThe team supports students throughout their career journey through digital platforms, external media channels, social media, ambassador programmes, creative campus activations and industry events.\n\nWorking closely with Sales, Customer Success and wider business teams, the department delivers campaigns that connect students with employers, both digitally and face-to-face. Combining creativity, student insight and operational excellence, the team aims to deliver meaningful outcomes for students and clients.\n\nAbout This Role\n\nHow do you get some of the world's leading employers noticed by the next generation of talent?\n\nWe're looking for a creative, commercially minded and highly organised marketing professional who can turn ideas into impactful campaigns.\n\nYou'll own a portfolio of client campaigns across European and international markets, spanning digital ambassadors, campus ambassadors, campus activations and direct student communications, including email and telephone outreach.\n\nThis is a hands-on role combining creative thinking with operational excellence. You'll be equally comfortable developing campaign concepts, presenting recommendations to clients, managing student ambassadors, delivering campus experiences and analysing performance.\n\nYou'll connect these activities into student journeys that turn initial engagement into measurable action, while helping shape the organisation's future marketing offering.\n\nKey Metrics\n\n* Achievement of agreed client campaign KPIs and student conversion outcomes.\n* Timely, high-quality campaign delivery and effective resource management.\n* Budget adherence, cost efficiency and campaign gross margin.\n* Ambassador productivity, quality, engagement and retention.\n* Student reach, meaningful engagement and usable data capture.\n* Client satisfaction and contribution to repeat business.\n* Innovation, campaign testing and improvements to operational efficiency.\n\nKey Responsibilities\n\nCampaign Strategy and Creative Development\n\n* Own campaigns from initial briefing and concept development through planning, delivery, optimisation and evaluation, agreeing clear objectives and success measures.\n* Translate client objectives and student insights into compelling campaign concepts, experiences and engagement opportunities tailored to local markets.\n* Develop new ideas for campus activations, digital ambassador campaigns, competitions and student challenges, balancing creativity with budget and operational feasibility.\n* Create clear campaign plans covering audience targeting, student journeys, resources, timelines, deliverables and risks.\n\nAmbassador Programme Management\n\n* Own the full lifecycle of digital and campus ambassador programmes across multiple markets, including sourcing, selection, onboarding, training, engagement and retention.\n* Build engaged student ambassador communities and create a positive experience that motivates students to deliver high-quality work.\n* Deliver engaging virtual and in-person training, set clear expectations and provide ongoing support, feedback and development opportunities.\n* Monitor ambassador activity, productivity and quality; recognise high performers and address underperformance promptly.\n* Forecast ambassador requirements, plan resources for peak periods and use ambassador feedback to improve future campaigns.\n\nCampus and Experiential Marketing\n\n* Develop and deliver engaging on-campus brand experiences, managing logistics, production, suppliers, staffing and live delivery.\n* Build effective relationships with university stakeholders, students' unions, societies and campus partners, working with relevant internal teams.\n* Develop campus knowledge, including student demographics, locations, timings and engagement opportunities, and share insights to inform future planning.\n* Ensure campus activity meets relevant permissions, risk assessment, health and safety and safeguarding requirements, in line with organisational procedures.\n\nDirect Student Engagement and Conversion\n\n* Design and manage targeted email and telephone outreach campaigns that connect ambassador and campus activity with desired student actions, such as registrations or applications.\n* Develop student communication journeys, segment audiences appropriately and manage messaging, scheduling, testing and follow-up activity.\n* Oversee telephone outreach and candidate consultations, including scripts, training, quality assurance and conversion performance.\n* Ensure campaigns capture relevant, accurate and usable student data and that collection, handling and communications comply with organisational policies and applicable data protection and marketing requirements.\n* Monitor engagement and conversion throughout the student journey and take action to improve outcomes.\n\nClient and Commercial Management\n\n* Act as the main campaign contact for selected clients, building trusted relationships and providing expertise in student engagement and attraction marketing.\n* Present campaign concepts, progress, performance and recommendations confidently; constructively challenge approaches where alternatives could improve results.\n* Support Sales and Customer Success with proposals",
+   "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Staffing and Recruiting",
+   "company_industry": "",
    "key": "gradbay|marketing campaign manager",
    "sources": [
     "linkedin"
@@ -517,6 +637,30 @@
    "key": "gti|marketing campaign manager",
    "sources": [
     "indeed"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-23",
+   "is_new": true
+  },
+  {
+   "title": "Marketing Communications Specialist, Senior - Qualcomm - Hammersmith, London",
+   "company": "Qualcomm",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4504487002",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "qualcomm|marketing communications specialist senior qualcomm hammersmith",
+   "sources": [
+    "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-23",
@@ -561,7 +705,7 @@
    "description": "**Marketing Manager**\n\nLocation: Bank, London | Hybrid working\n\nAre you a hands-on marketer who wants real ownership of a brand?\n\nBuchanan is a specialist legal headhunting firm connecting top lawyers with leading law firms across the UK, Europe, Middle East and US. We're investing heavily in groundbreaking technology for our team, including our own internal AI platform.\n\nWith offices in London and Miami, we're looking for a Marketing Manager to shape how we present ourselves to clients, candidates and future employees. You'll take ideas from initial concept through to delivery, working closely with our recruitment teams and senior leadership, with AI tools as part of your everyday work.\n\n**What you'll be doing:**\n\n* Planning and delivering marketing campaigns across the London and Miami offices.\n* Showcasing the technology we're building to clients, candidates and future hires.\n* Managing and improving our website, including our careers pages.\n* Creating content for LinkedIn and other social channels.\n* Producing brochures, presentations and candidate materials.\n* Supporting our hiring with job adverts and employer brand campaigns.\n* Using AI day to day to support research, content and reporting.\n* Keeping our brand consistent across everything we publish.\n* Tracking results and using them to improve future activity.\n\n**What we're looking for:**\n\n* Experience in a broad, hands-on marketing role.\n* Excellent copywriting skills and a strong eye for design.\n* Experience managing websites, social media and campaigns.\n* Comfortable using AI tools, with the judgement to know when the output needs work.\n* Organised, proactive and able to run several projects at once.\n* Confident sharing ideas and working with senior stakeholders.\n\n**What's in it for you?**\n\n* Competitive salary and annual bonus scheme.\n* Ownership of marketing across two international offices.\n* Direct exposure to senior leadership.\n* Early finish Fridays.\n* Hybrid working.\n* Regular socials and company trips.\n\nIf you're looking for a role where you can see the impact of your work, we'd love to hear from you.",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Staffing and Recruiting",
    "key": "buchanan|marketing manager",
    "sources": [
     "linkedin"
@@ -711,7 +855,7 @@
    "description": "**Permanent Contract**\n**Start: March 2027**\n**Join the Lacoste Team as our**\n**PR & Marketing Manager**\n**– UK & Ireland!**\n**Reporting to: Marketing Director**\n**Hybrid working: London office / home (3:2)**\nAt Lacoste, we believe that everyone brings a unique touch to our collective spirit. Here, we are passionate teams, united by the same values. Together, we create memorable experiences for our customers by inspiring and connecting with them.\n  \n  \nAn exciting opportunity has arisen to join Lacoste as our PR & Marketing Manager, playing a key role in elevating brand desirability, strengthening cultural relevance and driving consumer engagement across the UK & Ireland.\n  \n  \nYou will bring Lacoste's global vision to life through impactful PR strategies, talent partnerships and innovative retail marketing activations. Working across multiple teams and channels, you will create memorable brand experiences that inspire consumers and drive commercial success.\n  \n  \n**Your Responsibilities**\n\n* Elevate Brand Desirability: Develop and execute local PR strategies aligned with Lacoste's global vision, seasonal collections and key brand moments.\n* Build Strong Media Relationships: Collaborate with leading fashion, sports and lifestyle media to maximise brand visibility and deliver impactful storytelling.\n* Lead Talent & Influencer Partnerships: Build meaningful relationships with influencers, athletes and cultural figures to strengthen brand relevance and engagement.\n* Create Impactful Retail Experiences: Deliver exciting in-store activations, events and marketing initiatives that drive footfall, customer engagement and sales.\n* Bring Brand Moments to Life: Lead local product launches, collaborations, store openings and experiential events.\n* Drive Collaboration: Partner with Retail, CRM, Visual Merchandising and external agencies to ensure consistent brand execution.\n* Manage Performance & Budgets: Oversee marketing budgets, monitor KPIs and use insights to optimise campaign effectiveness and ROI.\n\n**Why join Lacoste?**\nWorking at Lacoste means…\n  \n  \nRepresenting an iconic brand that’s part of the MF Brands Group, alongside Aigle, Gant, and Tecnifibre, paving the way for exciting internal mobility opportunities. Joining a team that values personal and collective development, where everyone is encouraged to grow and evolve. Balancing passion and well-being, because we believe that everyone needs time to recharge. Embracing our Durable Elegance approach – placing our products and value chain at the heart of our sustainability ambitions, with a mission to elevate them to environmental excellence. As well as fostering social inclusion by making equal opportunities a reality through impactful opportunities.\n  \n  \n**Rewards & Benefits**\n\n* Package: up to £46.5k per annum + 15% bonus\n* Health & Wellbeing: Regular team activities (e.g. run club, yoga), Private Healthcare (optional), Employee Assist Programme with the Retail Trust\n* Holidays: 25 days per year plus usual UK bank holidays\n* Swag: Up to 65% off Lacoste products\n* Learning & Development: Continuous support on your learning journey from day one\n* Parenthood: Enhanced family leave and pay from day one, paid Assisted Conception leave\n* Extras: Volunteering, Employee Referral, Long Service Award, Social Committee events\n\n**Ready to join a unique adventure?**\n\n* 1st step: Apply now and live the Lacoste candidate experience\n* 2nd step: First call with the Talent Acquisition Business Partner\n* 3rd step: 1st stage interview with the Marketing Director & HR representative\n* 4th step: 2nd stage interview with a presentation/task with the Marketing Director.\n* 5th step: Accept the challenge and become a Lacoste teammate!\n\n*We aim to support all candidates during the application process and are happy to discuss workplace adjustments when necessary. Should you need support with your application, feel free to get in touch with us by email hradminuk@lacoste.com (please include 'Workplace Adjustments' in the subject line).*\n**Your Profile**\n\n* Share the same values: Play as One Team | Play with Elegance | Play by Daring | Play with Tenacity\n* PR & Marketing Expertise: Proven experience in PR, brand communications or marketing within fashion, lifestyle, sportswear or premium brands.\n* Strong Network: Established relationships across media, influencers and cultural communities.\n* Creative & Strategic: Passionate about brand storytelling, with the ability to translate global strategies into impactful local initiatives.\n* Commercially Minded: Strong understanding of retail marketing, consumer engagement and commercial performance.\n* Organised & Proactive: Confident managing multiple projects, budgets and stakeholders in a fast-paced environment.\n* Collaborative: Excellent communication skills with a hands-on, entrepreneurial and results-driven approach.",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Retail Apparel and Fashion",
    "key": "lacoste|pr marketing manager",
    "sources": [
     "linkedin"
@@ -810,7 +954,7 @@
    "description": "Elva Talent is currently partnering with an established consumer goods business to appoint a Regional Marketing Manager to take ownership of the marketing strategy and commercial performance of a portfolio of brands within the UK market.\n\nThis is an exciting opportunity for a commercially minded marketer who combines strategic thinking with a hands-on approach, enjoys developing brands, bringing new products to market and delivering measurable commercial results.\n\n**Key responsibilities:**\n\n▪️ Develop and execute annual UK business and marketing plans, translating global brand strategies into local growth initiatives.\n\n▪️ Take ownership of marketing budgets, investment priorities and return on investment.\n\n▪️ Lead new product launches, go-to-market strategies and product portfolio management.\n\n▪️ Work closely with Sales to develop customer-specific marketing programs, retail activations and promotional strategies.\n\n▪️ Oversee consumer, shopper, digital and trade marketing initiatives.\n\n▪️ Analyse brand performance, market share, consumer trends and competitor activity to identify growth opportunities.\n\n▪️ Manage external agency relationships and oversee trade and consumer events.\n\n▪️ Lead, coach and develop members of the UK Marketing team.\n\n▪️ Collaborate with global marketing teams and wider commercial functions.\n\n**What I'm looking for:**\n\n▪️ Five to eight years or more of progressive marketing experience within a consumer goods business.\n\n▪️ Experience across brand, category, product, shopper or trade marketing.\n\n▪️ A proven track record of delivering successful product launches and driving commercial growth.\n\n▪️ Strong commercial and financial acumen, including marketing budget management.\n\n▪️ Experience working closely with national retailers and across multiple sales channels.\n\n▪️ Experience operating within an international or matrix-structured business would be advantageous.\n\n▪️ An energetic, collaborative and hands-on individual with strong leadership capabilities.",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Staffing and Recruiting",
    "key": "elva talent|regional marketing manager",
    "sources": [
     "linkedin"
@@ -828,13 +972,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-22",
    "url": "https://www.linkedin.com/jobs/view/4504493027",
-   "description": "We exist to create positive change for people and the planet. Join us and make a difference too!\n  \n  \n**Job Title:**\nSenior Business Partner, Leadership and Strategy Communications\n  \n  \n**Location:**\nUK – London / Milton Keynes\n  \n  \n**About The Role**\nAs Senior Business Partner, Leadership and Strategy Communications at BSI, you’ll play a pivotal role in shaping how we communicate our business strategy, engage our colleagues and bring BSI’s story to life.\n  \n  \nWorking within the Group Colleague Communications function, you’ll act as a trusted advisor to BSI’s Group Leadership Team, developing and delivering strategic communications that build trust in our leaders, strengthen colleague engagement and create a clear understanding of where our business is heading.\n  \n  \nYou’ll lead the development of compelling leadership communications, campaigns and engagement activities across our global organisation, ensuring our messaging is consistent, relevant and aligned with our strategic priorities. From shaping executive communications and leading high-impact events to developing engaging content across our internal channels, you’ll help connect our business strategy with the experiences of our colleagues.\n  \n  \nAs a senior member of the team, you’ll work closely with the Head of Colleague Communications and colleagues across Employee and Change Communications, PR and Media, helping drive a joined-up approach to communications, influence best practice and contribute to wider Group initiatives. You’ll also support the development of colleagues across the team, fostering a collaborative and high-performing culture.\n  \n  \n**Responsibilities**\n**Strategic Planning and Leadership Engagement**\n\n* Develop and deliver global communications strategies and plans that build trust in BSI’s senior leaders, strengthen colleague engagement and connect employees with our business strategy.\n* Partner with the Group Leadership Team to provide strategic communications advice, helping leaders communicate with clarity, consistency and impact.\n* Work closely with the Head of Colleague Communications to anticipate emerging business needs, shape future communications priorities and embed a consistent, strategic approach to colleague engagement.\n* Help develop and communicate BSI’s overarching business narrative, ensuring our strategy and direction are brought to life for colleagues across the organisation.\n\n**Executive Communications and Content**\n\n* Lead the development and delivery of senior leadership communications and engagement channels, including BSI Brief, Live and Online, and In Conversation.\n* Plan and deliver high-impact virtual and in-person leadership events, creating opportunities for meaningful connection and greater leadership visibility.\n* Oversee the creation and delivery of compelling content across internal channels, including SharePoint, email, newsletters, presentations, videos, events and social media, tailoring communications to different audiences.\n* Partner with the Campaign Manager to measure the effectiveness of communications and engagement activity, using insights to refine messaging and improve impact.\n\n**Collaboration and Continuous Improvement**\n\n* Work closely with Employee and Change Communications, PR and Media, and other stakeholders to align messaging, coordinate communications plans and strengthen storytelling across BSI.\n* Drive continuous improvement in communications processes, planning and ways of working, encouraging collaboration and effective knowledge sharing across the organisation.\n* Mentor and support colleagues across the team, helping develop capability, encourage innovation and foster a high-performing, collaborative culture.\n\n**To Be Successful In The Role, You Will Have**\n\n* Significant senior-level experience in internal communications and colleague engagement within a large, global and matrixed organisation.\n* A proven track record of developing and delivering strategic communications plans that align with business priorities, support organisational change and drive colleague engagement.\n* Extensive experience advising and influencing executive leaders, with the confidence and credibility to provide strategic counsel on complex communications and engagement matters.\n* Strong expertise in leadership communications, with the ability to develop compelling narratives and translate complex business strategies into clear, engaging messages for diverse audiences.\n* Experience leading, inspiring and developing high-performing teams, alongside the ability to coach, empower and build capability in others.\n* Exceptional written and verbal communication skills, with strong stakeholder management and relationship-building abilities across all levels of an organisation.\n* A strategic, analytical and forward-thinking approach, with the ability to evaluate communications effectiveness, use insights to inform decisions and continuously improve ways of working.\n* A collaborative, diplomatic and adaptable style, with the ability to manage competing priorities in a fast-paced environment. A degree or equivalent and a qualification in strategic or internal communications, such as an IOIC or CIPR Diploma, are also required as outlined in the job description.\n\nGrow your career and expand your skills and knowledge. At BSI, we offer opportunities to work across industries and across the globe. You’ll benefit from the different perspectives and experiences of your international colleagues, as well as ongoing training and development. We offer flexible working, as well as 27 days’ annual leave, paid sick leave, bank holidays, health insurance, life insurance, pension plan with company contribution, car allowance (dependent on role), income protection, paid maternity leave, paid paternity leave, paid parental leave, adoption leave, compassionate leave, paid bereavement leave, learning and development opportunities, and a wide range of flexible benefits that you can tailor to suit your li",
+   "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Professional Services",
+   "company_industry": "",
    "key": "bsi|senior colleague change communications partner",
    "sources": [
     "linkedin"
@@ -1066,30 +1210,51 @@
    "is_new": true
   },
   {
-   "title": "Brand Manager - Relocate to Gibraltar",
-   "company": "Entain",
-   "location": "London, ENG, UK",
-   "salary_min": 52191.44,
-   "salary_max": 52191.44,
-   "salary_text": "£52,191",
+   "title": "Channel Marketing Manager SME",
+   "company": "Shawbrook",
+   "location": "Greater London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-23",
-   "url": "https://uk.indeed.com/viewjob?jk=a98b3352f70b0e97",
+   "url": "https://www.linkedin.com/jobs/view/4499870020",
    "description": "",
-   "apply_url": "https://jobs.smartrecruiters.com/Entain/744000168573429-brand-manager-relocate-to-gibraltar",
-   "company_size": "10,000+",
-   "company_industry": "Consumer Goods And Services",
-   "key": "entain|brand manager relocate to gibraltar",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Banking",
+   "key": "shawbrook|channel marketing manager sme",
    "sources": [
-    "indeed",
-    "adzuna"
+    "linkedin"
    ],
-   "other_urls": [
-    "https://www.adzuna.co.uk/jobs/details/6017792635?utm_medium=api"
+   "other_urls": [],
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "title": "Global Commercial Marketing Manager",
+   "company": "DESIGNER PARFUMS",
+   "location": "Greater London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-23",
+   "url": "https://www.linkedin.com/jobs/view/4503804023",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "designer parfums|global commercial marketing manager",
+   "sources": [
+    "linkedin"
    ],
-   "first_seen": "2026-12-17",
+   "other_urls": [],
+   "first_seen": "2026-11-23",
    "is_new": false
   },
   {
@@ -1117,24 +1282,51 @@
    "is_new": false
   },
   {
-   "title": "Research Marketing Lead – Remote",
-   "company": "RemoteJobsOne",
-   "location": "London, UK",
-   "salary_min": 250000.0,
-   "salary_max": 350000.0,
-   "salary_text": "£250,000–£350,000",
+   "title": "Marketing Manager, Strategic Accounts",
+   "company": "NiCE",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "full_time",
+   "contract": "fulltime",
    "date_posted": "2026-12-23",
-   "url": "https://www.adzuna.co.uk/jobs/details/6017791239?utm_medium=api",
+   "url": "https://www.linkedin.com/jobs/view/4494866890",
    "description": "",
-   "key": "remotejobsone|research marketing lead",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Software Development",
+   "key": "nice|marketing manager strategic accounts",
    "sources": [
-    "adzuna"
+    "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-12-01",
+   "is_new": false
+  },
+  {
+   "title": "OMD Create - Media Partnerships Senior Executive",
+   "company": "OMD",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-23",
+   "url": "https://www.linkedin.com/jobs/view/4496648122",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Advertising Services",
+   "key": "omd|omd create media partnerships senior executive",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-02",
    "is_new": false
   },
   {
@@ -1152,7 +1344,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Retail and Software Development",
+   "company_industry": "",
    "key": "joybuy|senior marketing manager",
    "sources": [
     "linkedin"
@@ -1162,56 +1354,32 @@
    "is_new": false
   },
   {
-   "title": "AI & Data-Led Growth Marketing Manager",
-   "company": "Archer",
-   "location": "London, England, UK",
+   "title": "UK Brand Manager",
+   "company": "DESIGNER PARFUMS",
+   "location": "London Area, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
    "contract": "fulltime",
-   "date_posted": "2026-12-22",
-   "url": "https://www.linkedin.com/jobs/view/4504425407",
+   "date_posted": "2026-12-23",
+   "url": "https://www.linkedin.com/jobs/view/4503596362",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
-   "key": "archer|ai data led growth marketing manager",
+   "company_industry": "Personal Care Product Manufacturing",
+   "key": "designer parfums|brand manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-11-23",
    "is_new": false
   },
   {
-   "title": "Assc Dir-Marketing",
-   "company": "Archer",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-22",
-   "url": "https://www.linkedin.com/jobs/view/4504434207",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "archer|assc dir marketing",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-22",
-   "is_new": false
-  },
-  {
-   "title": "Campaign Manager",
-   "company": "Bupa",
+   "title": "Brand Manager - Relocate to Gibraltar",
+   "company": "Entain",
    "location": "London, ENG, UK",
    "salary_min": null,
    "salary_max": null,
@@ -1220,41 +1388,17 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-22",
-   "url": "https://uk.indeed.com/viewjob?jk=89796803f363592a",
+   "url": "https://uk.indeed.com/viewjob?jk=a98b3352f70b0e97",
    "description": "",
-   "apply_url": "https://apply-v3.jobsync.io/indeed/r-app/2f8bd32712ecc28f83a8da9ec02b36bd3495d65bb78fe6ce7c74c846/",
+   "apply_url": "https://jobs.smartrecruiters.com/Entain/744000168573429-brand-manager-relocate-to-gibraltar",
    "company_size": "10,000+",
-   "company_industry": "",
-   "key": "bupa|campaign manager",
+   "company_industry": "Consumer Goods And Services",
+   "key": "entain|brand manager relocate to gibraltar",
    "sources": [
     "indeed"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-21",
-   "is_new": false
-  },
-  {
-   "title": "Campaign Manager",
-   "company": "Archer",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-22",
-   "url": "https://www.linkedin.com/jobs/view/4504434217",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "archer|campaign manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-12-17",
    "is_new": false
   },
   {
@@ -1275,9 +1419,12 @@
    "company_industry": "",
    "key": "jpmorganchase|campaign manager senior associate",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
-   "other_urls": [],
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4505179388"
+   ],
    "first_seen": "2026-12-22",
    "is_new": false
   },
@@ -1357,18 +1504,18 @@
    "title": "Content Marketing Manager at PropTech startup (£50-65k)",
    "company": "Jumpstart",
    "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
+   "salary_min": 50000.0,
+   "salary_max": 65000.0,
+   "salary_text": "£50,000–£65,000",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-22",
    "url": "https://www.linkedin.com/jobs/view/4505198694",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Technology, Information and Internet and Consumer Services",
    "key": "jumpstart|content marketing manager at proptech startup",
    "sources": [
     "linkedin"
@@ -1392,7 +1539,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Services for Renewable Energy",
    "key": "believ|digital marketing specialist",
    "sources": [
     "linkedin"
@@ -1416,7 +1563,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Medical Equipment Manufacturing",
    "key": "airs medical|emea marketing manager",
    "sources": [
     "linkedin"
@@ -1440,37 +1587,13 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Newspaper Publishing",
    "key": "economist|event marketing manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-10",
-   "is_new": false
-  },
-  {
-   "title": "Executive Communications Manager",
-   "company": "Lift Brands",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-22",
-   "url": "https://www.linkedin.com/jobs/view/4505195620",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Wellness and Fitness Services",
-   "key": "lift brands|executive communications manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-08",
    "is_new": false
   },
   {
@@ -1482,13 +1605,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-22",
    "url": "https://www.linkedin.com/jobs/view/4487668493",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Professional Services",
    "key": "ey|global alliances and ecosystems executive communications and strategic programs",
    "sources": [
     "linkedin"
@@ -1554,13 +1677,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-22",
    "url": "https://www.linkedin.com/jobs/view/4505407071",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Hospitals and Health Care",
+   "company_industry": "",
    "key": "oxleas nhs foundation trust|greenwich neighbourhoods communications manager",
    "sources": [
     "linkedin"
@@ -1602,7 +1725,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-22",
    "url": "https://www.linkedin.com/jobs/view/4496222060",
    "description": "",
@@ -1615,30 +1738,6 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-20",
-   "is_new": false
-  },
-  {
-   "title": "Manager, Product Marketing – Interactive Content",
-   "company": "Aristocrat",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-22",
-   "url": "https://www.linkedin.com/jobs/view/4504444724",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "aristocrat|manager product marketing interactive content",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-07",
    "is_new": false
   },
   {
@@ -1722,13 +1821,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-22",
    "url": "https://www.linkedin.com/jobs/view/4482056802",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Software Development, IT Services and IT Consulting, and Technology, Information and Internet",
+   "company_industry": "",
    "key": "salesforce|marketing lead executive programmes uki",
    "sources": [
     "linkedin"
@@ -1776,7 +1875,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Retail Apparel and Fashion",
    "key": "albaray|marketing manager",
    "sources": [
     "linkedin"
@@ -1800,7 +1899,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Marketing Services, Social Networking/Social Media, and Accommodation and Food Services",
    "key": "red chair recruitment|marketing manager",
    "sources": [
     "linkedin"
@@ -1824,7 +1923,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Marketing Services, Events Services, and Research Services",
    "key": "media search|marketing manager",
    "sources": [
     "linkedin"
@@ -1850,6 +1949,30 @@
    "company_size": "",
    "company_industry": "Retail Luxury Goods and Jewelry",
    "key": "van cleef arpels|marketing manager short term assignment",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-01",
+   "is_new": false
+  },
+  {
+   "title": "Marketing Manager, POSSIBLE Europe",
+   "company": "Hyve Group",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4503100424",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Events Services",
+   "key": "hyve|marketing manager possible europe",
    "sources": [
     "linkedin"
    ],
@@ -1896,7 +2019,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Manufacturing and Personal Care Product Manufacturing",
    "key": "l or al|online brand manager matrix biolage",
    "sources": [
     "linkedin"
@@ -1909,18 +2032,18 @@
    "title": "PR & Communications Manager at Fintech startup (£35-45k)",
    "company": "Jumpstart",
    "location": "London Area, UK",
-   "salary_min": 35000.0,
-   "salary_max": 45000.0,
-   "salary_text": "£35,000–£45,000",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-22",
    "url": "https://www.linkedin.com/jobs/view/4505407255",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Technology, Information and Internet and Consumer Services",
+   "company_industry": "",
    "key": "jumpstart|pr communications manager at fintech startup",
    "sources": [
     "linkedin"
@@ -1986,43 +2109,19 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-22",
    "url": "https://www.linkedin.com/jobs/view/4496384066",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Advertising Services",
    "key": "arup|product marketing lead",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-30",
-   "is_new": false
-  },
-  {
-   "title": "Product Marketing Leader",
-   "company": "EASOL",
-   "location": "London, ENG, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-22",
-   "url": "https://uk.indeed.com/viewjob?jk=414ec6256059633c",
-   "description": "",
-   "apply_url": "https://jobs.eu.lever.co/easol/504e0199-c8db-4428-beba-2cb6320eeec0?lever-source=Indeed",
-   "company_size": "",
-   "company_industry": "",
-   "key": "easol|product marketing leader",
-   "sources": [
-    "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-22",
    "is_new": false
   },
   {
@@ -2047,6 +2146,30 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-09",
+   "is_new": false
+  },
+  {
+   "title": "Programmatic Account Manager (CTV/Audio) at Full-Funnel Marketing Agency",
+   "company": "Grey Matter Recruitment",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-22",
+   "url": "https://www.linkedin.com/jobs/view/4494506767",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "grey matter recruitment|programmatic account manager at full funnel marketing agency",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-30",
    "is_new": false
   },
   {
@@ -2082,13 +2205,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-22",
    "url": "https://www.linkedin.com/jobs/view/4498547377",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Software Development",
    "key": "hibob|senior customer marketing manager customer growth",
    "sources": [
     "linkedin"
@@ -2136,7 +2259,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Financial Services",
    "key": "cfa institute|senior manager member lifecycle communications",
    "sources": [
     "linkedin"
@@ -2154,13 +2277,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-22",
    "url": "https://www.linkedin.com/jobs/view/4490377762",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Financial Services",
    "key": "cfa institute|senior manager membership growth marketing",
    "sources": [
     "linkedin"
