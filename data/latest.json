@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-24T10:26:16.446027+00:00",
+ "generated_at": "2026-12-24T12:44:59.623049+00:00",
  "window_start": "2026-12-23",
  "counts": {
-  "raw": 989,
-  "after_filters": 102,
-  "new_in_window": 26,
+  "raw": 976,
+  "after_filters": 98,
+  "new_in_window": 28,
   "dropped": {
-   "title": 603,
-   "salary": 15,
-   "location": 21
+   "title": 622,
+   "salary": 12,
+   "location": 22
   }
  },
  "jobs": [
@@ -31,6 +31,30 @@
    "key": "archer|crisis communications lead",
    "sources": [
     "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-24",
+   "is_new": true
+  },
+  {
+   "title": "Digital Communications Manager - Fixed Term Contract",
+   "company": "KIDDE-DEUGRA Brandschutzsysteme GmbH",
+   "location": "London, ENG, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://uk.indeed.com/viewjob?jk=265a3b6a247a5850",
+   "description": "**Date Posted:**\n\n2026-12-23&#xa;&#xa;\n\n**Country:**\n\nUnited Kingdom&#xa;&#xa;\n\n**Location:**\n\nLondon, London, City of&#xa;&#xa;\n\n**Position Role Type:**\n\nHybrid\n\n**Job Title:** Digital Communications Manager\n\n**Function:** Communications\n\n**Business:** R&C\n\n**Location:** UK Wide (Hybrid working) ideally near to one of UK sites.\n\n**Clearance:** SC Required\n\n**Duration:** Fixed Term Contract – Maternity Cover\n\n**Hours:** Fulltime 37 hrs\n\n  \n  \n\n**About the role:**\n\nWe are looking for an experienced digital communications professional to lead Raytheon UK's external digital presence during a period of maternity cover.\n\n  \n  \n\nYou will oversee our website, social media and wider digital communications, developing effective strategies that support business objectives and strengthen our brand. Working with senior stakeholders and teams across RTX, you will provide expert guidance, identify opportunities and manage reputational considerations.\n\n  \n  \n\nYou'll bring strategic thinking, excellent judgement and the confidence to influence decisions while delivering impactful digital communications.\n\n  \n  \n\n**What your days will look like:**\n\n* Develop and deliver integrated marketing, digital communications and channel strategies aligned to business objectives, campaigns, strategic announcements, corporate events and trade shows.\n* Lead digital communications activity across RTX, landed company and enterprise stakeholders, aligning priorities and maximising communications effectiveness.\n* Own the performance, effectiveness and continuous improvement of the organisation's website, social media channels and external digital presence.\n* Monitor industry trends, competitor activity, audience behaviour and emerging opportunities to inform strategy, audience engagement and communications planning.\n* Use data, analytics and audience insights to evaluate performance, optimise activity, benchmark results and demonstrate business impact.\n* Provide strategic communications counsel, recommendations and constructive challenges to senior stakeholders and leadership teams.\n* Establish and maintain governance, compliance and best-practice frameworks across digital channels, ensuring alignment with brand, legal, security and reputational requirements.\n* Act as a guardian of brand integrity, assessing communications and campaigns for stakeholders, reputational and business risks, and advising on appropriate audience engagement approaches.\n* Lead employer brand and digital recruitment marketing activity to support talent acquisition and priority hiring objectives.\n* Build effective partnerships and influence stakeholders across functions, geographies and business units to drive consistency, collaboration and enterprise-wide outcomes.\n  \n\n  \n\n**The skills and experience we’re looking for:**\n\n* Significant experience developing and delivering digital communications, marketing or corporate communications strategies within a complex organisation.\n* Experience creating end-to-end digital communications content, including writing copy, developing creative concepts, producing visual assets, and publishing content across web and social channels.\n* Ability to work across multiple stakeholder groups within a matrix organisation and balance competing priorities.\n* Experience with LinkedIn native publishing, advertising, audience targeting and performance reporting.\n* High level of competence with website Content Management Systems (e.g. Sitecore or similar).\n* Proficiency with third-party social media management, publishing and reporting tools (e.g. Sprinklr or similar).\n* Knowledge of analytics and reporting platforms, such as Looker Studio or GA4.\n* Strong understanding of brand governance, reputational risk and compliance for external communications.\n  \n\n  \n\nWe understand you may not have experience in every area listed above. We provide training and development where needed, so please do apply — we’ll work with you to identify how we can best support your growth based on your individual skills and experience.\n\n  \n  \n\n#LI-MF1\n\n*RTX adheres to the principles of equal employment. All qualified applications will be given careful consideration without regard to ethnicity, color, religion, gender, sexual orientation or identity, national origin, age, disability, protected veteran status or any other characteristic protected by law.*\n\n**Privacy Policy and Terms:**\n\nClick on link to read the Policy and Terms",
+   "apply_url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/London-London/Digital-Communications-Manager---Fixed-Term-Contract_01895920",
+   "company_size": "",
+   "company_industry": "",
+   "key": "kidde deugra brandschutzsysteme gmbh|digital communications manager fixed term contract",
+   "sources": [
+    "indeed"
    ],
    "other_urls": [],
    "first_seen": "2026-12-24",
@@ -64,9 +88,9 @@
    "is_new": true
   },
   {
-   "title": "Digital Communications Manager - Fixed Term Contract",
-   "company": "KIDDE-DEUGRA Brandschutzsysteme GmbH",
-   "location": "London, ENG, UK",
+   "title": "Employer Brand Lead",
+   "company": "Conduct",
+   "location": "London Area, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -74,14 +98,14 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-24",
-   "url": "https://uk.indeed.com/viewjob?jk=265a3b6a247a5850",
-   "description": "**Date Posted:**\n\n2026-12-23&#xa;&#xa;\n\n**Country:**\n\nUnited Kingdom&#xa;&#xa;\n\n**Location:**\n\nLondon, London, City of&#xa;&#xa;\n\n**Position Role Type:**\n\nHybrid\n\n**Job Title:** Digital Communications Manager\n\n**Function:** Communications\n\n**Business:** R&C\n\n**Location:** UK Wide (Hybrid working) ideally near to one of UK sites.\n\n**Clearance:** SC Required\n\n**Duration:** Fixed Term Contract – Maternity Cover\n\n**Hours:** Fulltime 37 hrs\n\n  \n  \n\n**About the role:**\n\nWe are looking for an experienced digital communications professional to lead Raytheon UK's external digital presence during a period of maternity cover.\n\n  \n  \n\nYou will oversee our website, social media and wider digital communications, developing effective strategies that support business objectives and strengthen our brand. Working with senior stakeholders and teams across RTX, you will provide expert guidance, identify opportunities and manage reputational considerations.\n\n  \n  \n\nYou'll bring strategic thinking, excellent judgement and the confidence to influence decisions while delivering impactful digital communications.\n\n  \n  \n\n**What your days will look like:**\n\n* Develop and deliver integrated marketing, digital communications and channel strategies aligned to business objectives, campaigns, strategic announcements, corporate events and trade shows.\n* Lead digital communications activity across RTX, landed company and enterprise stakeholders, aligning priorities and maximising communications effectiveness.\n* Own the performance, effectiveness and continuous improvement of the organisation's website, social media channels and external digital presence.\n* Monitor industry trends, competitor activity, audience behaviour and emerging opportunities to inform strategy, audience engagement and communications planning.\n* Use data, analytics and audience insights to evaluate performance, optimise activity, benchmark results and demonstrate business impact.\n* Provide strategic communications counsel, recommendations and constructive challenges to senior stakeholders and leadership teams.\n* Establish and maintain governance, compliance and best-practice frameworks across digital channels, ensuring alignment with brand, legal, security and reputational requirements.\n* Act as a guardian of brand integrity, assessing communications and campaigns for stakeholders, reputational and business risks, and advising on appropriate audience engagement approaches.\n* Lead employer brand and digital recruitment marketing activity to support talent acquisition and priority hiring objectives.\n* Build effective partnerships and influence stakeholders across functions, geographies and business units to drive consistency, collaboration and enterprise-wide outcomes.\n  \n\n  \n\n**The skills and experience we’re looking for:**\n\n* Significant experience developing and delivering digital communications, marketing or corporate communications strategies within a complex organisation.\n* Experience creating end-to-end digital communications content, including writing copy, developing creative concepts, producing visual assets, and publishing content across web and social channels.\n* Ability to work across multiple stakeholder groups within a matrix organisation and balance competing priorities.\n* Experience with LinkedIn native publishing, advertising, audience targeting and performance reporting.\n* High level of competence with website Content Management Systems (e.g. Sitecore or similar).\n* Proficiency with third-party social media management, publishing and reporting tools (e.g. Sprinklr or similar).\n* Knowledge of analytics and reporting platforms, such as Looker Studio or GA4.\n* Strong understanding of brand governance, reputational risk and compliance for external communications.\n  \n\n  \n\nWe understand you may not have experience in every area listed above. We provide training and development where needed, so please do apply — we’ll work with you to identify how we can best support your growth based on your individual skills and experience.\n\n  \n  \n\n#LI-MF1\n\n*RTX adheres to the principles of equal employment. All qualified applications will be given careful consideration without regard to ethnicity, color, religion, gender, sexual orientation or identity, national origin, age, disability, protected veteran status or any other characteristic protected by law.*\n\n**Privacy Policy and Terms:**\n\nClick on link to read the Policy and Terms",
-   "apply_url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/London-London/Digital-Communications-Manager---Fixed-Term-Contract_01895920",
+   "url": "https://www.linkedin.com/jobs/view/4497869414",
+   "description": "**TLDR;**\nOne of Conduct's first marketing hires, owning employer brand and our talent community. You'll make the case, to talented people in every function, for why Conduct is where they should do their life's work.\n  \n  \n**Why Conduct**\nBehind every car, parcel and supermarket shelf is a company running on software twenty years deep. Finding what to change takes longer than changing it, and shipping new code takes months instead of days. Conduct builds the agentic system that lets these companies read billions of lines of code and ship changes the same day. In short, we help the world's largest companies change the systems they run on in days, not years.\n  \n  \nIt's the hardest version of the problem. The code is spread across more than a hundred systems, none of which can be run or tested outside the place it lives, and it describes real factories, real people and real shipments, not just software. Most AI coding tools work on one project at a time. We have to understand an entire company at once, which makes this the most ambitious version of what AI can do with code.\n  \n  \nFortune Global 500 companies like DHL and Daimler Truck already trust us with their most critical systems. We've just raised a $100M Series B, bringing our total raised this year to $160M, backed by Index Ventures, ICONIQ and Creandum.\n  \n  \nWe're a talent-dense team of 80+, growing fast across London and New York. Extreme ownership, high velocity, low-ego collaboration. What you build here will shape the company and how the world's largest companies operate.\n  \n  \nWe sponsor visas from everywhere. We're convinced diverse teams build better products, and we especially encourage people from groups underrepresented in tech to reach out.\n  \n  \n**About The Role**\nHiring the right people quickly is at the top of Conduct's list. We have more stories than people to tell them: team offsites, product launches, engineers building something genuinely new, and the way we hire.\n  \n  \nYou'll turn those stories into content candidates actually want to read and watch. You'll sit in marketing, and work hand in hand with our talent team. Your job is to make sure every candidate hears who we are, and to push the team with ideas of your own.\n  \n  \n**What You'll Own**\nYou own how Conduct shows up to candidates, from the first post they see to the materials in front of them on interview day.\n  \n  \n\n* Make content every week. Blog posts, employee stories, offsite and team videos, and raise and milestone announcements, written or made by you.\n* Find the stories. Get time with busy engineers and founders, draw out what makes their work interesting, and turn it into posts for LinkedIn and X.\n* Own the careers experience. The careers page, job ad copy and everything candidates see before and during interviews.\n* Bring events to life. Turn recruiting events and dinners into content before, during and after. Owned Events leads production, and you make sure the story travels.\n* Push the talent team. Bring ideas, challenge how we talk about ourselves, and keep marketing in step with whichever roles matter most this month.\n\n**What we're looking for**\nYou've seen a strong employer brand up close, ideally one you helped build from scratch, and you have clear views on what good looks like.\n  \n  \n\n* You make things yourself, in words, video and visuals, and you ship quickly rather than briefing agencies. Writing and editing are your core craft, and you have an eye for design.\n* You care about talent. You understand what engineers and operators look for in their next move, and you get things done through busy people. A background in recruiting or talent helps, but you don't need it.\n* A builder's mindset. You see a gap and fill it, you move quickly, and you stay hands-on whatever your seniority.\n* Comfort with ambiguity and the pace of a fast-growing startup.\n* Genuine conviction about the problem Conduct solves. Experience in enterprise software or AI is a strong plus.\n* An appetite for being in the office every day, close to the team and the work.\n\nYour seniority does not matter. Ambition, craft and the ability to turn ideas into high-quality work quickly do.\n  \n  \n**Salary Range:**\n$150,000 - 200,000 plus benefits and equity",
+   "apply_url": "",
    "company_size": "",
-   "company_industry": "",
-   "key": "kidde deugra brandschutzsysteme gmbh|digital communications manager fixed term contract",
+   "company_industry": "Software Development",
+   "key": "conduct|employer brand lead",
    "sources": [
-    "indeed"
+    "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-24",
@@ -114,7 +138,7 @@
   {
    "title": "Influencer & PR Manager - Brand Team",
    "company": "JoJo Maman Bébé",
-   "location": "London, England, UK",
+   "location": "London, ENG, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -122,18 +146,18 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-24",
-   "url": "https://www.linkedin.com/jobs/view/4504962381",
-   "description": "**Your role in the JoJo story…**\nAt JoJo, we want to build meaningful connections with our customers, strengthen brand desirability and ensure we remain relevant to modern families. PR, influencer marketing and authentic brand advocacy are central to achieving this.\n  \n  \nAs the Influencer & PR Manager at JoJo, you will lead the strategy and delivery of influencer marketing and PR to build brand awareness, cultural relevance and commercial impact. You will oversee the development of integrated influencer and PR campaigns that bring the JoJo brand to life, working closely with internal stakeholders, agencies and creators to ensure all activity aligns with wider brand objectives while driving measurable engagement and commercial performance.\n  \n  \n**A peek into your daily adventures:**\n**Influencer Strategy & Campaigns**\n\n* Own and develop JoJo's new influencer strategy, ensuring it supports both brand and commercial objectives across all key categories.\n* Partner with the Marketing Manager and Creative team from the outset of seasonal campaign planning, contributing ideas that extend campaign reach, cultural relevance and customer engagement.\n* Translate seasonal campaign narratives and commercial priorities into compelling PR and influencer activations, fully integrated into the shared marketing calendar.\n* Build and execute integrated influencer campaigns, identifying emerging creators and established talent aligned with the JoJo brand and customer.\n* Develop long-term ambassador programmes and creator partnerships to build advocacy and brand affinity.\n* Lead talent selection across paid partnerships, ambassador programmes and earned influencer activity, building relationships with credible voices, experts and creatives who bring genuine expertise, authenticity and cultural relevance to JoJo.\n* Own and deliver seasonal influencer events to launch product collections, build relationships and increase engagement and reach of the JoJo brand.\n* Negotiate commercial partnerships and manage contractual obligations, campaign deliverables and external relationships with talent agencies, management companies and creators.\n* Lead creator content approvals, working with the Marketing Manager to ensure brand and campaign alignment and with Organic Social to integrate content into the wider campaign calendar.\n* Work collaboratively with Organic Social and paid media stakeholders to maximise the value of creator-generated content across owned, earned and paid channels.\n* Negotiate and document creator content usage rights, coordinating with the Marketing Manager and paid media stakeholders before amplification.\n* Monitor industry trends, platform developments and creator behaviour to keep JoJo at the forefront of influencer marketing.\n* Oversee influencer events, product launches and media engagement alongside the wider Brand team.\n\n**PR & Communications**\n\n* Define and oversee the PR strategy, ensuring an always-on approach that supports brand and commercial priorities.\n* Provide strategic direction to the Influencer & PR Executive on media relations, press office activity and campaign launches.\n* Build and maintain strong relationships with key media contacts, including parenting, lifestyle and trade publications, to secure high-quality editorial coverage.\n\n**Team Leadership**\n\n* Lead, coach and develop the Influencer & PR Executive, fostering a collaborative and high-performing team culture.\n* Set clear objectives, manage performance and support ongoing professional development.\n* Manage influencer and PR relationships and the resource plan for influencer and PR activity.\n* Encourage innovation, creativity and a test-and-learn approach while maintaining excellence in execution.\n* Participate in weekly integrated planning with Marketing and Organic Social, agreeing shared campaign objectives, deliverables and deadlines.\n\n**Performance & Budget Management**\n\n* Own and manage PR, influencer and event budgets, ensuring investment delivers measurable value and supports wider business objectives.\n* Develop measurement frameworks and clear performance benchmarks for influencer and PR activity, including cost per engagement, cost per view, reach, content effectiveness, conversions, share of voice and brand impact.\n* Present PR and influencer performance, insights and recommendations to senior stakeholders, contributing to consolidated campaign reviews and using results to inform future talent selection and investment.\n\n**Skills we're looking for:**\n\n* In-house brand experience is preferable, although strong agency candidates will also be considered.\n* Experience within a retail, fashion, lifestyle or consumer brand.\n* Experience targeting parents, families or female consumers.\n* Established relationships with influencers, talent agencies and the press.\n* Strong commercial understanding, with experience measuring campaign performance and optimising investment.\n* Experience managing influencer agencies, PR agencies and external partners.\n* Experience managing significant influencer budgets across multiple talent tiers.\n* Ideally 6–8 years' relevant experience in influencer marketing and PR, with a proven track record of building and scaling influencer programmes.\n* Experience leading and developing high-performing teams.\n* Highly organised, with the ability to manage multiple priorities in a fast-paced environment.\n* Creative, collaborative and culturally connected, with a passion for parenting, lifestyle and digital culture.\n\n**Just to give you a taste of our culture, we’ll be looking for you to:**\n\n* Be a brand ambassador, safeguarding our values and ethos.\n* Demonstrate honesty and respect in every interaction.\n* Foster collaboration and open, active listening\n* Take ownership of all aspects of the role.\n\n**Perks and Benefits:**\n\n* Hybrid Working - up to 3 days in our Battersea Office\n* Enjoy 25 days' annual leave plus all bank holidays\n* Extra day of annual leave for each year you’re with us, up to 38 d",
-   "apply_url": "",
-   "company_size": "",
+   "url": "https://uk.indeed.com/viewjob?jk=44de5bbe7125ae6d",
+   "description": "**Your role in the JoJo story…**\n\nAt JoJo, we want to build meaningful connections with our customers, strengthen brand desirability and ensure we remain relevant to modern families. PR, influencer marketing and authentic brand advocacy are central to achieving this.\n\nAs the Influencer & PR Manager at JoJo, you will lead the strategy and delivery of influencer marketing and PR to build brand awareness, cultural relevance and commercial impact. You will oversee the development of integrated influencer and PR campaigns that bring the JoJo brand to life, working closely with internal stakeholders, agencies and creators to ensure all activity aligns with wider brand objectives while driving measurable engagement and commercial performance.\n\n**A peek into your daily adventures:**\n\n**Influencer Strategy & Campaigns**\n\n* Own and develop JoJo's new influencer strategy, ensuring it supports both brand and commercial objectives across all key categories.\n* Partner with the Marketing Manager and Creative team from the outset of seasonal campaign planning, contributing ideas that extend campaign reach, cultural relevance and customer engagement.\n* Translate seasonal campaign narratives and commercial priorities into compelling PR and influencer activations, fully integrated into the shared marketing calendar.\n* Build and execute integrated influencer campaigns, identifying emerging creators and established talent aligned with the JoJo brand and customer.\n* Develop long-term ambassador programmes and creator partnerships to build advocacy and brand affinity.\n* Lead talent selection across paid partnerships, ambassador programmes and earned influencer activity, building relationships with credible voices, experts and creatives who bring genuine expertise, authenticity and cultural relevance to JoJo.\n* Own and deliver seasonal influencer events to launch product collections, build relationships and increase engagement and reach of the JoJo brand.\n* Negotiate commercial partnerships and manage contractual obligations, campaign deliverables and external relationships with talent agencies, management companies and creators.\n* Lead creator content approvals, working with the Marketing Manager to ensure brand and campaign alignment and with Organic Social to integrate content into the wider campaign calendar.\n* Work collaboratively with Organic Social and paid media stakeholders to maximise the value of creator-generated content across owned, earned and paid channels.\n* Negotiate and document creator content usage rights, coordinating with the Marketing Manager and paid media stakeholders before amplification.\n* Monitor industry trends, platform developments and creator behaviour to keep JoJo at the forefront of influencer marketing.\n* Oversee influencer events, product launches and media engagement alongside the wider Brand team.\n\n**PR & Communications**\n\n* Define and oversee the PR strategy, ensuring an always-on approach that supports brand and commercial priorities.\n* Provide strategic direction to the Influencer & PR Executive on media relations, press office activity and campaign launches.\n* Build and maintain strong relationships with key media contacts, including parenting, lifestyle and trade publications, to secure high-quality editorial coverage.\n\n**Team Leadership**\n\n* Lead, coach and develop the Influencer & PR Executive, fostering a collaborative and high-performing team culture.\n* Set clear objectives, manage performance and support ongoing professional development.\n* Manage influencer and PR relationships and the resource plan for influencer and PR activity.\n* Encourage innovation, creativity and a test-and-learn approach while maintaining excellence in execution.\n* Participate in weekly integrated planning with Marketing and Organic Social, agreeing shared campaign objectives, deliverables and deadlines.\n\n**Performance & Budget Management**\n\n* Own and manage PR, influencer and event budgets, ensuring investment delivers measurable value and supports wider business objectives.\n* Develop measurement frameworks and clear performance benchmarks for influencer and PR activity, including cost per engagement, cost per view, reach, content effectiveness, conversions, share of voice and brand impact.\n* Present PR and influencer performance, insights and recommendations to senior stakeholders, contributing to consolidated campaign reviews and using results to inform future talent selection and investment.\n\n**Skills we're looking for:**\n\n* In-house brand experience is preferable, although strong agency candidates will also be considered.\n* Experience within a retail, fashion, lifestyle or consumer brand.\n* Experience targeting parents, families or female consumers.\n* Established relationships with influencers, talent agencies and the press.\n* Strong commercial understanding, with experience measuring campaign performance and optimising investment.\n* Experience managing influencer agencies, PR agencies and external partners.\n* Experience managing significant influencer budgets across multiple talent tiers.\n* Ideally 6–8 years' relevant experience in influencer marketing and PR, with a proven track record of building and scaling influencer programmes.\n* Experience leading and developing high-performing teams.\n* Highly organised, with the ability to manage multiple priorities in a fast-paced environment.\n* Creative, collaborative and culturally connected, with a passion for parenting, lifestyle and digital culture.\n\n**Just to give you a taste of our culture, we’ll be looking for you to:**\n\n* Be a brand ambassador, safeguarding our values and ethos.\n* Demonstrate honesty and respect in every interaction.\n* Foster collaboration and open, active listening\n* Take ownership of all aspects of the role.\n\n**Perks and Benefits:**\n\n* Hybrid Working - up to 3 days in our Battersea Office\n* Enjoy 25 days' annual leave plus all bank holidays\n* Extra day of annual leave for each year you’re with us, up to 38 days.\n* I",
+   "apply_url": "https://jojomamanbebe.teamtailor.com/jobs/8942985-influencer-pr-manager-brand-team",
+   "company_size": "201 to 500",
    "company_industry": "Retail",
    "key": "jojo maman b b|influencer pr manager brand team",
    "sources": [
-    "linkedin",
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "other_urls": [
-    "https://uk.indeed.com/viewjob?jk=44de5bbe7125ae6d"
+    "https://www.linkedin.com/jobs/view/4504962381"
    ],
    "first_seen": "2026-12-24",
    "is_new": true
@@ -163,21 +187,48 @@
    "is_new": true
   },
   {
-   "title": "Project Manager - Med Comms",
-   "company": "Real Chemistry",
-   "location": "London, UK",
-   "salary_min": 48597.88,
-   "salary_max": 48597.88,
-   "salary_text": "£48,598",
-   "salary_is_estimate": true,
+   "title": "Marketing Manager - NARS - Interim",
+   "company": "Shiseido",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "contract",
+   "contract": "parttime",
    "date_posted": "2026-12-24",
-   "url": "https://www.adzuna.co.uk/jobs/details/6019708929?utm_medium=api",
-   "description": "At Real Chemistry, making the world a healthier place isn’t just an aspiration—it’s our everyday reality. Our drive to transform healthcare is informed by our blend of deep scientific expertise, human-centered creativity, and AI-driven insights, fostering a unique environment where innovation thrives and our people are impact-obsessed. As a global agency, we provide a full suite of services across healthcare communications and marketing to our clients, including top players in the pharmaceutica…",
-   "key": "real chemistry|project manager med comms",
+   "url": "https://www.linkedin.com/jobs/view/4504940684",
+   "description": "**Marketing Manager - NARS – Interim**\n**Candidates must be immediately available**\n**London**\n**MISSION**\nWe have an exciting opportunity for an experienced, commercially minded Marketing Manager to join our NARS UK team on a six-month fixed-term contract, supporting the delivery of an ambitious programme of consumer engagement, product launches and retail activations.\n  \n  \nThis is a highly visible, hands-on role for someone who thrives in a fast-paced environment, enjoys managing complex projects and knows how to turn ambitious marketing plans into exceptional execution.\n  \n  \nWorking closely with the Head of Marketing, you will take ownership of defined marketing projects, bringing structure, momentum and cross-functional alignment to ensure key initiatives are delivered successfully.\n  \n  \nWe're looking for someone who can hit the ground running, confidently navigate multiple stakeholders, anticipate challenges and make things happen.\n  \n  \nThis is an ideal opportunity for an experienced Marketing Manager who combines strong project leadership with a genuine passion for consumer engagement and premium beauty.\n  \n  \n**Essential Information**\nThis role reports to Head of Marketing – NARS and is based in our Shiseido Group London Head Office. We operate a hybrid working environment with a minimum of 3 days in the office, based near Covent Garden.\n  \n  \nThis is a project position, therefore a 6 month fixed term contract-based role only. We are looking for someone to start ASAP and salary will be between £45,000 - £60,000 based on experience.\n  \n  \n**What You Will Be Doing…**\n\n* Consumer Engagement & Marketing Activation\n* Lead delivery of high-profile consumer engagement campaigns, product launches and brand activations.\n* Support execution of integrated 360° campaigns across retail, media, digital and experiential channels.\n* Coordinate consumer events, pop-ups and retailer activations, ensuring a consistent, impactful brand experience.\n* Project Management & Operational Excellence\n* Own multiple workstreams from briefing through to execution and post-campaign evaluation.\n* Manage critical paths, timelines, milestones and approvals, with clear accountability across stakeholders.\n* Proactively identify risks, resolve issues and escalate decisions appropriately.\n* Challenge plans constructively, ensuring briefs, timings, budgets and operational requirements are fully considered.\n* Turn complex information into concise, actionable updates for senior stakeholders and keep departments aligned on dependencies.\n* Media & Campaign Coordination\n* Support delivery of digital media campaigns with internal specialists and external agencies.\n* Coordinate media plans, assets, approvals and timelines, tracking agency deliverables and campaign readiness.\n* Support media performance reviews, reporting and agreed optimisations across paid social, influencer, and retail media.\n* Retail Marketing & Commercial Activation\n* Support development and implementation of retailer-specific marketing initiatives.\n* Support execution of department store initiatives, promotional activations and experiential retail projects.\n* Team Collaboration & Development\n* Provide practical guidance and operational support to junior marketing colleagues.\n* Review project plans and deliverables, giving constructive feedback and sharing best practice.\n\n**What We Are Looking For**\n\n* Relevant experience in marketing with strong career progression; ideally for a premium colour makeup brand\n* We're looking for an experienced premium beauty marketing professional who combines strategic understanding with outstanding operational delivery.\n* You will be someone who can quickly understand a business challenge, identify what needs to happen, bring the right people together and confidently drive projects through to completion.\n* Charismatic, team worker, passionate and driven personality with excellent presentation skills and a strong commercial acumen\n* Delivered integrated consumer campaigns and brand activations across media, VM, digital, trade and retail.\n* Sound commercial understanding and the ability to connect marketing activities with business objectives.\n* Resourceful and generous with their dedication, passion and energy\n* Self-starter and positive spirit\n* Confident influencing senior stakeholders and cross-functional teams, constructively challenging plans and driving accountability.\n* Experience managing external agencies and coordinating international stakeholders.\n* Ability to work at pace and with ambiguity\n* Extremely high degree of attention to detail and organisation\n* Alignment with the group’s « Trust8 » working principles: Think Big, Take Risks, Hands on, Collaborate, Be Open, Act with Integrity, Be Accountable, Applaud Success\n\n**The Benefits You’ll Love…**\n\n* 26 days holiday + bank holidays + your birthday day off\n* Holiday buy – up to 5 days\n* Day off when you get married or move house\n* Generous contributory pension scheme – match up to 8%\n* Annual performance related bonus\n* Private medical insurance with Vitality\n* Enhanced parental allowance\n* Generous product allocation & discount\n* Life Assurance up to x4 your salary\n* Flexible Friday finish\n* Flexible & hybrid working\n* Wellbeing programmes\n\n**OUR HIRING PROCESS**\nOnce you have applied for the role, our in house recruitment team will screen your CV. We will do our best to get back to all candidates who apply, however in some cases it may not be possible due to the high volume of applications. If you have not heard back from us within 30 days of your application, unfortunately this may be you have not been successful on this occasion.\n  \n  \nIf your CV is shortlisted, then you will be contacted by our recruitment team. They will arrange a pre-screening call, to explore your motivation, suitability and role expectations. After the pre-screen, your application will be reviewed by the hiring manager. Successful applicants will be invited to at least 1 interview. ",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Personal Care Product Manufacturing",
+   "key": "shiseido|marketing manager nars interim",
    "sources": [
-    "adzuna"
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-24",
+   "is_new": true
+  },
+  {
+   "title": "Marketing Manager – Global Boxing (DAZN)",
+   "company": "DAZN",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4506156744",
+   "description": "**Department:**\n87-392 - Subscription - Brand\n\n**Location:**\nUK - London\n\n**Description**\n**Why Join DAZN?**\nAt DAZN, we don't just broadcast sport — we amplify it. We're one of the world's leading sports streaming platforms, and we're building something truly special in global boxing.\n  \n  \nThis is an exciting opportunity to be part of the team marketing a truly global sports product — one that spans every continent and connects with fans in every timezone. You'll have the scale of DAZN's global infrastructure behind you, the support of an experienced marketing leader above you, and the world's most popular sport as your content engine.\n  \n  \nAs Marketing Manager for Boxing, you'll play a central role in how DAZN reaches, engages, and retains boxing fans at scale — contributing to campaigns, supporting strategy, and delivering execution that makes a real difference to the business.\n  \n  \nYou'll be comfortable moving between campaign delivery and performance analysis, between creative briefs and data dashboards. You'll bring energy, attention to detail, and a genuine love of boxing to everything you do.\n  \n  \nIf you're a passionate, driven marketer who wants to grow in a fast-paced global sports business — this is your opportunity.\n  \n  \n**The Role**\nReporting directly to the\n**VP Marketing,**\nyou'll be an integral part of a high-performing global boxing marketing team. You'll support the delivery of global and local campaigns, contribute to strategy, manage day-to-day marketing activity, and play a key role in performance tracking and reporting.\n  \n  \nThis is a hands-on role — you'll be expected to roll your sleeves up, take ownership of your workstreams, and deliver results. You'll work closely with the VP Marketing, the Head of CRM, and the Senior Marketing Manager, as well as collaborating with regional marketing leads, creative teams, data teams, and external partners.\n  \n  \n**What You'll Be Doing:**\n**Campaign Delivery & Execution**\n\n* Support the end-to-end delivery of global boxing marketing campaigns — from briefing through to launch and post-campaign analysis\n* Manage day-to-day campaign activity across paid media, owned channels, social, and content — ensuring everything is delivered on time, on brief, and on budget\n* Coordinate with creative, production, and regional teams to ensure campaign assets are developed, localised, and deployed effectively across all markets\n* Support the localisation of global campaigns for key markets, ensuring cultural relevance and local resonance\n\n**Acquisition & Growth Support**\n\n* Contribute to the planning and execution of campaigns designed to drive subscriber and user acquisition across key markets\n* Support the identification and activation of partnerships, sponsorships, and media opportunities that amplify reach and drive growth\n* Assist in the management of paid media activity — working with media agencies and internal teams to ensure campaigns are optimised for performance\n\n**Engagement & Retention**\n\n* Work closely with the\n  **Head of CRM**\n  to ensure campaign activity is integrated with lifecycle marketing programmes\n* Support the development and delivery of fan engagement initiatives that reflect the passion and culture of global boxing\n* Help identify opportunities to improve the fan experience at key touchpoints throughout the customer journey\n\n**Performance & Reporting**\n\n* Own the collation and reporting of campaign performance data — tracking KPIs across the full funnel and presenting findings clearly to the team\n* Support the VP Marketing in building performance reports and presentations for senior stakeholders and partners\n* Contribute to a culture of testing and learning — helping to identify what's working, what isn't, and what to do next\n* Monitor the competitive landscape and share relevant insights with the wider team\n\n**Cross-Functional Collaboration**\n\n* Act as a key point of coordination between the Global boxing team and internal stakeholders — including regional marketing leads, creative, data, live production, DAZN product, and commercial teams\n* Support the management of external agency and partner relationships, ensuring briefs are clear and deliverables are met\n* Contribute to team planning sessions, campaign reviews, and strategy discussions — bringing ideas, energy, and a solutions-focused mindset\n\n**What You'll Bring:**\n**Essential**\n\n* **Proven marketing experience**\n  — at Marketing Manager level or equivalent — within a sport, entertainment, media, or subscription business\n* A\n  **genuine passion for boxing**\n  and a solid understanding of the global fight sports landscape — from elite fighters and promoters on the DAZN product, and current trends which drive the wider fan culture\n* Demonstrated experience\n  **delivering multi-channel marketing campaigns**\n  — across paid media, social, content, and owned channels\n* Strong\n  **organisational and project management skills**\n  — able to manage multiple workstreams simultaneously and deliver to deadlines in a fast-paced environment\n* **Analytical mindset**\n  — comfortable working with performance data, building reports, and translating numbers into actionable insight\n* A collaborative, team-first attitude with excellent\n  **communication and interpersonal skills**\n* Comfortable working in a\n  **global, cross-functional environment**\n  — able to build relationships and coordinate effectively across teams and time zones\n* A\n  **\"sleeves rolled up\" approach**\n  — this is a small team, and everyone is expected to get into the detail, take ownership, and hustle for results\n* Happy to work in a\n  **fast paced**\n  environment, with occasion evening and weekend work when required.\n\n**Highly Desirable**\n\n* Experience working within a\n  **global sport, entertainment, or streaming business**\n* Familiarity with\n  **subscription or OTT business models**\n  and the metrics that matter\n* Experience supporting or managing\n  **paid media campaigns**\n  — including working with",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "dazn|marketing manager global boxing",
+   "sources": [
+    "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-24",
@@ -192,13 +243,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-24",
    "url": "https://www.linkedin.com/jobs/view/4504950202",
-   "description": "**Job Description**\n**Senior Business Development & Marketing Executive**\n**UK Locations | Permanent**\n*Our standard working hours are 9.30am-5.30pm. We operate a 3 days in the office, 2 days from home working model. As an inclusive employer, we are willing to consider flexible working requests.*\n**Exceptional by design. A career where you can help shape the growth of an international sector**\n**The opportunity**\nJoin a team where your expertise truly matters. Pinsent Masons is looking for a Senior Business Development & Marketing Executive (known internally as aSenior BD Exec) to join our Marketing & Business Development team, supporting our Energy & Natural Resources (ENR) sector.\n  \n  \nThis is an exciting opportunity to play an influential role in driving business growth across one of the firm's key sectors, working closely with senior stakeholders to identify commercial opportunities, strengthen client relationships and enhance our market reputation.\n  \n  \nWorking alongside the Head of Business Development for Energy & Natural Resources, you'll help shape and deliver strategic business development and marketing plans across two priority markets. With exposure to a diverse range of industries, including renewable energy, oil and gas, nuclear, mining and emerging clean technologies, you'll have the opportunity to develop your sector expertise while contributing to initiatives that support profitable growth and long-term client relationships.\n  \n  \nYou'll join a collaborative and commercially focused team, working with colleagues across the firm to develop compelling client propositions, deliver targeted campaigns and identify opportunities to bring our expertise to existing and prospective clients.\n  \n  \nAt Pinsent Masons, your career is exceptional by design - intentionally shaped to support high performance, meaningful development and long-term progression.\n  \n  \n**What You’ll Do**\nBring your experience to the table and play a key role in the success of our firm, building trusted relationships and delivering meaningful impact, including:\n  \n  \n\n* Develop and deliver strategic business development plans across two designated Energy & Natural Resources markets, aligning activities with sector priorities to support profitable growth and strengthen our market position.\n* Build and maintain strong relationships with senior stakeholders, working closely with partners, sector leaders and client teams to identify opportunities, deepen client relationships and support the pursuit of new business.\n* Identify and evaluate commercial opportunities through market research, industry intelligence and analysis of client needs, translating insights into targeted business development initiatives.\n* Lead and coordinate marketing and profile-raising activities, including thought leadership campaigns, events, sponsorships, industry engagement and digital content to enhance the firm's reputation and visibility.\n* Develop compelling client propositions and go-to-market strategies, collaborating with colleagues across sectors, locations and the wider business development function to showcase the firm's capabilities and support successful bids.\n* Manage and deliver a range of business development projects, including the development of marketing collateral, capability statements and sales enablement materials, ensuring activities are coordinated effectively and delivered in line with agreed priorities and budgets.\n\n**What You’ll Bring**\nTo thrive in this role, you'll need to bring:\n  \n  \n\n* Proven business development experience, ideally within a professional services environment, with an understanding of how effective business development supports commercial growth and client engagement.\n* Strong stakeholder management and relationship-building skills, with experience working confidently alongside senior colleagues to influence priorities, support business objectives and deliver successful outcomes.\n* Commercial awareness and a curious mindset, with the ability to understand client needs, identify emerging market opportunities and translate industry insights into meaningful business development activity.\n* Excellent communication and interpersonal skills, with the confidence to engage stakeholders at all levels, build collaborative relationships and communicate ideas clearly and persuasively.\n* Strong organisational and project management capabilities, with excellent attention to detail and the ability to manage multiple priorities, coordinate activities and deliver high-quality work in a fast-paced environment.\n* A proactive, adaptable and collaborative approach, combined with strong Microsoft Office skills, an awareness of AI technologies and the initiative to identify opportunities for improvement. A relevant marketing qualification would be advantageous but is not essential.\n\n**Why Pinsent Masons**\nOur “exceptional by design” approach means we’ve deliberately shaped a firm where you can do your best work. We combine meaningful work, clear expectations and the support to build a career that works for you. Why join us?\n  \n  \n\n* Meaningful work, real impact – the opportunity to contribute to initiatives and projects that have a genuine impact on our clients and the success of a leading international law firm.\n* A firm that backs your growth – clear expectations, structured development and real investment in helping you reach your potential.\n* A progressive culture – collaborative, inclusive and forward-looking, with the space to innovate and do your best work.\n\nOur benefits package reflects our determination to support our people in achieving their full potential. You know what’s important to you and that’s why we offer flexible benefits where we can, allowing you to choose what matters most. Amongst our benefits are:\n  \n  \n\n* 25 days holiday\n* Bonus Scheme\n* Pension Scheme\n* Electric car scheme\n* Enhanced Family Leave policies\n* Private Medical Insurance\n* Health, lifestyle and wellbeing benefits\n\n**What h",
+   "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Legal Services and Law Practice",
+   "company_industry": "",
    "key": "pinsent masons|senior business development marketing executive",
    "sources": [
     "linkedin"
@@ -224,6 +275,30 @@
    "company_size": "",
    "company_industry": "Technology, Information and Media",
    "key": "alfa ai|senior product marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-24",
+   "is_new": true
+  },
+  {
+   "title": "Workplace Pensions Communications Specialist",
+   "company": "Marsh",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4497858709",
+   "description": "We are seeking a talented individual to join our DC Product team, part of our People and Investments business at Marsh. This role will ideally be based in London or Bristol. However, consideration to be based in our other offices in the UK will be given. This is a hybrid role that has a requirement of working at least three days a week in the office.\n  \n  \nYou will play a key role in delivering our communications strategy across a multi-product, market-leading proposition, helping us engage members and client communications to support an evolving, fast-paced team.\n  \n  \nThis role has excellent long-term growth and career development opportunities\n  \n  \nWe will count on you to:\n  \n  \n\n* Scope, draft and deliver high-impact comms campaigns, owning key communication projects end to end\n* Produce monthly member newsletters, from sourcing content to liaising with the digital team\n* Own and deliver automated member interactions and multi-channel engagement initiatives\n* Build effective relationships with stakeholders across Proposition, Investment, Governance, Legal and Compliance to produce industry-leading communications\n* Liaise with marketing agencies and third-party suppliers to deliver quality output on time and within budget\n* Analyse engagement data and run our annual member survey and pulse touchpoints to inform strategy. Identify strengths and areas to improve, using insight to interpret and predict trends and adjusting plans accordingly\n* Support content production for our AI Assistant and use e-marketing technology for personalised member journeys\n* Deputise for the Head of Communications where required, in various meetings or projects\n* Run the annual member survey and pulse touchpoints and contribute towards improving our member feedback, scores and Trustpilot reviews\n* Use a tech-enabled content platform to build our webinar and video content and work with the Head of Communications to identify the latest technology trends in communications\n* Attend and contribute at client communication meetings and new business opportunities.\n* Work closely with the Relationship Management team to understand client requirements, supporting with the production of bespoke client materials and preparing sales materials to reflect the latest communications updates and member experience\n* Present comms and engagement updates to prospects and TPEs (Third Party Evaluators)\n\nWhat you need to have:\n  \n  \n\n* Previous experience in a communications or marketing role, within financial services, ideally pensions communications within a communications agency or in house role.\n* A broad understanding of different media, audiences and their communication needs\n* Knowledge of digital communication channels\n* Ability to own and run projects end to end\n* Excellent written and verbal communication skills\n\nWhat makes you stand out?\n  \n  \n\n* Experience delivering multi-channel communications that inform, engage and inspire across digital channels within the pensions field.\n* Knowledge and understanding of DC /Workplace pensions.\n* The energy and drive to make change happen, with a genuine passion for improving customer experience\n* A collaborative, team-first attitude that thrives in a dynamic, ever-evolving environment\n\nWhy join our team:\n  \n  \n\n* We help you be your best through professional development opportunities, interesting work and supportive leaders.\n* We foster a vibrant and inclusive culture where you can work with talented colleagues to create new solutions and have impact for colleagues, clients and communities.\n* Our scale enables us to provide a range of career opportunities, as well as benefits and rewards to enhance your well-being.\n\nMarsh (NYSE: MRSH) is a global leader in risk, reinsurance and capital, people and investments, and management consulting, advising clients in 130 countries. With annual revenue of over $27 billion and more than 95,000 colleagues, Marsh helps build the confidence to thrive through the power of perspective. For more information, visit marsh.com, or follow us on LinkedIn and X.\n  \n  \nMarsh is committed to providing an inclusive work environment. We aim to attract and retain the best, most qualified people and value colleagues of all backgrounds, without regard to age background, civil partnership status, disability, ethnic origin, family duties, gender orientation or expression, gender reassignment, marital status, nationality, parental status, personal or social status, political affiliation, race, religion and beliefs, sex/gender, sexual orientation or expression, skin color, or any other characteristic protected by applicable law. We are an equal opportunities employer. We are committed to providing reasonable adjustments in accordance with applicable law to any candidate with a disability to allow them to fully participate in the recruitment process. If you have a disability that may require reasonable adjustments, please contact us at reasonableaccommodations@marsh.com.\n  \n  \nMarsh is committed to hybrid work, which includes the flexibility of working remotely and the collaboration, connections and professional development benefits of working together in the office. All Marsh colleagues are expected to be in their local office or working onsite with clients at least three days per week. Office-based teams will identify at least one “anchor day” per week on which their full team will be together in person.\n  \n  \n**R\\_369689**",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Insurance and Business Consulting and Services",
+   "key": "marsh|workplace pensions communications specialist",
    "sources": [
     "linkedin"
    ],
@@ -339,15 +414,18 @@
    "contract": "contract",
    "date_posted": "2026-12-23",
    "url": "https://uk.indeed.com/viewjob?jk=e387f3d75b273aa2",
-   "description": "**Job Description**\n\nThis role shapes and delivers Sage's communications activity for a defined audience, region or portfolio, such as external and media relations, product and partner public relations, regional corporate affairs or internal colleague communications. The role holder develops and executes communications strategies and campaigns that protect and enhance Sage's reputation, craft compelling stories and messages that support business objectives, and builds strong relationships with journalists, analysts, influencers and other external stakeholders.\n  \n  \nWorking closely with corporate affairs, marketing, product and regional leadership teams, as well as global and regional communications colleagues, the role holder ensures that activity is consistent with corporate positioning and delivers measurable results. The role requires strong storytelling and writing skills, sound judgement in managing complex and fast-moving communications challenges, including crisis communications, and the ability to influence and collaborate with senior stakeholders across a global, matrixed organisation.\n  \n  \nThis is 9 month FTC, hybrid working based 3 days per week from our London office\n\n  \n\n**Key Responsibilities**\n\nSummary of the Role\n  \n  \nThis is a high-profile opportunity to help shape Sage's global reputation, corporate narrative and communications strategy at an exciting time of business transformation.\n  \nAs Corporate Communications Director, you'll work closely with senior executives and global teams to strengthen Sage's position as a leading technology business. You'll play a key role in communicating our strategy, financial performance, innovation and growth ambitions to colleagues, customers, investors and the wider market.\n  \nYou'll bring together internal and external communications, ensuring our messages are consistent, compelling and relevant across different audiences and markets. With exposure to executive leadership and significant corporate moments, this is an opportunity to influence how Sage tells its story, builds trust and strengthens its reputation globally.\n  \n  \nWhat I'll Be Doing\n  \n  \nYou'll lead the development and delivery of integrated corporate communications and PR strategies that support Sage's business priorities, reputation and growth ambitions. You'll help translate our corporate strategy into compelling stories that resonate with employees, customers, investors, media and other key stakeholders.\n  \n  \nWorking closely with senior executives, you'll shape leadership messaging, strengthen executive visibility and support major corporate announcements, including financial results, strategic developments and organisational change. You'll partner with Investor Relations, Public Affairs, Finance and regional communications teams to ensure messaging is aligned and delivered effectively.\n  \nYou'll oversee media relations, thought leadership and reputation-building campaigns, developing strong relationships with journalists, analysts and industry influencers. You'll also help strengthen Sage's visibility across digital channels and emerging AI-powered search platforms, using research, data and insights to develop credible, engaging content.\n  \nLead and develop communications colleagues, encouraging greater collaboration between internal and external communications and ensuring clear priorities, accountability and high-quality delivery. You'll manage agency relationships, budgets and performance while identifying opportunities to improve efficiency, innovation and impact.\n  \n  \nProvide trusted communications advice during sensitive or fast-moving situations, helping the business navigate reputational risks and communicate with clarity and confidence.\n  \n  \nWhat Are We Looking For?\n  \n  \nWe're looking for an experienced and commercially minded communications leader with a strong background in corporate communications, public relations and reputation management, ideally gained within a global technology, software or B2B organisation.\n  \nYou'll bring a proven track record of developing successful communications strategies, securing high-quality media coverage and advising senior executives on complex business matters. Experience supporting financial communications, corporate announcements, organisational transformation and crisis management will be particularly valuable.\n  \nAn exceptional storyteller who can turn complex business and technology topics into clear, engaging narratives. You'll understand how to connect internal and external communications, balancing consistent global messaging with the needs of different markets and audiences.\n  \nStrong leadership and stakeholder management skills are essential. You'll be confident influencing senior decision-makers, constructively challenging established thinking and leading teams through change. You'll combine strategic thinking with a hands-on approach, sound judgement and the ability to prioritise effectively in a fast-moving environment.\n  \nYou'll also be curious about how AI, digital communications and evolving media consumption are changing the way businesses build reputation and engage audiences.\n  \nWe're looking for someone who can bring fresh thinking, strong leadership and a collaborative approach to help shape the next chapter of Sage's corporate communications.\n  \n  \n#LI-ND1",
+   "description": "**Job Description**\nThis role shapes and delivers Sage's communications activity for a defined audience, region or portfolio, such as external and media relations, product and partner public relations, regional corporate affairs or internal colleague communications. The role holder develops and executes communications strategies and campaigns that protect and enhance Sage's reputation, craft compelling stories and messages that support business objectives, and builds strong relationships with journalists, analysts, influencers and other external stakeholders.\n  \n  \nWorking closely with corporate affairs, marketing, product and regional leadership teams, as well as global and regional communications colleagues, the role holder ensures that activity is consistent with corporate positioning and delivers measurable results. The role requires strong storytelling and writing skills, sound judgement in managing complex and fast-moving communications challenges, including crisis communications, and the ability to influence and collaborate with senior stakeholders across a global, matrixed organisation.\n  \n  \nThis is 9 month FTC, hybrid working based 3 days per week from our London office\n  \n  \n**Key Responsibilities**\nSummary of the Role\n  \n  \nThis is a high-profile opportunity to help shape Sage's global reputation, corporate narrative and communications strategy at an exciting time of business transformation.\n  \n  \nAs Corporate Communications Director, you'll work closely with senior executives and global teams to strengthen Sage's position as a leading technology business. You'll play a key role in communicating our strategy, financial performance, innovation and growth ambitions to colleagues, customers, investors and the wider market.\n  \n  \nYou'll bring together internal and external communications, ensuring our messages are consistent, compelling and relevant across different audiences and markets. With exposure to executive leadership and significant corporate moments, this is an opportunity to influence how Sage tells its story, builds trust and strengthens its reputation globally.\n  \n  \nWhat I'll Be Doing\n  \n  \nYou'll lead the development and delivery of integrated corporate communications and PR strategies that support Sage's business priorities, reputation and growth ambitions. You'll help translate our corporate strategy into compelling stories that resonate with employees, customers, investors, media and other key stakeholders.\n  \n  \nWorking closely with senior executives, you'll shape leadership messaging, strengthen executive visibility and support major corporate announcements, including financial results, strategic developments and organisational change. You'll partner with Investor Relations, Public Affairs, Finance and regional communications teams to ensure messaging is aligned and delivered effectively.\n  \n  \nYou'll oversee media relations, thought leadership and reputation-building campaigns, developing strong relationships with journalists, analysts and industry influencers. You'll also help strengthen Sage's visibility across digital channels and emerging AI-powered search platforms, using research, data and insights to develop credible, engaging content.\n  \n  \nLead and develop communications colleagues, encouraging greater collaboration between internal and external communications and ensuring clear priorities, accountability and high-quality delivery. You'll manage agency relationships, budgets and performance while identifying opportunities to improve efficiency, innovation and impact.\n  \n  \nProvide trusted communications advice during sensitive or fast-moving situations, helping the business navigate reputational risks and communicate with clarity and confidence.\n  \n  \nWhat Are We Looking For?\n  \n  \nWe're looking for an experienced and commercially minded communications leader with a strong background in corporate communications, public relations and reputation management, ideally gained within a global technology, software or B2B organisation.\n  \n  \nYou'll bring a proven track record of developing successful communications strategies, securing high-quality media coverage and advising senior executives on complex business matters. Experience supporting financial communications, corporate announcements, organisational transformation and crisis management will be particularly valuable.\n  \n  \nAn exceptional storyteller who can turn complex business and technology topics into clear, engaging narratives. You'll understand how to connect internal and external communications, balancing consistent global messaging with the needs of different markets and audiences.\n  \n  \nStrong leadership and stakeholder management skills are essential. You'll be confident influencing senior decision-makers, constructively challenging established thinking and leading teams through change. You'll combine strategic thinking with a hands-on approach, sound judgement and the ability to prioritise effectively in a fast-moving environment.\n  \n  \nYou'll also be curious about how AI, digital communications and evolving media consumption are changing the way businesses build reputation and engage audiences.\n  \n  \nWe're looking for someone who can bring fresh thinking, strong leadership and a collaborative approach to help shape the next chapter of Sage's corporate communications.",
    "apply_url": "https://sagehr.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN44407",
    "company_size": "10,000+",
    "company_industry": "",
    "key": "sage|communications manager",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
-   "other_urls": [],
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4505989193"
+   ],
    "first_seen": "2026-12-24",
    "is_new": true
   },
@@ -384,13 +462,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "contract",
+   "contract": "",
    "date_posted": "2026-12-23",
    "url": "https://www.linkedin.com/jobs/view/4504916126",
-   "description": "**Digital Campaign Manager**\n\n**Royal College of Obstetricians and Gynaecologists (RCOG)**\n\n**Salary:**\n£44,771 per annum, pro rata\n\n**Contract:**\n9-month fixed-term contract\n\n**Location:**\nLondon Bridge, London\n\n**Working pattern:**\nHybrid, with four office days per month\n\n**Hours:**\n35 hours per week, with flexible working arrangements welcomed\n\n**Start date:**\nASAP\n\n**Application deadline:**\n4th January 2027\n\n**Interviews:**\nMid-January 2027, via Teams\n\nCharity People is delighted to be partnering with the Royal College of Obstetricians and Gynaecologists (RCOG) to recruit an experienced Digital Campaign Manager for a nine-month maternity cover contract. A job opportunity to combine digital marketing expertise, membership growth, and meaningful impact.\n\nThis is a fantastic opportunity for a commercially minded digital marketing professional who enjoys creating campaigns that deliver measurable results, growing membership communities and using digital innovation to strengthen engagement.\n\nJoining a welcoming and collaborative marketing team, you will play a key role in developing and delivering creative, insight-led campaigns that attract new members, strengthen existing relationships, and generate income through the College's professional development programmes.\n\nCharity People are particularly interested in hearing from candidates who understand the commercial importance of membership growth and retention, and who can demonstrate how their digital marketing expertise has contributed to increased engagement, conversions and revenue.\n\nThe Royal College of Obstetricians and Gynaecologists (RCOG) is a leading professional membership organisation dedicated to improving healthcare for women and girls across the world. Through education, training, clinical guidance, research and advocacy, the College supports healthcare professionals throughout their careers, helping to improve standards of care and champion better health outcomes. With a diverse membership spanning the UK and internationally, the RCOG plays an important role in connecting professionals, sharing expertise and providing access to high-quality learning and development opportunities.\n\nThe College's marketing and communications activity is central to this mission, helping members understand the value of belonging to the RCOG, encouraging professional development and ensuring its programmes and services reach the audiences who need them. This is an opportunity to bring your digital marketing expertise to an organisation where successful campaigns contribute not only to membership and income growth, but also to a wider purpose.\n\nAs Digital Campaign Manager, you will take responsibility for planning, developing and delivering integrated, multichannel marketing campaigns that support the RCOG's membership, engagement and income objectives. Membership growth and revenue generation will be at the heart of this position.\n\nYou will develop campaigns designed to attract new members, improve retention, encourage renewals, and re-engage existing audiences, while also promoting the College's extensive professional development offering. Working across email marketing, CRM, paid social, digital content and other channels, you will use audience insight, segmentation and performance data to create targeted campaigns that deliver meaningful results. A major focus of this role will be developing and delivering campaigns that strengthen the RCOG's membership community and contribute directly to income generation.\n\nThe role offers an excellent balance of campaign leadership and practical delivery. You will have the opportunity to shape marketing approaches, improve existing activity, introduce more personalised communications and help colleagues make better use of digital tools and customer data.\n\n**Key responsibilities:**\n\n* Plan and deliver integrated digital marketing campaigns to attract new members across UK and international audiences\n* Develop targeted membership renewal, retention and re-engagement campaigns to improve conversion and encourage long-term loyalty\n* Create personalised welcome journeys that help new members engage with the College and understand the value of their membership.\n* Use audience segmentation and CRM data to deliver relevant, timely and engaging communications\n* Monitor campaign performance against membership and revenue objectives, making improvements based on insight and results\n* Developing and delivering integrated campaigns that increase registrations, participation and income\n* Promoting the College's professional development programmes to relevant audiences\n* Creating compelling, audience-focused messaging that communicates the value of RCOG's education and training opportunities\n* Supporting marketing activity for major events, including the RCOG World Congress\n\n**You will bring:**\n\n* Proven experience developing and delivering successful multichannel digital marketing campaigns\n* Strong experience of membership acquisition, growth, retention and engagement, ideally within a professional membership organisation\n* A demonstrable track record of delivering revenue-generating campaigns and achieving measurable commercial objectives\n* Hands-on experience of email marketing platforms, including automation, segmentation and personalised customer journeys\n* Experience using CRM systems and customer data to develop targeted marketing activity\n* Good working knowledge of paid social advertising and digital campaign optimisation\n* Experience using Google Analytics and other reporting tools to measure performance and improve results\n* An understanding of customer journeys, audience behaviour and the factors that influence conversion and retention\n* Excellent written communication skills, with the ability to develop engaging, persuasive and audience-appropriate messaging\n* Strong organisational and project management skills, with the confidence to manage multiple campaigns and competing priorities\n* A collaborative, pr",
+   "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Marketing Services",
+   "company_industry": "",
    "key": "charity people b corp|digital campaign manager",
    "sources": [
     "linkedin"
@@ -496,30 +574,6 @@
    "is_new": true
   },
   {
-   "title": "Marketing Executive",
-   "company": "Futureheads Recruitment | B Corp™",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4503585843",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "futureheads recruitment b corp|marketing executive",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-24",
-   "is_new": true
-  },
-  {
    "title": "Partnerships Manager, EMEA",
    "company": "EQUATIV",
    "location": "London, ENG, UK",
@@ -568,33 +622,9 @@
    "is_new": true
   },
   {
-   "title": "Senior Marketing Manager",
-   "company": "Whatnot",
-   "location": "London, England, UK",
-   "salary_min": 99000.0,
-   "salary_max": 121000.0,
-   "salary_text": "£99,000–£121,000",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4496661614",
-   "description": "****🚀 Join the Future of Commerce with Whatnot!****\nWhatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the things you love. Whether it's trading cards, fashion, electronics, or live plants, our sellers are building real businesses across hundreds of categories. We're building live commerce at a scale that's never been done in the West, and there's no playbook to copy. The people here are shaping how an entirely new industry develops.\n  \n  \nAs a remote co-located team, we're inspired by our values and anchored in hubs across the US, UK, Ireland, Poland, Germany, and Australia. We move fast, stay close to our users, and focus on the work that drives the most impact.\n  \n  \nWe're one of the fastest growing marketplaces and were recently named the #1 Best Startup Employer in America by Forbes. Check out the latest Whatnot updates on our news and engineering blogs and join us as we enable anyone to turn their passion into a business and bring people together through commerce.\n  \n  \n****💻 Role****\nWe're looking for a Senior Marketing Manager to join the EU marketing team at Whatnot and build the creator engine that fuels our paid growth across Europe.\n  \n  \nYou'll own the strategy, team, and operations behind how we find, onboard, and scale the creators who produce the paid creative driving new buyers across the continent. You'll build a program that gets stronger and more efficient as it grows, not just bigger: better sourcing, tighter feedback loops, and a creator base that keeps compounding.\n  \n  \nThis is a new, foundational role on the EU marketing team, and you'll have real ownership from day one.\n  \n  \nYou'll build and manage the team behind the program, from outreach to operations. You'll be a player-coach: raise the bar, hire strong talent, and still get in the work yourself. At Whatnot, everyone is an IC.\n  \n  \n**You Will**\n\n* Own the EU creator program: you're accountable for the volume and quality of paid creative Europe ships through creators every month.\n* Build the playbook that lets this scale fast, less guesswork, more output, every time we add a market or category.\n* Manage and develop a growing team as a player-coach, setting direction and holding a high bar while staying hands-on in the work.\n* Build both outbound sourcing and inbound acquisition for creators, including referral programs, so the pipeline keeps growing without being bottlenecked by manual outreach.\n* Own the creator-facing experience: the site where creators discover opportunities, apply, and get set up to work with us.\n* Make working with Whatnot something creators actually love: fast payments, real support, zero friction and an existing community.\n* Bring in agency partners where they genuinely add scale, and hold them to the same bar as your own team.\n* Partner closely with Performance Marketing to understand what's working and turn those learnings into sharper sourcing.\n* Watch trends and analyze what's performing to help shape what kind of content we ask creators to shoot, working closely with the Creative team on bringing that to life.\n* Scale the program as Whatnot launches new categories and countries across Europe.\n* Drive AI adoption across the team to move faster: creator discovery, briefing, communications, and reducing manual ops work.\n\nWe offer flexibility to work from home or from one of our global office hubs, and we value in-person time for planning, problem-solving, and connection. Team members in this role must live within commuting distance of either our London, UK hub or our Berlin, Germany hub.\n  \n  \n****👋 You****\nPeople who do well at Whatnot tend to be comfortable figuring things out as they go, biased toward action, and genuinely curious about what they're building. They care more about outcomes than credit and stay close to the product and the people using it.\n  \n  \nYou're a creator marketing leader who has built or scaled a high-volume creator program, and who stays hands-on, jumping into sourcing, briefing, or whatever else needs momentum.\n  \n  \n**You Should Have**\n\n* People management experience, including hiring and developing talent, while setting the direction for the team/function.\n* Experience working with and managing creators or influencers at scale, sourcing, onboarding, briefing, and managing relationships with hundreds or thousands of them, ideally with a strong performance marketing orientation, not just brand or organic.\n* Strong paid performance fluency. You can read what's working from the numbers and use that to sharpen sourcing and briefing.\n* Experience sourcing, vetting, and managing external partners (e.g. agencies or creator platforms) as a lever to scale output beyond what an in-house team can produce alone.\n* Strong operating ability. You can build the systems for sourcing, briefing, tiering, payments, and feedback loops without slowing the team down.\n* Good judgment on creator content: you can tell strong output from weak output, even if you're not personally producing it.\n* Experience working across Europe, familiar with the nuances of creator marketing by market, language and culture.\n\n**Bonus If You Have**\n\n* Experience in a fast-growing startup, DTC brand, or marketplace business.\n* Experience building a creator program from the ground up, including the creator-facing presence itself, a site or platform where creators learn about the opportunity, apply, and share their content.\n* Experience building or improving the tooling/ops side of a creator program.\n* Interest or experience in collectibles or fashion culture. You understand the tone, trends, and what resonates with these communities.\n* Fluency in another European language.\n\n****🎁 Benefits****\n\n* Generous Holiday and Time off Policy\n* Health Insurance options including Medical, Dental, Vision\n* Work From Home Support\n\n+ Home office setup allowance\n+ Monthly allowance for cell phone and internet\n\n* Care benefits\n\n+ Monthly allowance for wellness\n+ Annua",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Technology, Information and Internet",
-   "key": "whatnot|senior marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-24",
-   "is_new": true
-  },
-  {
    "title": "Senior Product Marketing Manager",
    "company": "RFI Global",
-   "location": "London, England, UK",
+   "location": "London, ENG, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -602,18 +632,18 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4505961053",
-   "description": "*Reports to the Global Vice President of Marketing. EMEA and North America focus, collaborating with other regions. Based in the UK with two days a week in the London office.*\n**About RFI Global**\nRFI Global is the only global data and insights company dedicated exclusively to financial services. With hubs in the UK, North America, Singapore and Australia, we blend the scale of syndicated research with the precision of bespoke insight to help financial institutions innovate, improve customer experience and drive growth.\n  \n  \nAt RFI, people come first - our clients and our teams. We're values-led, curious and innovative, and small enough that everyone's work counts. Our flexible, inclusive culture puts learning, wellbeing and development first, so you can make a real impact every day.\n  \n  \n****Role purpose****\nTo own product marketing for RFI Global's new and existing propositions, developing impactful positioning and messaging, creating compelling sales and marketing materials, and delivering account-focused campaigns, nurture programmes and support for direct outreach that turn engagement from target accounts into leads for our Managing Directors.\n  \n  \n**Role Summary**\nRFI Global is entering a period of focused growth, with new propositions, new markets and a more account-led commercial model. Our senior Managing Directors and Market Leads own client relationships and commercial conversations. Product marketing makes our products appealing to our target audiences.\n  \n  \nThis is a hands-on role, leading product marketing across EMEA and North America, with a clear focus on the priority solutions in our go-to-market plans, and collaborating with colleagues in Australia and Asia. You'll work closely with regional Managing Directors, Revenue Operations and the wider marketing team.\n  \n  \nSuccess means marketing effort that converts into real pipeline: more target accounts engaged, more leads handed to Managing Directors, and Managing Directors who can explain clearly what RFI offers and why it matters to each client.\n  \n  \n**Key Responsibilities**\n**Product positioning and buyer understanding**\n\n* Develop differentiated positioning, value propositions, messaging frameworks and proof points for new and existing products, building on our existing messaging framework\n* Work with regional Managing Directors and product owners to develop buyer personas, use cases and competitive positioning, based on customer needs and challenges\n* Translate research methodologies, product features and data into clear, buyer-focused benefits\n* Gather market, customer and competitor feedback to refine messaging and identify gaps in product understanding or materials\n* Develop a hook for each priority buyer persona: a specific, low-commitment offer built on RFI data, such as a short benchmarking briefing, that prompts a conversation\n\n**Sales enablement and product collateral**\n\n* Create and own all product sales materials, including decks, one-pagers, website product copy, product videos, case studies and competitor battlecards, keeping them accurate, up to date and easy to access\n* Create content and templates that Managing Directors can use for direct, personal outreach and follow-up, particularly for one-to-one accounts\n\n**Go-to-market planning and launches**\n\n* Brief campaign plans from each proposition's go-to-market plan, working with regional Managing Directors (who define the target accounts and buyers) and Revenue Operations (who maintain target lists and measures in Salesforce), and take part in the weekly go-to-market meetings\n* Build marketing launch plans for new products, covering collateral, website, content, channels and campaign design, and coordinate delivery with the wider Marketing team and agencies\n\n**Account-based campaigns and demand generation**\n\n* Plan and deliver campaigns for target accounts, or clusters of accounts with shared challenges, using one-to-one, one-to-few or one-to-many approaches as appropriate\n* Work with Revenue Operations and Managing Directors to identify prospects who need further engagement and nurture them until they meet our agreed lead definitions\n* Develop content to support each campaign and nurture programme, including articles, podcast opportunities, charts, report extracts and account-specific data cuts, using AI tools to tailor content to individual accounts and personas at scale\n* Work with the Digital Marketing Executive to ensure successful execution of campaigns through website, email, social and nurture activity for engaged contacts not yet ready for a Managing Director conversation, within Revenue Operations' data standards\n\n**Measurement and improvement**\n\n* Continuously evaluate and improve marketing effectiveness, measuring results by account rather than by contact and reporting them through each go-to-market plan's scorecard: target accounts engaged, leads handed to Managing Directors, content usage and meetings booked\n* Use data, commercial feedback and performance evidence to improve positioning, enablement and campaigns\n\n**What Success Looks Like**\n**First 90 days**\n\n* Understand RFI Global's propositions for your regions: priority solutions, buyer audiences and current sales materials; and agree the initial product marketing priorities with the VP Marketing and Managing Directors\n* Establish a process for developing and executing campaigns built around customer challenges that appeal to the relevant audience\n* Establish a repeatable positioning, collateral and launch approach, including clear review and sign-off by subject-matter owners\n\n**First six months**\n\n* Messaging frameworks, hooks and core sales materials agreed with Managing Directors and in place for priority propositions, starting with the UK Consumer relaunch and extending to North America and the UAE\n* Account-based campaigns running for priority accounts in the UK, North America and the UAE, with materials Managing Directors use in their own outreach\n* Product marketing support ",
-   "apply_url": "",
+   "url": "https://uk.indeed.com/viewjob?jk=0d37a6a81446fe39",
+   "description": "*Reports to the Global Vice President of Marketing. EMEA and North America focus, collaborating with other regions. Based in the UK with two days a week in the London office.*\n\n### **About RFI Global**\n\nRFI Global is the only global data and insights company dedicated exclusively to financial services. With hubs in the UK, North America, Singapore and Australia, we blend the scale of syndicated research with the precision of bespoke insight to help financial institutions innovate, improve customer experience and drive growth.\n\nAt RFI, people come first – our clients and our teams. We're values-led, curious and innovative, and small enough that everyone's work counts. Our flexible, inclusive culture puts learning, wellbeing and development first, so you can make a real impact every day.\n\n### **Role purpose**\n\nTo own product marketing for RFI Global’s new and existing propositions, developing impactful positioning and messaging, creating compelling sales and marketing materials, and delivering account-focused campaigns, nurture programmes and support for direct outreach that turn engagement from target accounts into leads for our Managing Directors.\n\n### **Role summary**\n\nRFI Global is entering a period of focused growth, with new propositions, new markets and a more account-led commercial model. Our senior Managing Directors and Market Leads own client relationships and commercial conversations. Product marketing makes our products appealing to our target audiences.\n\nThis is a hands-on role, leading product marketing across EMEA and North America, with a clear focus on the priority solutions in our go-to-market plans, and collaborating with colleagues in Australia and Asia. You'll work closely with regional Managing Directors, Revenue Operations and the wider marketing team.\n\nSuccess means marketing effort that converts into real pipeline: more target accounts engaged, more leads handed to Managing Directors, and Managing Directors who can explain clearly what RFI offers and why it matters to each client.\n\n### **Key responsibilities**\n\n**Product positioning and buyer understanding**\n\n* Develop differentiated positioning, value propositions, messaging frameworks and proof points for new and existing products, building on our existing messaging framework.\n* Work with regional Managing Directors and product owners to develop buyer personas, use cases and competitive positioning, based on customer needs and challenges.\n* Translate research methodologies, product features and data into clear, buyer-focused benefits.\n* Gather market, customer and competitor feedback to refine messaging and identify gaps in product understanding or materials.\n* Develop a hook for each priority buyer persona: a specific, low-commitment offer built on RFI data, such as a short benchmarking briefing, that prompts a conversation.\n\n**Sales enablement and product collateral**\n\n* Create and own all product sales materials, including decks, one-pagers, website product copy, product videos, case studies and competitor battlecards, keeping them accurate, up to date and easy to access.\n* Create content and templates that Managing Directors can use for direct, personal outreach and follow-up, particularly for one-to-one accounts.\n\n**Go-to-market planning and launches**\n\n* Brief campaign plans from each proposition’s go-to-market plan, working with regional Managing Directors (who define the target accounts and buyers) and Revenue Operations (who maintain target lists and measures in Salesforce), and take part in the weekly go-to-market meetings.\n* Build marketing launch plans for new products, covering collateral, website, content, channels and campaign design, and coordinate delivery with the wider Marketing team and agencies.\n\n**Account-based campaigns and demand generation**\n\n* Plan and deliver campaigns for target accounts, or clusters of accounts with shared challenges, using one-to-one, one-to-few or one-to-many approaches as appropriate.\n* Work with Revenue Operations and Managing Directors to identify prospects who need further engagement and nurture them until they meet our agreed lead definitions.\n* Develop content to support each campaign and nurture programme, including articles, podcast opportunities, charts, report extracts and account-specific data cuts, using AI tools to tailor content to individual accounts and personas at scale.\n* Work with the Digital Marketing Executive to ensure successful execution of campaigns through website, email, social and nurture activity for engaged contacts not yet ready for a Managing Director conversation, within Revenue Operations’ data standards.\n\n**Measurement and improvement**\n\n* Continuously evaluate and improve marketing effectiveness, measuring results by account rather than by contact and reporting them through each go-to-market plan's scorecard: target accounts engaged, leads handed to Managing Directors, content usage and meetings booked.\n* Use data, commercial feedback and performance evidence to improve positioning, enablement and campaigns.\n\n### **What success looks like**\n\n**First 90 days**\n\n* Understand RFI Global’s propositions for your regions: priority solutions, buyer audiences and current sales materials; and agree the initial product marketing priorities with the VP Marketing and Managing Directors.\n* Establish a process for developing and executing campaigns built around customer challenges that appeal to the relevant audience.\n* Establish a repeatable positioning, collateral and launch approach, including clear review and sign-off by subject-matter owners.\n\n**First six months**\n\n* Messaging frameworks, hooks and core sales materials agreed with Managing Directors and in place for priority propositions, starting with the UK Consumer relaunch and extending to North America and the UAE.\n* Account-based campaigns running for priority accounts in the UK, North America and the UAE, with materials Managing Directors use in their own outreach.\n* Product market",
+   "apply_url": "https://apply.workable.com/j/8900A349A6",
    "company_size": "",
-   "company_industry": "Market Research",
+   "company_industry": "",
    "key": "rfi global|senior product marketing manager",
    "sources": [
-    "linkedin",
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "other_urls": [
-    "https://uk.indeed.com/viewjob?jk=0d37a6a81446fe39"
+    "https://www.linkedin.com/jobs/view/4505961053"
    ],
    "first_seen": "2026-12-24",
    "is_new": true
@@ -643,6 +673,30 @@
    "is_new": true
   },
   {
+   "title": "UK Funds Marketing - Senior Associate",
+   "company": "JPMorganChase",
+   "location": "Greater London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-23",
+   "url": "https://www.linkedin.com/jobs/view/4505920682",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "jpmorganchase|funds marketing senior associate",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-24",
+   "is_new": true
+  },
+  {
    "title": "Brand Manager",
    "company": "COREcruitment Ltd",
    "location": "London Area, UK",
@@ -657,7 +711,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Hospitality",
+   "company_industry": "",
    "key": "corecruitment|brand manager",
    "sources": [
     "linkedin"
@@ -729,7 +783,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Restaurants",
    "key": "wasabi sushi bento|digital marketing manager",
    "sources": [
     "linkedin"
@@ -739,24 +793,51 @@
    "is_new": false
   },
   {
-   "title": "Go-to-Market and Marketing Lead, baringa.ai",
-   "company": "Baringa",
-   "location": "London, UK",
-   "salary_min": 63032.09,
-   "salary_max": 63032.09,
-   "salary_text": "£63,032",
-   "salary_is_estimate": true,
+   "title": "Digital Marketing Manager",
+   "company": "Owlis",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-24",
-   "url": "https://www.adzuna.co.uk/jobs/details/6019709125?utm_medium=api",
+   "url": "https://www.linkedin.com/jobs/view/4504998229",
    "description": "",
-   "key": "baringa|go to market and marketing lead baringa ai",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Technology, Information and Media",
+   "key": "owlis|digital marketing manager",
    "sources": [
-    "adzuna"
+    "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-23",
+   "first_seen": "2026-12-05",
+   "is_new": false
+  },
+  {
+   "title": "Digital Marketing Performance Manager - £65,000 - £70,000",
+   "company": "Blu Digital",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4494563169",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Retail, Travel Arrangements, and Hospitality",
+   "key": "blu digital|digital marketing performance manager 65 000 70 000",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-01",
    "is_new": false
   },
   {
@@ -833,6 +914,32 @@
   },
   {
    "title": "Marketing Manager",
+   "company": "Bite Talent",
+   "location": "London Area, UK",
+   "salary_min": 50000.0,
+   "salary_max": 55000.0,
+   "salary_text": "£50,000–£55,000",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4495282773",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Hospitality",
+   "key": "bite talent|marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4491593290"
+   ],
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "title": "Marketing Manager",
    "company": "Love Success",
    "location": "London Area, UK",
    "salary_min": 45000.0,
@@ -846,7 +953,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Staffing and Recruiting and Marketing Services",
    "key": "love success|marketing manager",
    "sources": [
     "linkedin"
@@ -870,7 +977,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "IT Services and IT Consulting, Business Consulting and Services, and Data Infrastructure and Analytics",
    "key": "referment|marketing manager",
    "sources": [
     "linkedin"
@@ -904,6 +1011,54 @@
    "is_new": false
   },
   {
+   "title": "Product Marketing Manager",
+   "company": "Sovos",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4489606381",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Software Development",
+   "key": "sovos|product marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-10",
+   "is_new": false
+  },
+  {
+   "title": "Senior Digital Marketing Specialist - Up to £45k - Political Party",
+   "company": "Blu Digital",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4496482597",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Public Policy Offices, Marketing Services, and Professional Services",
+   "key": "blu digital|senior digital marketing specialist up to 45k political party",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-08",
+   "is_new": false
+  },
+  {
    "title": "Senior Field Marketing Manager",
    "company": "Collibra",
    "location": "London, England, UK",
@@ -928,6 +1083,30 @@
    "is_new": false
   },
   {
+   "title": "Senior Manager, International Communications",
+   "company": "Acrisure",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4497696276",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Financial Services and Insurance",
+   "key": "acrisure|senior manager international communications",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-02",
+   "is_new": false
+  },
+  {
    "title": "Senior Marketing Manager",
    "company": "COREcruitment Ltd",
    "location": "London Area, UK",
@@ -949,6 +1128,54 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-16",
+   "is_new": false
+  },
+  {
+   "title": "Senior Marketing Manager",
+   "company": "Emburse Chrome River",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4489459778",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Business Consulting and Services, IT Services and IT Consulting, and Professional Training and Coaching",
+   "key": "emburse chrome river|senior marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-10",
+   "is_new": false
+  },
+  {
+   "title": "UK & Nordics Communications Lead",
+   "company": "Anthropic",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4504982676",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Research Services",
+   "key": "anthropic|nordics communications lead",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-10",
    "is_new": false
   },
   {
@@ -979,30 +1206,6 @@
    "is_new": false
   },
   {
-   "title": "Brand Partnerships Lead",
-   "company": "London North Eastern Railway",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4505913639",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "london north eastern railway|brand partnerships lead",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-23",
-   "is_new": false
-  },
-  {
    "title": "Business Marketing Lead - GBS",
    "company": "TikTok",
    "location": "London, England, UK",
@@ -1027,57 +1230,9 @@
    "is_new": false
   },
   {
-   "title": "Channel Marketing Manager SME",
-   "company": "Shawbrook",
-   "location": "Greater London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4499870020",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Banking",
-   "key": "shawbrook|channel marketing manager sme",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "title": "Commercial Content Manager (Maternity Cover)",
-   "company": "Belmond",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "contract",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4496897892",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "IT Services and IT Consulting",
-   "key": "belmond|commercial content manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-08",
-   "is_new": false
-  },
-  {
-   "title": "Commercial Manager Franchise Brands",
-   "company": "SSP Group",
-   "location": "London, ENG, UK",
+   "title": "Campaigns & Partnerships Manager",
+   "company": "Grind",
+   "location": "London Area, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -1085,14 +1240,14 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-23",
-   "url": "https://uk.indeed.com/viewjob?jk=d8525ddf2ce4c2d4",
+   "url": "https://www.linkedin.com/jobs/view/4504670808",
    "description": "",
-   "apply_url": "https://www.applygateway.com/apply?JobId=1591045671&supplierId=144&utm_campaign=IndeedOrganic&utm_source=supplier",
-   "company_size": "10,000+",
+   "apply_url": "",
+   "company_size": "",
    "company_industry": "",
-   "key": "ssp|commercial manager franchise brands",
+   "key": "grind|campaigns partnerships manager",
    "sources": [
-    "indeed"
+    "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-23",
@@ -1155,7 +1310,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-23",
    "url": "https://uk.indeed.com/viewjob?jk=ef79ca0dd4489ca5",
    "description": "",
@@ -1222,51 +1377,27 @@
    "is_new": false
   },
   {
-   "title": "Global Commercial Marketing Manager",
-   "company": "DESIGNER PARFUMS",
-   "location": "Greater London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4503804023",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Personal Care Product Manufacturing",
-   "key": "designer parfums|global commercial marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-23",
-   "is_new": false
-  },
-  {
-   "title": "Global Marketing Manager - Digital Services",
-   "company": "Arup",
+   "title": "Growth Marketing",
+   "company": "Axle Energy",
    "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
+   "salary_min": 75000.0,
+   "salary_max": 200000.0,
+   "salary_text": "£75,000–£200,000",
    "salary_is_estimate": false,
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4497227791",
+   "url": "https://www.linkedin.com/jobs/view/4505963684",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
-   "key": "arup|global marketing manager digital services",
+   "company_industry": "Software Development",
+   "key": "axle energy|growth marketing",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-02",
+   "first_seen": "2026-11-11",
    "is_new": false
   },
   {
@@ -1284,7 +1415,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Software Development",
+   "company_industry": "",
    "key": "grata intelligence|growth marketing manager",
    "sources": [
     "linkedin"
@@ -1380,37 +1511,13 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Software Development",
+   "company_industry": "",
    "key": "light|industry marketing manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-02",
-   "is_new": false
-  },
-  {
-   "title": "Internal Communications Channel Manager",
-   "company": "Barnardo's",
-   "location": "London Area, UK",
-   "salary_min": 40435.0,
-   "salary_max": 49023.0,
-   "salary_text": "£40,435–£49,023",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4504652747",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Non-profit Organizations",
-   "key": "barnardo s|internal communications channel manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-23",
    "is_new": false
   },
   {
@@ -1438,30 +1545,6 @@
    "is_new": false
   },
   {
-   "title": "Manager, Communications",
-   "company": "PGIM",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4488316624",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Financial Services",
-   "key": "pgim|manager communications",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-10",
-   "is_new": false
-  },
-  {
    "title": "Marketing & Events Manager",
    "company": "Corpay",
    "location": "London, England, UK",
@@ -1486,30 +1569,6 @@
    "is_new": false
   },
   {
-   "title": "Marketing Manager",
-   "company": "FRESH PROPERTY GROUP",
-   "location": "London, ENG, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://uk.indeed.com/viewjob?jk=54ce6cc07074b948",
-   "description": "",
-   "apply_url": "https://careers.thisisfresh.com/job/1006912?utm_source=indeed",
-   "company_size": "",
-   "company_industry": "",
-   "key": "fresh property|marketing manager",
-   "sources": [
-    "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-23",
-   "is_new": false
-  },
-  {
    "title": "Marketing Manager Eevents",
    "company": "Groove Recruitment",
    "location": "London",
@@ -1528,57 +1587,6 @@
    ],
    "other_urls": [],
    "first_seen": "2026-12-23",
-   "is_new": false
-  },
-  {
-   "title": "Marketing Manager, New Customer & Early Life Promo & Lifecycle",
-   "company": "Wolt",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4504666876",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Software Development",
-   "key": "wolt|marketing manager new customer early life promo lifecycle",
-   "sources": [
-    "linkedin",
-    "indeed"
-   ],
-   "other_urls": [
-    "https://uk.indeed.com/viewjob?jk=622dd946d28ccef6"
-   ],
-   "first_seen": "2026-12-23",
-   "is_new": false
-  },
-  {
-   "title": "Marketing Manager, Strategic Accounts",
-   "company": "NiCE",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4494866890",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Software Development",
-   "key": "nice|marketing manager strategic accounts",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-01",
    "is_new": false
   },
   {
@@ -1620,37 +1628,13 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Marketing Services",
+   "company_industry": "",
    "key": "ecolab|portfolio marketing manager global pharma",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-10",
-   "is_new": false
-  },
-  {
-   "title": "Product Marketing Manager",
-   "company": "Duetto",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4505927267",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Technology, Information and Internet",
-   "key": "duetto|product marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-19",
    "is_new": false
   },
   {
@@ -1662,13 +1646,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-23",
    "url": "https://www.linkedin.com/jobs/view/4505987928",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Software Development, Financial Services, and Technology, Information and Internet",
+   "company_industry": "",
    "key": "stripe|regional field marketing manager emea commercial",
    "sources": [
     "linkedin"
@@ -1692,7 +1676,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Software Development, Financial Services, and Technology, Information and Internet",
+   "company_industry": "",
    "key": "stripe|regional field marketing manager emea platforms",
    "sources": [
     "linkedin"
@@ -1712,7 +1696,7 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4496772245",
+   "url": "https://www.linkedin.com/jobs/view/4496761797",
    "description": "",
    "apply_url": "",
    "company_size": "",
@@ -1721,61 +1705,8 @@
    "sources": [
     "linkedin"
    ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4496761797"
-   ],
-   "first_seen": "2026-12-01",
-   "is_new": false
-  },
-  {
-   "title": "Senior Digital Communications Manager",
-   "company": "General Dental Council",
-   "location": "London Area, UK",
-   "salary_min": 61136.0,
-   "salary_max": 71131.0,
-   "salary_text": "£61,136–£71,131",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4505914629",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Public Safety",
-   "key": "general dental council|senior digital communications manager",
-   "sources": [
-    "linkedin"
-   ],
    "other_urls": [],
-   "first_seen": "2026-12-23",
-   "is_new": false
-  },
-  {
-   "title": "Senior Growth Marketing Executive",
-   "company": "Electric Car Scheme",
-   "location": "London, ENG, UK",
-   "salary_min": 40000.0,
-   "salary_max": 45000.0,
-   "salary_text": "£40,000–£45,000",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://uk.indeed.com/viewjob?jk=029a4e19cf6ad3a4",
-   "description": "",
-   "apply_url": "https://jobs.employmenthero.com/application_jobs/c05d5904-684c-4343-b429-f5f3ea6e15ea/view?source=INDEED",
-   "company_size": "11 to 50",
-   "company_industry": "",
-   "key": "electric car scheme|senior growth marketing executive",
-   "sources": [
-    "indeed",
-    "linkedin"
-   ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4505922539"
-   ],
-   "first_seen": "2026-12-23",
+   "first_seen": "2026-12-01",
    "is_new": false
   },
   {
@@ -1787,7 +1718,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-23",
    "url": "https://uk.indeed.com/viewjob?jk=a11055028f7d5bc2",
    "description": "",
@@ -1796,12 +1727,33 @@
    "company_industry": "Consumer Goods And Services",
    "key": "est e lauder companies|senior manager science communications and partnership engagement global",
    "sources": [
-    "indeed",
-    "linkedin"
+    "indeed"
    ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4504660743"
+   "other_urls": [],
+   "first_seen": "2026-12-23",
+   "is_new": false
+  },
+  {
+   "title": "Senior Marketing Manager",
+   "company": "Marugame Udon",
+   "location": "London, ENG, UK",
+   "salary_min": 58000.0,
+   "salary_max": 60000.0,
+   "salary_text": "£58,000–£60,000",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-23",
+   "url": "https://uk.indeed.com/viewjob?jk=874920bc6c19e05d",
+   "description": "",
+   "apply_url": "https://careers.marugame.co.uk/job/1007067?utm_source=indeed",
+   "company_size": "501 to 1,000",
+   "company_industry": "",
+   "key": "marugame udon|senior marketing manager",
+   "sources": [
+    "indeed"
    ],
+   "other_urls": [],
    "first_seen": "2026-12-23",
    "is_new": false
   },
@@ -1844,7 +1796,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Retail",
+   "company_industry": "",
    "key": "fortnum mason|senior marketing manager",
    "sources": [
     "linkedin"
@@ -1875,30 +1827,6 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-11",
-   "is_new": false
-  },
-  {
-   "title": "Senior Marketing Manager",
-   "company": "Marugame Udon",
-   "location": "London, ENG, UK",
-   "salary_min": 58000.0,
-   "salary_max": 60000.0,
-   "salary_text": "£58,000–£60,000",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://uk.indeed.com/viewjob?jk=874920bc6c19e05d",
-   "description": "",
-   "apply_url": "https://careers.marugame.co.uk/job/1007067?utm_source=indeed",
-   "company_size": "501 to 1,000",
-   "company_industry": "",
-   "key": "marugame udon|senior marketing manager",
-   "sources": [
-    "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-23",
    "is_new": false
   },
   {
@@ -1999,8 +1927,8 @@
   },
   {
    "title": "Thought Leadership and Content Lead, Plans",
-   "company": "Computershare UK",
-   "location": "London, England, UK",
+   "company": "Computershare",
+   "location": "London, ENG, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -2008,44 +1936,17 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4504669503",
+   "url": "https://uk.indeed.com/viewjob?jk=c46f4d7e3ec77644",
    "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Financial Services",
+   "apply_url": "https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/13765",
+   "company_size": "10,000+",
+   "company_industry": "",
    "key": "computershare|thought leadership and content lead plans",
    "sources": [
-    "linkedin",
     "indeed"
    ],
-   "other_urls": [
-    "https://uk.indeed.com/viewjob?jk=c46f4d7e3ec77644"
-   ],
-   "first_seen": "2026-12-23",
-   "is_new": false
-  },
-  {
-   "title": "UK Brand Manager",
-   "company": "DESIGNER PARFUMS",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4503596362",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "designer parfums|brand manager",
-   "sources": [
-    "linkedin"
-   ],
    "other_urls": [],
-   "first_seen": "2026-11-23",
+   "first_seen": "2026-12-23",
    "is_new": false
   },
   {
