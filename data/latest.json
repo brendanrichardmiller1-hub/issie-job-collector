@@ -1,44 +1,17 @@
 {
- "generated_at": "2026-12-24T07:29:11.353729+00:00",
+ "generated_at": "2026-12-24T10:26:16.446027+00:00",
  "window_start": "2026-12-23",
  "counts": {
-  "raw": 973,
-  "after_filters": 90,
-  "new_in_window": 23,
+  "raw": 989,
+  "after_filters": 102,
+  "new_in_window": 26,
   "dropped": {
-   "title": 608,
-   "salary": 16,
-   "location": 25
+   "title": 603,
+   "salary": 15,
+   "location": 21
   }
  },
  "jobs": [
-  {
-   "title": "Business Development & Marketing Manager",
-   "company": "Pinsent Masons",
-   "location": "London, ENG, UK",
-   "salary_min": 44306.97,
-   "salary_max": 44306.97,
-   "salary_text": "£44,307",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-24",
-   "url": "https://uk.indeed.com/viewjob?jk=db88e35f9c3f1004",
-   "description": "**Business Development & Marketing Manager**\n\n**Any UK Office | Permanent**\n\n*Our standard working hours are 9.30am-5.30pm. We operate a 3 days in the office, 2 days from home working model. As an inclusive employer, we are willing to consider flexible working requests.*\n\n**Exceptional by design. A career that puts you at the heart of an exciting growth sector.**\n\n**The opportunity**\n\nJoin a team where your expertise truly matters. Pinsent Masons is looking for a Business Development & Marketing Manager (known internally as Business Development Manager) to help drive the continued growth of our Life Sciences and Healthcare sub sector.\n\nWorking closely with the Head of Business Development and sector leadership, you will take ownership of key priorities, develop relationships with priority clients and targets, and identify commercial opportunities across our international network.\n\nAt Pinsent Masons, your career is exceptional by design, intentionally shaped to support high performance, meaningful development and long-term progression.\n\n**What you’ll do**\n\nBring your experience to the table and play a key role in the success of our firm, building trusted relationships and delivering meaningful impact, including:\n\n* Develop and deliver business development plans for key areas of the Life Sciences and Healthcare sub sector, aligned with the firm’s wider strategy and growth ambitions.\n* Turn market, client and competitor intelligence into practical opportunities, target lists and recommendations for sector leadership.\n* Develop compelling, client-centred propositions, campaigns, events and thought leadership that respond to emerging client needs and support the sector’s commercial priorities.\n* Build and manage actionable plans for priority clients and targets, supporting partners to deepen relationships and convert new business opportunities.\n* Lead client targeting, pitch strategy and pursuit management, coordinating activity across practices, sectors, international offices and business functions.\n* Act as a trusted adviser to senior stakeholders, taking ownership of sector initiatives, constructively challenging where appropriate and maintaining momentum through to delivery.\n\n**What you’ll bring**\n\nTo thrive in this role, you’ll need to bring:\n\n* Relevant business development or marketing experience gained within professional services, a partnership or a similarly complex stakeholder environment.\n* Experience of client development, identifying growth opportunities and contributing to sector, market or client-focused business development plans.\n* A commercial, energetic and proactive approach, with the confidence to take ownership of priorities and drive activity forward.\n* The ability to build credibility with senior stakeholders, develop strong relationships and influence constructively.\n* Strong organisational, analytical and communication skills, with the ability to turn commercial insight into practical business development opportunities.\n* A collaborative and resilient approach, together with sound judgement, professionalism and the adaptability to succeed in a fast-moving environment.\n\nKnowledge of Life Sciences and Healthcare sector or an adjacent facing sector would be advantageous but is not essential.\n\n**Why Pinsent Masons**\n\nOur “exceptional by design” approach means we’ve deliberately shaped a firm where you can do your best work. We combine meaningful work, clear expectations and the support to build a career that works for you. Why join us?\n\n**Meaningful work, real impact** – the opportunity to contribute to initiatives and projects that have a genuine impact on our clients and the success of a leading international law firm.\n\n**A firm that backs your growth** – clear expectations, structured development and real investment in helping you reach your potential.\n\n**A progressive culture** – collaborative, inclusive and forward-looking, with the space to innovate and do your best work.\n\nOur benefits package reflects our determination to support our people in achieving their full potential. You know what’s important to you and that’s why we offer flexible benefits where we can, allowing you to choose what matters most. Amongst our benefits are:\n\n* 25 days’ holiday\n* Bonus Scheme\n* Pension Scheme\n* Electric car scheme\n* Enhanced Family Leave policies\n* Private Medical Insurance\n* Health, lifestyle and wellbeing benefits\n\n**What happens next?**\n\nOnce your application has been submitted and reviewed, our Talent Acquisition team will share the outcome with you by email.\n\nWe typically hold two interview stages, providing the opportunity to meet different members of the hiring team at each stage. The first stage is typically conducted virtually and the second stage typically takes place in person at the office in which the role would be based. However, we strive to remain flexible depending on the requirements of the role or the candidate.\n\n**Our commitment**\n\nAt Pinsent Masons, we are committed to recruiting and retaining the best talent and building an inclusive and fair workplace. We value the strength that comes from different experiences and strive to create an environment where everyone feels they belong.\n\nWe welcome applications from all suitably qualified candidates and are dedicated to ensuring equitable opportunities throughout our recruitment processes. In line with local laws and cultural contexts across the jurisdictions in which we operate, we encourage people of all backgrounds, identities and lived experiences to apply.\n\nIf you need reasonable adjustments or accommodations to participate in our recruitment process or to perform the role, please tell us. We will work with you to identify a suitable approach.\n\n#LI-BONF",
-   "apply_url": "https://ehpy.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/3803",
-   "company_size": "1,001 to 5,000",
-   "company_industry": "",
-   "key": "pinsent masons|business development marketing manager",
-   "sources": [
-    "indeed",
-    "adzuna"
-   ],
-   "other_urls": [
-    "https://www.adzuna.co.uk/jobs/details/6019558646?utm_medium=api"
-   ],
-   "first_seen": "2026-12-24",
-   "is_new": true
-  },
   {
    "title": "Crisis Communications Lead",
    "company": "Archer",
@@ -65,6 +38,33 @@
   },
   {
    "title": "Digital Communications Manager - Fixed Term Contract",
+   "company": "Raytheon",
+   "location": "London, ENG, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://uk.indeed.com/viewjob?jk=e52fcdfa1b8a09a3",
+   "description": "**Date Posted:**\n2026-12-23\n  \n  \n**Country:**\nUnited Kingdom\n  \n  \n**Location:**\nLondon, London, City of\n  \n  \n**Position Role Type:**\nHybrid\n  \n  \n**Job Title:**\nDigital Communications Manager\n  \n  \n**Function:**\nCommunications\n  \n  \n**Business:**\nR&C\n  \n  \n**Location:**\nUK Wide (Hybrid working) ideally near to one of UK sites.\n  \n  \n**Clearance:**\nSC Required\n  \n  \n**Duration:**\nFixed Term Contract – Maternity Cover\n  \n  \n**Hours:**\nFulltime 37 hrs\n  \n  \n**About the role:**\nWe are looking for an experienced digital communications professional to lead Raytheon UK's external digital presence during a period of maternity cover.\n  \n  \nYou will oversee our website, social media and wider digital communications, developing effective strategies that support business objectives and strengthen our brand. Working with senior stakeholders and teams across RTX, you will provide expert guidance, identify opportunities and manage reputational considerations.\n  \n  \nYou'll bring strategic thinking, excellent judgement and the confidence to influence decisions while delivering impactful digital communications.\n  \n  \n**What your days will look like:**\n\n* Develop and deliver integrated marketing, digital communications and channel strategies aligned to business objectives, campaigns, strategic announcements, corporate events and trade shows.\n* Lead digital communications activity across RTX, landed company and enterprise stakeholders, aligning priorities and maximising communications effectiveness.\n* Own the performance, effectiveness and continuous improvement of the organisation's website, social media channels and external digital presence.\n* Monitor industry trends, competitor activity, audience behaviour and emerging opportunities to inform strategy, audience engagement and communications planning.\n* Use data, analytics and audience insights to evaluate performance, optimise activity, benchmark results and demonstrate business impact.\n* Provide strategic communications counsel, recommendations and constructive challenges to senior stakeholders and leadership teams.\n* Establish and maintain governance, compliance and best-practice frameworks across digital channels, ensuring alignment with brand, legal, security and reputational requirements.\n* Act as a guardian of brand integrity, assessing communications and campaigns for stakeholders, reputational and business risks, and advising on appropriate audience engagement approaches.\n* Lead employer brand and digital recruitment marketing activity to support talent acquisition and priority hiring objectives.\n* Build effective partnerships and influence stakeholders across functions, geographies and business units to drive consistency, collaboration and enterprise-wide outcomes.\n\n**The skills and experience we’re looking for:**\n\n* Significant experience developing and delivering digital communications, marketing or corporate communications strategies within a complex organisation.\n* Experience creating end-to-end digital communications content, including writing copy, developing creative concepts, producing visual assets, and publishing content across web and social channels.\n* Ability to work across multiple stakeholder groups within a matrix organisation and balance competing priorities.\n* Experience with LinkedIn native publishing, advertising, audience targeting and performance reporting.\n* High level of competence with website Content Management Systems (e.g. Sitecore or similar).\n* Proficiency with third-party social media management, publishing and reporting tools (e.g. Sprinklr or similar).\n* Knowledge of analytics and reporting platforms, such as Looker Studio or GA4.\n* Strong understanding of brand governance, reputational risk and compliance for external communications.\n\nWe understand you may not have experience in every area listed above. We provide training and development where needed, so please do apply — we’ll work with you to identify how we can best support your growth based on your individual skills and experience.\n  \n  \n*RTX adheres to the principles of equal employment. All qualified applications will be given careful consideration without regard to ethnicity, color, religion, gender, sexual orientation or identity, national origin, age, disability, protected veteran status or any other characteristic protected by law.*\n**Privacy Policy and Terms:**\nClick on this link to read the Policy and Terms",
+   "apply_url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01895920&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01895920%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3D8998c310-ff33-11f1-9ac4-7d028174a874%26rx_job%3D01895920%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261224T100409Z%26rx_vp%3Dcpc",
+   "company_size": "10,000+",
+   "company_industry": "Aerospace And Defense",
+   "key": "raytheon|digital communications manager fixed term contract",
+   "sources": [
+    "indeed",
+    "linkedin"
+   ],
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4504935637"
+   ],
+   "first_seen": "2026-12-24",
+   "is_new": true
+  },
+  {
+   "title": "Digital Communications Manager - Fixed Term Contract",
    "company": "KIDDE-DEUGRA Brandschutzsysteme GmbH",
    "location": "London, ENG, UK",
    "salary_min": null,
@@ -80,6 +80,30 @@
    "company_size": "",
    "company_industry": "",
    "key": "kidde deugra brandschutzsysteme gmbh|digital communications manager fixed term contract",
+   "sources": [
+    "indeed"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-24",
+   "is_new": true
+  },
+  {
+   "title": "Growth Marketing Manager - B2B SaaS (London, UK)",
+   "company": "Jolly Technologies",
+   "location": "London, ENG, UK",
+   "salary_min": 45000.0,
+   "salary_max": 65000.0,
+   "salary_text": "£45,000–£65,000",
+   "salary_is_estimate": false,
+   "work_pattern": "Remote",
+   "contract": "",
+   "date_posted": "2026-12-24",
+   "url": "https://uk.indeed.com/viewjob?jk=92dc77bfbc84effd",
+   "description": "Title\n  \nGrowth Marketing Manager - B2B SaaS\n\nJob ID\n  \n#JOL-GMM-UK-121526\n\nLocation\n  \nLondon, England, GB\n\n**Summary**\n  \nJolly Technologies is a Silicon Valley-based software company with more than 40,000 customers and millions of users, including many Fortune 500 companies and other world-renowned organizations.\n\nOur products are B2B enterprise, multi-tenant, cloud-hosted SaaS platforms used by organizations of all sizes across North America, Europe, Australia, and worldwide. Depending on business needs, you may work on one or more of our products.\n\nWe are looking for a hands-on **Growth Marketing Manager** to generate demo requests, quote requests, and trial sign-ups from organizations worldwide. You will plan and run campaigns, build and maintain marketing automation, keep CRM and marketing data clean, and report on what is working across the funnel. **Our goal for this role is 4x+ year-over-year growth in demo requests, trial sign-ups, and marketing-sourced pipeline.** We are looking for someone who has driven rapid growth in B2B SaaS before, moves fast, tests channels quickly, and doubles down on what works.\n\n**Working Hours**\n  \nFully remote, work-from-home contract position. Working hours are flexible, but you must be available for at least 2-3 hours of overlap with our US team on weekdays (approximately 15:00 - 18:00 Central European Time).\n\n**Responsibilities**\n  \n\n* Own the target of 4x+ year-over-year growth in demo requests, trial sign-ups, and marketing-sourced pipeline, and build the plan to achieve it\n* Plan and run demand generation campaigns that drive demo requests, quote requests, and trial sign-ups for our products\n* Rapidly test new channels, offers, and messaging; scale what works and cut what does not\n* Build, test, and optimize email nurture and lifecycle campaigns, including segmentation, A/B tests, and automation workflows\n* Manage CRM and marketing automation data, including list hygiene, lead routing, lead scoring, and source attribution\n* Track funnel metrics (traffic, conversion rates, leads, demo requests, trials, and pipeline) and report results weekly\n* Work with the web team on landing pages, forms, and conversion improvements on our product websites\n* Coordinate product launches and feature announcements with product, sales, and support\n* Organize customer webinars and collect case studies, testimonials, and reviews\n\n**Requirements**\n  \n\n* 4+ years of B2B SaaS or enterprise software marketing experience, including at least 2 years in demand generation or marketing operations\n* Proven track record of driving high growth (2x or more year-over-year) in leads, pipeline, or revenue for a B2B SaaS product, with numbers you can share\n* Experience marketing to business buyers in North America, Europe, Australia, or other international markets\n* Hands-on experience with CRM and marketing automation platforms (e.g., HubSpot, Salesforce, Marketo), including workflows, segmentation, and lead scoring\n* Hands-on experience using web analytics (e.g., GA4) to measure campaign and funnel results\n* Strong analytical skills; comfortable with spreadsheets, funnel metrics, and attribution\n* Excellent written English suitable for international business audiences\n* Highly organized and able to manage multiple campaigns and deadlines independently\n\n**Important**\n  \nThis is a B2B software marketing role. Experience in consumer retail, automotive, real estate, construction, or other non-software sales or marketing does not qualify. This is not a PPC, SEO, or SEM role; candidates whose experience is mainly in paid ads or search engine optimization will not be considered.\n\n**Compensation**\n  \n£45,000 - £65,000 per year (approx. £3,750 - £5,400 per month on a B2B contract; commensurate with experience)\n\n**Application Process**\n  \n\n* Reply with your resume (PDF or Word) to **jobs.2026 @ jollytech.com** with subject “JOL-GMM-UK-121526”\n* Include your desired salary\n* Include 3-5 concise bullet points describing B2B SaaS campaigns you ran and their measurable results\n* In a few sentences, describe the **fastest year-over-year growth** you have driven: the metric, the starting and ending numbers, and how you achieved it",
+   "apply_url": "https://www.jollytech.com/company/jobs/positions/jol-gmm-uk-121526.php",
+   "company_size": "",
+   "company_industry": "",
+   "key": "jolly technologies|growth marketing manager b2b saas",
    "sources": [
     "indeed"
    ],
@@ -115,6 +139,51 @@
    "is_new": true
   },
   {
+   "title": "Manager/ Senior Manager - Leadership and Internal Communications",
+   "company": "Howden",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4504968964",
+   "description": "**Who are we?**\n\nHowden is a global insurance group with employee ownership at its heart. We're experts helping clients adapt and thrive in a changing world. Together, we have pushed the boundaries of insurance. We are united by a shared passion and no-limits mind-set, and our strength lies in our ability to collaborate as a powerful international team comprised of 23,000 employees and spanning 56 countries.\n\nOur people are our biggest asset as well as our largest shareholder group and are everything that makes us unique; our inclusive culture, the quality service we offer our clients, and our continued growth, all come from our people-first approach. There’s no such thing as individual success. We all need to play our part, contributing our skills and experience to make a true difference. That’s Howden.\n\n**Why work at Howden?**\n\nWe have always been employee-owned and driven by entrepreneurial spirit. Right from the beginning, we've focused on employing talented individuals and empowering them to make a real difference to the company, whilst building successful and fulfilling careers at the same time. Simply put, we hire talented specialists and give them what they need to make a difference for clients. Always have, always will.\n\nPeople join Howden for many different reasons, but they stay for the same one: our culture. It’s what sets us apart, and the reason our employees have been turning down disappointed head-hunters for years.\nWhatever your priorities – work/life balance, career progression, sustainability, volunteering – you’ll find like-minded people driving change at Howden.\n\n**The role**\n\nLove bringing ideas to life? Enjoy making communications stand out? Thrive on variety, creativity and working with people from all corners of a business? This could be the role for you.\n\nWe're looking for an experienced, creative and enthusiastic internal communications professional to help shape how we connect, inform and inspire colleagues across our business. Your main focus will be senior leadership communications, working closely with our C-suite executives to turn business priorities into engaging stories, strengthen leadership visibility and help colleagues understand where we're heading and why it matters. You'll also play an important role in providing communications advice, guidance and oversight across the wider Howden Specialty business, helping teams communicate clearly, consistently and effectively.\n\nNo two days will be the same. One day you could be crafting a standout CEO presentation or helping bring a major business announcement to life, the next planning a global employee briefing, organising a C-suite breakfast or dreaming up creative ways to celebrate our people and achievements. From leadership storytelling and engaging campaigns to employee events, newsletters, collaboration initiatives and digital content, the variety is huge. You'll have plenty of freedom to bring your own ideas to the table, try something different and add a little fun along the way!\n\nYour main focus will be Howden Specialty's 2,300 colleagues around the world, but you'll also collaborate with communications professionals and senior stakeholders across the wider Howden Group. It's a brilliant opportunity to build relationships, gain exposure to senior leadership and work on projects that reach beyond your immediate team.\n\nIf you love variety, can juggle multiple projects and are always coming up with fresh ideas, you'll fit right in. You'll bring first-class writing and interpersonal skills, exceptional PowerPoint skills, a great eye for design and a real flair for creating engaging communications.\n\n**Your team and environment**\n\nYou'll join a small, close-knit internal communications team, with plenty of opportunity to share ideas, take ownership and make your mark. You’ll also be part of the wider Specialty marketing team where culture really matters. We’d describe ourselves as friendly, supportive and energetic - a team with a strong work ethic, plenty of personality and a genuine focus on balance, wellbeing and enjoying what we do.\n\nWe take development seriously, with regular training, coaching and 1-1s to help people build confidence and progress. We also make time to connect as a team, with socials throughout the year - from our annual sports day to monthly book club.\n\nWe’re predominantly office-based (at least three days a week) to support collaboration, connection and momentum - balanced with regular flexibility to work from home.\n\nHowden’s London headquarters at One Creechurch Place is a fantastic place to work, with flexible spaces to meet and collaborate, a subsidised café-bar, fresh fruit every day and brilliant views across the city.\n\n**What you’ll do**\n\n* Lead the internal communications strategy for Specialty, shaping organisational culture, driving employee engagement and making sure colleagues understand and connect with the business strategy. You'll act as a senior strategic advisor to leadership and own high-impact, multi-channel communications across the business.\n* Design, write and embed an effective annual communications plan that delivers against the business strategy.\n* Own relationships with senior leaders across Specialty and build strong working relationships throughout the business. Provide clear communications advice, manage complex dynamics, and escalate key issues as needed. Represent Specialty as a senior voice in internal communications forums with Group and other parts of the business.\n* Create and manage an integrated communications strategy for all Specialty employees, covering multiple projects across the year and driving delivery on time and within budget.\n* Use digital channels effectively, including email, intranet, Viva Engage, SharePoint and video, and work with digital teams or agencies on content.\n* Drive ROI across all communications activity, estimate, evaluate and report on campaign performance, and feed learnings into future plans.\n* Own and manage the i",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Insurance",
+   "key": "howden|manager senior manager leadership and internal communications",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-24",
+   "is_new": true
+  },
+  {
+   "title": "Project Manager - Med Comms",
+   "company": "Real Chemistry",
+   "location": "London, UK",
+   "salary_min": 48597.88,
+   "salary_max": 48597.88,
+   "salary_text": "£48,598",
+   "salary_is_estimate": true,
+   "work_pattern": "",
+   "contract": "contract",
+   "date_posted": "2026-12-24",
+   "url": "https://www.adzuna.co.uk/jobs/details/6019708929?utm_medium=api",
+   "description": "At Real Chemistry, making the world a healthier place isn’t just an aspiration—it’s our everyday reality. Our drive to transform healthcare is informed by our blend of deep scientific expertise, human-centered creativity, and AI-driven insights, fostering a unique environment where innovation thrives and our people are impact-obsessed. As a global agency, we provide a full suite of services across healthcare communications and marketing to our clients, including top players in the pharmaceutica…",
+   "key": "real chemistry|project manager med comms",
+   "sources": [
+    "adzuna"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-24",
+   "is_new": true
+  },
+  {
    "title": "Senior Business Development & Marketing Executive",
    "company": "Pinsent Masons",
    "location": "London, England, UK",
@@ -131,6 +200,30 @@
    "company_size": "",
    "company_industry": "Legal Services and Law Practice",
    "key": "pinsent masons|senior business development marketing executive",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-24",
+   "is_new": true
+  },
+  {
+   "title": "Senior Product Marketing Manager",
+   "company": "Alfa AI",
+   "location": "London Area, UK",
+   "salary_min": 75000.0,
+   "salary_max": 90000.0,
+   "salary_text": "£75,000–£90,000",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4503894139",
+   "description": "**At a glance**\n\n* Pay: £75,000–£90,000 per year\n* Location: London\n* Workplace: Hybrid\n* Visa sponsorship: Not available\n\n**Senior Product Marketing Manager – International Technology Business**\n**The Company**\nOur client is an established, internationally operating technology business with the backing of a major global organisation. Its technology-led platform is transforming how businesses address complex operational and workforce challenges.\n  \n  \nWith established operations across the UK and US, the business combines the entrepreneurial culture and pace of a technology scale-up with the resources and backing of a much larger organisation.\n  \n  \n**The opportunity**\nThis is a high-impact senior product marketing opportunity for someone who wants to influence commercial strategy, rather than simply execute marketing campaigns.\n  \n  \nWorking closely with senior marketing, product and commercial leadership across the UK and US, you will play a pivotal role in shaping how products are positioned, launched and sold.\n  \n  \nThe business is particularly interested in someone who embraces AI as a genuine commercial advantage and can introduce innovative ways of working across product marketing and sales enablement.\n  \n  \nThis is an opportunity to make a visible, measurable contribution to commercial growth, with significant international exposure and the scope to influence product marketing strategy.\n  \n  \n**Location and package**\n\n* Central London.\n* £75,000–£90,000 basic salary.\n* 12% performance bonus.\n* Office based, with one day per week working from home.\n* Periodic travel to the US.\n\n**Key Responsibilities**\n\n* Own and execute go-to-market strategies for new products and features.\n* Develop compelling product positioning, messaging and commercial narratives.\n* Equip sales teams with high-quality, commercially effective enablement materials.\n* Develop competitive intelligence and translate market insights into actionable sales strategies.\n* Embed AI-driven workflows across product marketing activities.\n* Work closely with commercial teams to improve pipeline generation, conversion and win rates.\n* Influence product strategy, pricing and packaging through customer and market intelligence.\n* Measure and demonstrate the commercial impact of product marketing initiatives.\n\n**Essential Requirements**\n\n* Substantial dedicated B2B product marketing experience, ideally six-plus years.\n* Personal ownership of GTM strategy and product or feature launches.\n* Practical, embedded use of AI within product marketing workflows.\n* Hands-on creation of sales enablement materials, including pitch decks, battlecards, demo scripts, case studies and sales playbooks.\n* Direct collaboration with sales teams to improve commercial performance.\n* Quantifiable contribution to sales pipeline, revenue, conversion or win rates.\n* Strong positioning, messaging and competitive intelligence capabilities.\n* Comfortable operating as a hands-on senior individual contributor.\n* Must be willing and able to travel to the US for business purposes.\n\n**AI Experience – Critical Differentiator**\nWe are particularly interested in individuals who are actively exploring and implementing AI to improve the effectiveness of product marketing.\n  \n  \nRelevant experience might include Claude, ChatGPT, custom GPTs, AI agents, automated market research, competitive intelligence workflows, messaging development or sales enablement automation.\n  \n  \nWe are looking for practical application and innovation, rather than simply familiarity with AI tools.\n  \n  \n**Preferred Backgrounds**\n\n* B2B SaaS.\n* HR technology and workforce management.\n* Recruitment technology and staffing platforms.\n* Enterprise software.\n* Sales technology and revenue enablement platforms.\n* B2B technology marketplaces.\n\nRelevant experience from other B2B software sectors is equally welcome.",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Technology, Information and Media",
+   "key": "alfa ai|senior product marketing manager",
    "sources": [
     "linkedin"
    ],
@@ -187,6 +280,30 @@
    "is_new": true
   },
   {
+   "title": "Business Development & Marketing Manager",
+   "company": "Pinsent Masons",
+   "location": "London, ENG, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-23",
+   "url": "https://uk.indeed.com/viewjob?jk=db88e35f9c3f1004",
+   "description": "**Business Development & Marketing Manager**\n\n**Any UK Office | Permanent**\n\n*Our standard working hours are 9.30am-5.30pm. We operate a 3 days in the office, 2 days from home working model. As an inclusive employer, we are willing to consider flexible working requests.*\n\n**Exceptional by design. A career that puts you at the heart of an exciting growth sector.**\n\n**The opportunity**\n\nJoin a team where your expertise truly matters. Pinsent Masons is looking for a Business Development & Marketing Manager (known internally as Business Development Manager) to help drive the continued growth of our Life Sciences and Healthcare sub sector.\n\nWorking closely with the Head of Business Development and sector leadership, you will take ownership of key priorities, develop relationships with priority clients and targets, and identify commercial opportunities across our international network.\n\nAt Pinsent Masons, your career is exceptional by design, intentionally shaped to support high performance, meaningful development and long-term progression.\n\n**What you’ll do**\n\nBring your experience to the table and play a key role in the success of our firm, building trusted relationships and delivering meaningful impact, including:\n\n* Develop and deliver business development plans for key areas of the Life Sciences and Healthcare sub sector, aligned with the firm’s wider strategy and growth ambitions.\n* Turn market, client and competitor intelligence into practical opportunities, target lists and recommendations for sector leadership.\n* Develop compelling, client-centred propositions, campaigns, events and thought leadership that respond to emerging client needs and support the sector’s commercial priorities.\n* Build and manage actionable plans for priority clients and targets, supporting partners to deepen relationships and convert new business opportunities.\n* Lead client targeting, pitch strategy and pursuit management, coordinating activity across practices, sectors, international offices and business functions.\n* Act as a trusted adviser to senior stakeholders, taking ownership of sector initiatives, constructively challenging where appropriate and maintaining momentum through to delivery.\n\n**What you’ll bring**\n\nTo thrive in this role, you’ll need to bring:\n\n* Relevant business development or marketing experience gained within professional services, a partnership or a similarly complex stakeholder environment.\n* Experience of client development, identifying growth opportunities and contributing to sector, market or client-focused business development plans.\n* A commercial, energetic and proactive approach, with the confidence to take ownership of priorities and drive activity forward.\n* The ability to build credibility with senior stakeholders, develop strong relationships and influence constructively.\n* Strong organisational, analytical and communication skills, with the ability to turn commercial insight into practical business development opportunities.\n* A collaborative and resilient approach, together with sound judgement, professionalism and the adaptability to succeed in a fast-moving environment.\n\nKnowledge of Life Sciences and Healthcare sector or an adjacent facing sector would be advantageous but is not essential.\n\n**Why Pinsent Masons**\n\nOur “exceptional by design” approach means we’ve deliberately shaped a firm where you can do your best work. We combine meaningful work, clear expectations and the support to build a career that works for you. Why join us?\n\n**Meaningful work, real impact** – the opportunity to contribute to initiatives and projects that have a genuine impact on our clients and the success of a leading international law firm.\n\n**A firm that backs your growth** – clear expectations, structured development and real investment in helping you reach your potential.\n\n**A progressive culture** – collaborative, inclusive and forward-looking, with the space to innovate and do your best work.\n\nOur benefits package reflects our determination to support our people in achieving their full potential. You know what’s important to you and that’s why we offer flexible benefits where we can, allowing you to choose what matters most. Amongst our benefits are:\n\n* 25 days’ holiday\n* Bonus Scheme\n* Pension Scheme\n* Electric car scheme\n* Enhanced Family Leave policies\n* Private Medical Insurance\n* Health, lifestyle and wellbeing benefits\n\n**What happens next?**\n\nOnce your application has been submitted and reviewed, our Talent Acquisition team will share the outcome with you by email.\n\nWe typically hold two interview stages, providing the opportunity to meet different members of the hiring team at each stage. The first stage is typically conducted virtually and the second stage typically takes place in person at the office in which the role would be based. However, we strive to remain flexible depending on the requirements of the role or the candidate.\n\n**Our commitment**\n\nAt Pinsent Masons, we are committed to recruiting and retaining the best talent and building an inclusive and fair workplace. We value the strength that comes from different experiences and strive to create an environment where everyone feels they belong.\n\nWe welcome applications from all suitably qualified candidates and are dedicated to ensuring equitable opportunities throughout our recruitment processes. In line with local laws and cultural contexts across the jurisdictions in which we operate, we encourage people of all backgrounds, identities and lived experiences to apply.\n\nIf you need reasonable adjustments or accommodations to participate in our recruitment process or to perform the role, please tell us. We will work with you to identify a suitable approach.\n\n#LI-BONF",
+   "apply_url": "https://ehpy.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/3803",
+   "company_size": "1,001 to 5,000",
+   "company_industry": "",
+   "key": "pinsent masons|business development marketing manager",
+   "sources": [
+    "indeed"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-24",
+   "is_new": true
+  },
+  {
    "title": "CRM & Lifecycle Marketing Manager",
    "company": "Cazoo",
    "location": "Richmond, ENG, UK",
@@ -228,12 +345,9 @@
    "company_industry": "",
    "key": "sage|communications manager",
    "sources": [
-    "indeed",
-    "linkedin"
+    "indeed"
    ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4505989193"
-   ],
+   "other_urls": [],
    "first_seen": "2026-12-24",
    "is_new": true
   },
@@ -278,30 +392,6 @@
    "company_size": "",
    "company_industry": "Marketing Services",
    "key": "charity people b corp|digital campaign manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-24",
-   "is_new": true
-  },
-  {
-   "title": "Digital Communications Manager - Fixed Term Contract",
-   "company": "Raytheon UK",
-   "location": "City Of London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4504935637",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "raytheon|digital communications manager fixed term contract",
    "sources": [
     "linkedin"
    ],
@@ -406,6 +496,30 @@
    "is_new": true
   },
   {
+   "title": "Marketing Executive",
+   "company": "Futureheads Recruitment | B Corp™",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-23",
+   "url": "https://www.linkedin.com/jobs/view/4503585843",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "futureheads recruitment b corp|marketing executive",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-24",
+   "is_new": true
+  },
+  {
    "title": "Partnerships Manager, EMEA",
    "company": "EQUATIV",
    "location": "London, ENG, UK",
@@ -424,30 +538,6 @@
    "key": "equativ|partnerships manager emea",
    "sources": [
     "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-24",
-   "is_new": true
-  },
-  {
-   "title": "Performance Creative Strategist",
-   "company": "Ignite",
-   "location": "London Area, UK",
-   "salary_min": 50000.0,
-   "salary_max": 70000.0,
-   "salary_text": "£50,000–£70,000",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4503823599",
-   "description": "**💥 Performance Creative Manager (Pod Lead) 💥**\n\n**🐶 High-growth D2C Pet Food Brand**\n\n**📍 London / Hybrid**\n\n**💸 £50k–£70k**\n\nIgnite are delighted to be working with one of the UK's fastest-growing pet food brands, on a mission to become Europe's leading pet brand. Having delivered over 100 million meals to more than 500,000 cats across the UK, they're continuing to scale at an incredible pace and are investing heavily in their growth and creative function.\n\nThey're looking for a Performance Creative Manager to lead a pod of talented creative strategists, taking ownership of its output and performance. This is a brilliant opportunity to combine hands-on creative strategy with people management, working closely with the Performance Creative Lead to identify opportunities, shape creative direction and produce high-performing advertising across Meta.\n\nThe ideal candidate will have a strong background in performance creative, with a portfolio of ads they've personally ideated and scripted that have successfully scaled. You'll be a natural leader who can give great creative feedback, develop the people around you and understand what makes an advert convert. You'll also be excited by AI and how it can be used to make creative teams smarter and more effective.\n\n**What skills do you need to have to be considered?**\n\n⭐️ Proven experience leading or managing creative strategists.\n\n⭐️ A strong portfolio of performance-led Meta ads that you've personally ideated and scripted.\n\n⭐️ Exceptional storytelling and scriptwriting skills, with a strong understanding of customer psychology.\n\n⭐️ Ability to interpret performance data and turn insights into creative direction.\n\n⭐️ Strong leadership skills, with the ability to manage, develop and motivate a creative team.\n\n**In return for everything you can bring, the business can offer you 🚀:**\n\n⭐️ EMI stock options scheme.\n\n⭐️ Private healthcare, including dental and optical cover.\n\n⭐️ 25 days annual leave plus your birthday off.\n\n⭐️ £50 monthly wellness / gym contribution.\n\n⭐️ Gorgeous new Shoreditch office with complimentary food and drinks.\n\n**What happens next? 🎬**\n\nNow: Apply today with your CV which will be reviewed by our Ignite team.\n\nFirst Stage: Virtual interview 'get to know you' call\n\nSecond Stage: In-office meeting\n\n🤝\n*People are at the heart of everything we do. We embrace diversity and are committed to creating an inclusive recruitment process that means people can be their best authentic self.*\n❤️\n\n*We would love to reply to all applications, regrettably we are unable to do so due to the high volumes we receive, so if you do not hear back within 14 days unfortunately on this role it won’t be progressing. It is possible that the position could be in the process of closing, so chalk it up to bad timing. But, have no fear! There will be more opportunities. Follow us so you don’t miss them.*\n👀",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Staffing and Recruiting",
-   "key": "ignite|performance creative strategist",
-   "sources": [
-    "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-24",
@@ -553,54 +643,144 @@
    "is_new": true
   },
   {
-   "title": "UK Funds Marketing - Senior Associate",
-   "company": "JPMorganChase",
-   "location": "Greater London, England, UK",
+   "title": "Brand Manager",
+   "company": "COREcruitment Ltd",
+   "location": "London Area, UK",
+   "salary_min": 60000.0,
+   "salary_max": 65000.0,
+   "salary_text": "£60,000–£65,000",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4502626920",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Hospitality",
+   "key": "corecruitment|brand manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-09",
+   "is_new": false
+  },
+  {
+   "title": "Clinical Marketing Manager Cardiac (m/f/d)",
+   "company": "Intuitive",
+   "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
    "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4505920682",
-   "description": "**Job Description**\nJoin a world-class marketing organisation where your expertise, creativity, and ambition can make a measurable difference. At J.P Morgan Asset Management, we believe great marketing is a powerful growth engine — and we're looking for a talented, commercially minded professional to help us deliver it at scale.\n  \n  \nAs a Senior Associate within our J.P. Morgan Asset Management Marketing organisation, you will serve as an integrated marketing partner to the UK business — developing and executing strategies that deepen client relationships, support commercial growth, and elevate the firm's presence in the UK market. You will work at the intersection of creativity, data, and strategy, collaborating with distribution, product, and investment teams to deliver marketing that truly resonates. This role is based full-time at our EMEA headquarters on the Victoria Embankment, London, and reports to the Head of UK Funds Marketing.\n  \n  \nThe UK Funds Marketing Team combines deep local market expertise with the scale and specialist capabilities of a global marketing organisation — giving you access to leading expertise in digital marketing, media, client experience, events, content, and brand strategy.\n  \n  \n**Job Responsibilities**\n\n* Deliver integrated marketing campaigns across digital, events, email, social media, and paid media channels, ensuring successful execution against defined business objectives\n* Support the development and delivery of client engagement strategies aligned to commercial priorities, growth opportunities, and evolving client needs\n* Analyse campaign performance and client engagement data, translating insights into actionable recommendations that improve marketing effectiveness and business outcomes\n* Identify and implement opportunities to leverage technology, automation, and AI-enabled capabilities to enhance marketing efficiency, personalisation, and scalability\n* Lead and contribute to strategic projects designed to improve client experience, strengthen marketing capabilities, and respond to evolving business and regulatory requirements\n* Build and maintain strong working relationships across marketing, distribution, product strategy, and investment teams to ensure alignment and effective collaboration\n* Contribute to the effective running of the marketing function through strong governance, operational excellence, and clear stakeholder communication\n\n**Required Qualifications, Capabilities, And Skills**\n\n* Formal training or certification on marketing concepts and applied experience\n* Demonstrated experience in asset management, financial services, or another regulated industry\n* Strong project management and organisational skills, with the ability to manage multiple priorities simultaneously and deliver high-quality outcomes\n* Proven ability to interpret and leverage data to assess marketing performance and inform strategic decisions\n* Experience using marketing technology platforms, including customer relationship management systems, digital marketing tools, and marketing automation capabilities\n* Confident communicator and collaborator with a track record of building effective relationships across diverse teams and stakeholders\n* Demonstrated ownership mindset with strong attention to detail and a consistent commitment to delivering high-quality work\n\n**Preferred Qualifications, Capabilities, And Skills**\n\n* Knowledge of the UK investment industry, including familiarity with UK-domiciled fund structures and distribution channels\n* Experience applying AI-enabled tools or emerging technologies to improve marketing effectiveness and challenge traditional approaches\n* Familiarity with reporting and workflow platforms used to manage and measure marketing activity at scale\n* Genuine interest in financial markets and investment products, with a proactive approach to continuously building knowledge and expertise\n* Experience contributing to an inclusive team environment where diverse perspectives are actively encouraged and valued\n\n**About Us**\nJ.P. Morgan is a global leader in financial services, providing strategic advice and products to the world's most prominent corporations, governments, wealthy individuals and institutional investors. Our first-class business in a first-class way approach to serving clients drives everything we do. We strive to build trusted, long-term partnerships to help our clients achieve their business objectives.\n  \n  \nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation.\n  \n  \n**About The Team**\nJ.P. Morgan Asset & Wealth Management delivers industry-leading investment management and private banking solutions. Asset Management provides individuals, advisors and institutions with strategies and expertise that span the full spectrum of asset classes through our global network of investment professionals. Wealth Management helps individuals, families and foundations take a more intentional approach to their wealth or finances to better define, focus and realize their goals.",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4497810688",
+   "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Financial Services",
-   "key": "jpmorganchase|funds marketing senior associate",
+   "company_industry": "Medical Equipment Manufacturing",
+   "key": "intuitive|clinical marketing manager cardiac",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-24",
-   "is_new": true
+   "first_seen": "2026-12-02",
+   "is_new": false
   },
   {
-   "title": "Commercial Manager Franchise Brands",
-   "company": "SSP Group",
-   "location": "London, ENG, UK",
-   "salary_min": 62422.04,
-   "salary_max": 62422.04,
-   "salary_text": "£62,422",
+   "title": "Content & Digital Programmes Lead",
+   "company": "iProov",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
    "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4504200533",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Software Development",
+   "key": "iproov|content digital programmes lead",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-10",
+   "is_new": false
+  },
+  {
+   "title": "Digital Marketing Manager",
+   "company": "Wasabi Sushi & Bento",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4497119446",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "wasabi sushi bento|digital marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-04",
+   "is_new": false
+  },
+  {
+   "title": "Go-to-Market and Marketing Lead, baringa.ai",
+   "company": "Baringa",
+   "location": "London, UK",
+   "salary_min": 63032.09,
+   "salary_max": 63032.09,
+   "salary_text": "£63,032",
+   "salary_is_estimate": true,
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-24",
-   "url": "https://uk.indeed.com/viewjob?jk=d8525ddf2ce4c2d4",
+   "url": "https://www.adzuna.co.uk/jobs/details/6019709125?utm_medium=api",
    "description": "",
-   "apply_url": "https://www.applygateway.com/apply?JobId=1591045671&supplierId=144&utm_campaign=IndeedOrganic&utm_source=supplier",
-   "company_size": "10,000+",
-   "company_industry": "",
-   "key": "ssp|commercial manager franchise brands",
+   "key": "baringa|go to market and marketing lead baringa ai",
    "sources": [
-    "indeed",
     "adzuna"
    ],
-   "other_urls": [
-    "https://www.adzuna.co.uk/jobs/details/6019322188?utm_medium=api"
-   ],
+   "other_urls": [],
    "first_seen": "2026-12-23",
+   "is_new": false
+  },
+  {
+   "title": "Lead Product Marketing Manager",
+   "company": "Tes",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4504989292",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Education",
+   "key": "tes|lead product marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-10",
    "is_new": false
   },
   {
@@ -628,6 +808,54 @@
    "is_new": false
   },
   {
+   "title": "Marketing Manager",
+   "company": "COREcruitment Ltd",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4502638259",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Hospitality",
+   "key": "corecruitment|marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-18",
+   "is_new": false
+  },
+  {
+   "title": "Marketing Manager",
+   "company": "Love Success",
+   "location": "London Area, UK",
+   "salary_min": 45000.0,
+   "salary_max": 60000.0,
+   "salary_text": "£45,000–£60,000",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4495189745",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "love success|marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-02",
+   "is_new": false
+  },
+  {
    "title": "Marketing Manager (6692072)",
    "company": "Referment",
    "location": "London, England, UK",
@@ -642,7 +870,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "IT Services and IT Consulting, Business Consulting and Services, and Data Infrastructure and Analytics",
+   "company_industry": "",
    "key": "referment|marketing manager",
    "sources": [
     "linkedin"
@@ -652,38 +880,81 @@
    "is_new": false
   },
   {
-   "title": "Senior Growth Marketing Executive",
-   "company": "Electric Car Scheme",
-   "location": "London, ENG, UK",
-   "salary_min": 40000.0,
-   "salary_max": 45000.0,
-   "salary_text": "£40,000–£45,000",
+   "title": "Marketing and Brand Manager",
+   "company": "Plexus Resource Solutions",
+   "location": "City Of London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-24",
-   "url": "https://uk.indeed.com/viewjob?jk=029a4e19cf6ad3a4",
+   "url": "https://www.linkedin.com/jobs/view/4503897634",
    "description": "",
-   "apply_url": "https://jobs.employmenthero.com/application_jobs/c05d5904-684c-4343-b429-f5f3ea6e15ea/view?source=INDEED",
-   "company_size": "11 to 50",
-   "company_industry": "",
-   "key": "electric car scheme|senior growth marketing executive",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Staffing and Recruiting and Marketing Services",
+   "key": "plexus resource solutions|marketing and brand manager",
    "sources": [
-    "indeed",
-    "linkedin",
-    "adzuna"
+    "linkedin"
    ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4505922539",
-    "https://www.adzuna.co.uk/jobs/details/6019528676?utm_medium=api"
+   "other_urls": [],
+   "first_seen": "2026-11-19",
+   "is_new": false
+  },
+  {
+   "title": "Senior Field Marketing Manager",
+   "company": "Collibra",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4489474814",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Software Development",
+   "key": "collibra|senior field marketing manager",
+   "sources": [
+    "linkedin"
    ],
-   "first_seen": "2026-12-23",
+   "other_urls": [],
+   "first_seen": "2026-11-11",
+   "is_new": false
+  },
+  {
+   "title": "Senior Marketing Manager",
+   "company": "COREcruitment Ltd",
+   "location": "London Area, UK",
+   "salary_min": 60000.0,
+   "salary_max": 70000.0,
+   "salary_text": "£60,000–£70,000",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4502644225",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Hospitality",
+   "key": "corecruitment|senior marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-16",
    "is_new": false
   },
   {
    "title": "Brand Manager (12 month fixed-term contract)",
-   "company": "DASH Water",
-   "location": "London, England, UK",
+   "company": "Dash Water",
+   "location": "London, ENG, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -691,18 +962,18 @@
    "work_pattern": "",
    "contract": "contract",
    "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4505926909",
+   "url": "https://uk.indeed.com/viewjob?jk=63f1586746d35879",
    "description": "",
-   "apply_url": "",
+   "apply_url": "https://apply.workable.com/j/E512887A75",
    "company_size": "",
-   "company_industry": "Food and Beverage Services",
+   "company_industry": "",
    "key": "dash water|brand manager",
    "sources": [
-    "linkedin",
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "other_urls": [
-    "https://uk.indeed.com/viewjob?jk=63f1586746d35879"
+    "https://www.linkedin.com/jobs/view/4505926909"
    ],
    "first_seen": "2026-12-23",
    "is_new": false
@@ -722,7 +993,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Rail Transportation",
+   "company_industry": "",
    "key": "london north eastern railway|brand partnerships lead",
    "sources": [
     "linkedin"
@@ -746,7 +1017,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Advertising Services, Marketing Services, and Technology, Information and Internet",
    "key": "tiktok|business marketing lead gbs",
    "sources": [
     "linkedin"
@@ -770,7 +1041,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Banking",
    "key": "shawbrook|channel marketing manager sme",
    "sources": [
     "linkedin"
@@ -801,6 +1072,30 @@
    ],
    "other_urls": [],
    "first_seen": "2026-12-08",
+   "is_new": false
+  },
+  {
+   "title": "Commercial Manager Franchise Brands",
+   "company": "SSP Group",
+   "location": "London, ENG, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-23",
+   "url": "https://uk.indeed.com/viewjob?jk=d8525ddf2ce4c2d4",
+   "description": "",
+   "apply_url": "https://www.applygateway.com/apply?JobId=1591045671&supplierId=144&utm_campaign=IndeedOrganic&utm_source=supplier",
+   "company_size": "10,000+",
+   "company_industry": "",
+   "key": "ssp|commercial manager franchise brands",
+   "sources": [
+    "indeed"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-23",
    "is_new": false
   },
   {
@@ -869,9 +1164,12 @@
    "company_industry": "Restaurants Travel And Leisure",
    "key": "soho house|content editor 12 month mat cover",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
-   "other_urls": [],
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4505944054"
+   ],
    "first_seen": "2026-12-23",
    "is_new": false
   },
@@ -897,6 +1195,30 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-20",
+   "is_new": false
+  },
+  {
+   "title": "Europe & Middle East Content Localisation manager",
+   "company": "IG Group",
+   "location": "City Of London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-23",
+   "url": "https://www.linkedin.com/jobs/view/4478689595",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Financial Services",
+   "key": "ig|europe middle east content localisation manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-11",
    "is_new": false
   },
   {
@@ -938,37 +1260,13 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Advertising Services",
+   "company_industry": "",
    "key": "arup|global marketing manager digital services",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-02",
-   "is_new": false
-  },
-  {
-   "title": "Growth Marketing",
-   "company": "Axle Energy",
-   "location": "London, England, UK",
-   "salary_min": 75000.0,
-   "salary_max": 200000.0,
-   "salary_text": "£75,000–£200,000",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4505963684",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Software Development",
-   "key": "axle energy|growth marketing",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-11",
    "is_new": false
   },
   {
@@ -1247,7 +1545,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Software Development",
    "key": "wolt|marketing manager new customer early life promo lifecycle",
    "sources": [
     "linkedin",
@@ -1308,30 +1606,6 @@
    "is_new": false
   },
   {
-   "title": "OMD Create - Media Partnerships Senior Executive",
-   "company": "OMD",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4496648122",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Advertising Services",
-   "key": "omd|omd create media partnerships senior executive",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-02",
-   "is_new": false
-  },
-  {
    "title": "Portfolio Marketing Manager (f/m/d) - Global Pharma",
    "company": "Ecolab",
    "location": "London, England, UK",
@@ -1346,7 +1620,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Marketing Services",
    "key": "ecolab|portfolio marketing manager global pharma",
    "sources": [
     "linkedin"
@@ -1428,30 +1702,6 @@
    "is_new": false
   },
   {
-   "title": "Senior  Marketing Manager",
-   "company": "Joybuy",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4454271036",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Retail and Software Development",
-   "key": "joybuy|senior marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-10",
-   "is_new": false
-  },
-  {
    "title": "Senior Campaign Manager",
    "company": "Monks",
    "location": "London Area, UK",
@@ -1462,17 +1712,17 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-23",
-   "url": "https://www.linkedin.com/jobs/view/4496761797",
+   "url": "https://www.linkedin.com/jobs/view/4496772245",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Advertising Services",
    "key": "monks|senior campaign manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [
-    "https://www.linkedin.com/jobs/view/4496772245"
+    "https://www.linkedin.com/jobs/view/4496761797"
    ],
    "first_seen": "2026-12-01",
    "is_new": false
@@ -1498,6 +1748,33 @@
     "linkedin"
    ],
    "other_urls": [],
+   "first_seen": "2026-12-23",
+   "is_new": false
+  },
+  {
+   "title": "Senior Growth Marketing Executive",
+   "company": "Electric Car Scheme",
+   "location": "London, ENG, UK",
+   "salary_min": 40000.0,
+   "salary_max": 45000.0,
+   "salary_text": "£40,000–£45,000",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-23",
+   "url": "https://uk.indeed.com/viewjob?jk=029a4e19cf6ad3a4",
+   "description": "",
+   "apply_url": "https://jobs.employmenthero.com/application_jobs/c05d5904-684c-4343-b429-f5f3ea6e15ea/view?source=INDEED",
+   "company_size": "11 to 50",
+   "company_industry": "",
+   "key": "electric car scheme|senior growth marketing executive",
+   "sources": [
+    "indeed",
+    "linkedin"
+   ],
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4505922539"
+   ],
    "first_seen": "2026-12-23",
    "is_new": false
   },
@@ -1543,7 +1820,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Software Development",
    "key": "tencent|senior marketing manager",
    "sources": [
     "linkedin"
@@ -1762,7 +2039,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Personal Care Product Manufacturing",
+   "company_industry": "",
    "key": "designer parfums|brand manager",
    "sources": [
     "linkedin"
@@ -1861,7 +2138,7 @@
   {
    "title": "Marketing Manager, Merchant Funded Promotions",
    "company": "Deliveroo",
-   "location": "London, United Kingdom",
+   "location": "London, United Kingdom - Deliveroo",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -1869,14 +2146,14 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-17",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8494584",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8494442",
    "description": "",
    "key": "deliveroo|marketing manager merchant funded promotions",
    "sources": [
     "Deliveroo careers"
    ],
    "other_urls": [
-    "https://job-boards.greenhouse.io/deliveroo/jobs/8494442"
+    "https://job-boards.greenhouse.io/deliveroo/jobs/8494584"
    ],
    "first_seen": "2026-12-18",
    "is_new": false
