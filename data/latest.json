@@ -1,16 +1,37 @@
 {
- "generated_at": "2026-12-26T10:03:25.218108+00:00",
+ "generated_at": "2026-12-26T11:53:29.167784+00:00",
  "window_start": "2026-12-25",
  "counts": {
-  "raw": 657,
-  "after_filters": 40,
-  "new_in_window": 2,
+  "raw": 793,
+  "after_filters": 51,
+  "new_in_window": 6,
   "dropped": {
-   "title": 530,
-   "location": 3
+   "title": 587,
+   "location": 4
   }
  },
  "jobs": [
+  {
+   "title": "Global Marketing Manager - Stage & Screen",
+   "company": "Flight Centre",
+   "location": "London, UK",
+   "salary_min": 66065.31,
+   "salary_max": 66065.31,
+   "salary_text": "£66,065",
+   "salary_is_estimate": true,
+   "work_pattern": "",
+   "contract": "full_time",
+   "date_posted": "2026-12-26",
+   "url": "https://www.adzuna.co.uk/jobs/details/6021724349?utm_medium=api",
+   "description": "Global Marketing Manger Stage and Screen is the entertainment and sports travel specialist within the Flight Centre Travel Group (FCTG), trusted by some of the world’s most high-profile touring artists, athletes, production teams, and media companies. Our mission is simple: to make complex travel effortless - delivering tailored, agile solutions that help our clients perform at their peak, wherever the spotlight takes them. We understand the fast-paced, high-stakes nature of the creative and sp…",
+   "key": "flight centre|global marketing manager stage screen",
+   "sources": [
+    "adzuna"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-26",
+   "is_new": true
+  },
   {
    "title": "Local Marketing & Menu Management Executive",
    "company": "Keen",
@@ -20,14 +41,38 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-26",
    "url": "https://www.linkedin.com/jobs/view/4505281176",
-   "description": "Job Opportunity. Position: Local Marketing & Menu Management Executive. The RoleWe’re looking for a Local Marketing & Menu Management Executive to support Shake Shack’s growth and strengthen our brand presence across the UK. This role is a mix of creative local marketing and detailed menu management. You’ll work with landlords, communities, agencies, and cross-functional teams to deliver seamless campaigns, new openings, and menu changeovers.You’ll be a key connector between our Shacks, central marketing, design, supply chain, and operations, making sure our menus, partnerships, and local activations drive awareness, footfall, and brand love across every Shack.Key ResponsibilitiesMenu & Systems ManagementLead on Limited Time Menu (LTO) launches and changeovers, ensuring all digital and physical menu assets (delivery platforms, kiosks, digital boards, in-Shack menus) are updated accurately and on time.Conduct audits of digital and physical menu assets to ensure consistency and accuracy.Work with supply chain and allergen teams to ensure accuracy and compliance.Liaise with agencies, printers, and design partners to manage timelines and approvals.Local Partnerships & Community MarketingHelp to identify, develop and implement a localised marketing strategy that aligns with overall business goals.Build and manage partnerships with landlords, BIDs, charities, and local businesses.Support planning and execution of community events, collaborations, and pop-ups.Curate and deliver fun, hyper-local events and activations (e.g. padel club, dog days, run clubs etc.) that bring the community into the Shack experience.Support reporting following community events, collaborations and pop-ups, as well as hyper-local events and activations.Research and identify local marketing opportunities that drive brand visibility and sales.Manage Shack-specific offers and discounts (e.g. student platforms like UniDays, Emergency Workers, landlord apps/websites), keeping listings updated and consistent.Support insights reporting on Shack-specific offers and discounts, to support business performance.Sales-driving ActivitiesWork with Line-Manager to develop and implement local campaigns to increase in-Shack traffic and drive salesCreate Shack-specific offers, bundles or surprise-and-delight moments for key audience groupsPartner with operations to track sales uplift post-campaign or activationProvide insight into underperforming locations and work on targeted strategies to boost performanceNew Shack OpeningsSupport pre-opening marketing, menu and system setup, and launch events.Coordinate opening assets with agencies and landlords.Ensure consistent brand presence across digital and physical touchpoints.Campaigns & ActivationsDeliver elements of the UK marketing calendar, including seasonal LTOs, partnerships, and Shack-specific activations.Support campaign delivery across OOH, delivery platforms, and student channels.Manage artwork requests and signage briefs, keeping brand standards consistent.Support post-campaign reporting and learnings.General Marketing SupportMaintain organised asset libraries and campaign trackers.Provide occasional support for social, CRM, or copywriting tasks.Help ensure the Shack teams are informed and equipped with campaign comms.The Ingredients You’ll NeedExcellent organisational and project management skills.Confidence managing multiple stakeholders and deadlines.Strong communication skills and an eye for detail.Proactive, collaborative, and eager to learn.Experience working in a multi-site restaurant group is a plus.A real people person: enjoys building relationships and engaging with different stakeholders.A keen eye for detail and reviewing marketing collateral and content.Ability to work independently while thriving in a collaborative team environment.Core Behaviours:Customer FirstTrustEmpowermentImprove and InnovateOwnershipCollaborationBenefits:30% Discount in Shake ShackVitality Health Single CoverHealthshield Cashback SchemeEmployee Assistance Programme (EAP)Wagestream Financial tools25 days holiday excluding Bank HolidaysGreat culture and environmentCompany bonusContributory Pension PlanLong Service AwardSalary dependent on experience1. Strong communication skills. 2. Team player with positive attitude. 3. Experience in hospitality industry preferred. Join our dynamic team and be part of an exciting hospitality environment.Competitive package with excellent benefits including healthcare, retirement plans, and professional development opportunities.",
+   "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Hospitality",
+   "company_industry": "",
    "key": "keen|local marketing menu management executive",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-26",
+   "is_new": true
+  },
+  {
+   "title": "Performance Creative Strategist",
+   "company": "Quantum",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-26",
+   "url": "https://www.linkedin.com/jobs/view/4497527369",
+   "description": "**Our Company**\nAt Quantum, we connect brands with the right people at the right moment, wherever the decision happens.\n  \n  \nWe do it by understanding intent better than anyone else and building audiences that come back to us direct. Our growth is driven by data-driven affiliate marketing built for performance from day one. Every campaign is measurable, optimised in real time and designed to scale.\n  \n  \nWith in-house tech, full-stack analytics and a compliance-first mindset, we give our partners an edge in regulated and high-growth sectors. We’ve helped ambitious brands grow faster, smarter and globally.\n  \n  \n**The Role**\nOur Performance Marketing team is growing, and we’re looking for a Creative Strategist to join us in London.\n  \n  \nThis is a performance role for someone who lives at the intersection of creative, culture and data. You’ll work across all of ur markets and verticals, turning audience insight, platform trends and performance data into creative that drives measurable growth.\n  \n  \nYou’ll have real ownership. We want someone who can help us build a best-in-class creative testing engine: finding the insight, developing the hypothesis, shaping the concept, getting it produced, analysing what happened and making the next test better.\n  \n  \nWe’re not looking for someone to make ads prettier. We’re looking for someone obsessed with understanding why people stop, click and convert and who wants to test those ideas at speed.\n  \n  \nYou’ll work closely with our Performance Marketing and Creative teams, as well as creators and external partners. You’ll also be hands-on: comfortable briefing polished production when it matters, but equally happy picking up a phone or opening CapCut and getting a lo-fi prototype live when speed matters more.\n  \n  \n**Key Responsibilities**\n\n* Own creative experimentation - build and run the creative testing roadmap across Meta, TikTok, Snap and emerging channels, taking ideas from hypothesis → brief → production → analysis → learning.\n* Obsess over the customer - mine reviews, Reddit, competitor activity, customer research and performance data to understand the problems, motivations and objections behind the click.\n* Turn insight into ideas - develop personas, hooks, angles and concepts across different stages of customer awareness, rather than endlessly iterating the same offer-led creative.\n* Build our UGC and lo-fi engine - source and brief creators, shoot or prototype content yourself, edit when required and help us dramatically increase the diversity and velocity of what we test.\n* Live in the platforms - understand what feels native to Meta, TikTok and Snap, monitor trends and competitors continuously, and turn relevant opportunities into testable concepts quickly.\n* Turn data back into creative - use metrics such as hook rate, hold rate, CTR, CVR, CAC and win rate to understand why something worked, not simply whether it did.\n* Make our learning compound - maintain a clear testing and insights system, run creative retros and make sure successful patterns travel across channels, geographies and verticals.\n* Use AI aggressively and intelligently - apply generative AI, creative intelligence and production tools to accelerate research, ideation, prototyping and iteration without replacing the thinking behind the work.\n* Raise the creative capability of the whole team - bring outside thinking into Quantum, coach marketers on stronger creative briefs and work as the bridge between Performance Marketing and Creative.\n\n**About You**\n\n* You’ve spent 2+ years in creative strategy, performance creative, paid social or a closely related growth role, ideally within DTC, affiliate, agency or another performance-led environment.\n* You understand paid social commercially. You know the difference between content that gets attention and creative that ultimately acquires customers profitably.\n* You’re hands-on with UGC and lo-fi production. You can find creators, write scripts, brief effectively and use tools such as CapCut, Canva or similar to get an idea into market yourself.\n* You’re genuinely plugged into social platforms, culture and creative trends. You notice formats, hooks and behaviours before somebody sends you a deck about them.\n* You’re analytically curious. You’re comfortable interrogating performance data and translating it into the next creative hypothesis.\n* You have strong creative and messaging instincts - able to take messy customer insight and distil it into one simple, compelling idea.\n* You naturally experiment. You’d rather test a good hypothesis this week than debate the perfect answer for a month.\n* You’re excited by AI and emerging creative technology and are constantly looking for ways to make yourself and the people around you faster and better.\n* Experience in iGaming, finance, subscription or another regulated/performance-led vertical is useful, but not essential.\n* And finally, no ego. We want someone curious, ambitious and collaborative who gets excited by finding out they were wrong almost as much as finding a winner.\n\n**What You’ll Get**\n\n* Private Health Care (Vitality)\n* Hybrid Working (3 days in office)\n* Travel Insurance\n* Competitive Base Salary\n* Company Bonus Scheme\n* Paid for AI Subscription (Claude / ChatGPT / Gemini)\n* Market-Leading Training Programme\n* Recognition & Reward Scheme\n* Annual Company Conference\n* Regular Happy Hours & Team Lunches\n* Free Coffee, Drinks & Snacks\n\n**What’s the next step?**\nOur hiring process ensures we're recruiting the right people for the role. We ensure that people are as suitable for us as we are for them.\n  \n  \nIf you like the sound of what we're all about at Quantum and want to join a team where you can make an impact, please apply or contact us at careers@quantum.media.",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Advertising Services",
+   "key": "quantum|performance creative strategist",
    "sources": [
     "linkedin"
    ],
@@ -50,7 +95,7 @@
    "description": "**Blue Light Card. Individually great, together unstoppable**\nMost sales enablement roles ask you to maintain what's already there. This one asks you to build it.\n  \n  \nThis is a newly created role within Blue Light Card's B2B Marketing function, sitting within the Partnerships team and reporting to the Senior B2B Marketing Manager. There are strong foundations to build from, but the Sales Enablement capability itself is new, giving you real scope to shape the tools, programmes and ways of working that help Partnerships have better, more confident commercial conversations.\n  \n  \nYou'll own your programmes end-to-end, using performance data and commercial feedback to drive continuous improvement. It's a hands-on role with genuine ownership, and real space to shape what good looks like. If you'd rather build something than maintain something, this is worth a look.\n  \n  \n**What You'll Do**\n\n* Build the Sales Portal as the central hub for the Partnerships team, giving partner managers easy access to relevant collateral, objection handling, case studies, messaging guidance, and meeting preparation tools\n* Translate BLC’s B2B go-to-market strategy and commercial proposition into practical sales enablement that supports priority account and category activity and helps the Partnerships team have better, more confident conversations with partners\n* Own and deliver ongoing sales enablement and training for the Partnerships team, including onboarding, refresher sessions and the rollout of new tools, materials and approaches.\n* Develop and manage targeted partner communications through HubSpot and other channels, including taking ownership of the partner newsletter from planning and delivery through to measurement and improvement\n* Own commercial enablement activity around B2B events, coordinating team readiness, account preparation, partner communications, and post-event learning\n* Support the rollout of scalable long-tail partner communications and partner-facing reporting, managing workflows once the underlying approach is in place\n* Measure the performance and adoption of your programmes, using data and commercial feedback from Partnerships to identify what is working and where to improve\n* Build repeatable and scalable ways of working across sales enablement, partner communications, and GTM activation, drawing on live activity and stakeholder insight to raise the bar over time\n\n**What You'll Bring**\n\n* A background in sales enablement with direct, hands-on experience of building sales enablement tools, playbooks, content or programmes that support commercial conversations - not just directing others to produce them\n* Strong B2B experience, with a clear understanding of how proof points, tone, and approach differ from consumer marketing\n* Excellent written communication and content skills, with the ability to take complex commercial propositions and turn them into clear, practical materials that people actually use\n* Experience owning programmes end-to-end, from planning through to delivery, measurement, and optimisation, while managing multiple priorities without losing quality or momentum\n* Commercially minded, with a clear sense of how sales enablement and marketing activity connects to revenue outcomes\n* Comfortable working cross-functionally across commercial, marketing, and partnerships teams, and at ease operating with autonomy in a build-from-scratch environment\n* A genuine enthusiasm for AI tools and how they can improve marketing and enablement workflows\n* Experience delivering B2B or partner communications, campaigns or lifecycle activity, and familiarity with HubSpot specifically, would be a bonus but is not essential\n\n**Our Culture**\nOur mission is simple: make heroes happy. Our members are real-life heroes who keep us all safe, cared for, and thriving. It’s what gets us up in the morning, what makes us want to think bigger, and create something that truly matters. By focusing on their happiness, we create amazing experiences, deliver unrivalled discounts, innovative products, and world-class service.\n  \n  \nWe don’t just follow the usual path - we look for smarter, bolder ways to deliver real impact. We take ownership, move fast, and work shoulder to shoulder to build something special.\n  \n  \nWe promote hybrid working, and value in-person collaboration so encourage time in our offices – either the HQ in Leicestershire, or London, Holborn office. The frequency and office location will vary depending on the role and team. We aim to be flexible, but we aren’t able to offer fully remote working.\n  \n  \nBlue Light Card is an equal opportunities employer. We’re committed to building a diverse and inclusive team where different perspectives and experiences help us grow, innovate, and better reflect the communities we serve. We make recruiting decisions based on your experience and skills. In the event of a high number of applications, we’ll prioritise candidates who meet both the essential and desirable criteria for the role.\n  \n  \n**What We Offer**\n\n* 25 days annual leave plus public holidays and an additional day off for your birthday\n* A Moments that Matter day – one extra day of leave each year to use for something that matters to you\n* Buy and sell holiday scheme of up to 5 days\n* A volunteering/fundraising day – one paid day each year to give something back to the community\n* Annual company bonus scheme – linked to both company and individual performance\n* Your own Blue Light Card and exclusive access to thousands of discounts\n* Personal growth fund of £450 per year to invest in your development\n* Private Medical Insurance that includes cover for pre-existing conditions\n* Auto-enrolment pension scheme via salary sacrifice, with 100% of employer NI savings reinvested into your pension\n* Enhanced Maternity, Partner, Adoption and Shared Parental Leave\n* Healthcare cash-back plan\n* Colleague Assistance Programme – 24/7 confidential support whenever you need it\n* Hybrid working and flexibl",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Software Development",
    "key": "blue light card|sales enablement and partner marketing manager",
    "sources": [
     "linkedin"
@@ -60,8 +105,151 @@
    "is_new": true
   },
   {
-   "title": "Manager, Digital & Artist Communications",
-   "company": "Universal Music Group",
+   "title": "Senior Marketing Associate-Programmatic, Trade & Content Syndication",
+   "company": "Moody's Corporation",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-25",
+   "url": "https://www.linkedin.com/jobs/view/4498275367",
+   "description": "At Moody's, we unite the brightest minds to turn today’s risks into tomorrow’s opportunities. We do this by striving to create an inclusive environment where everyone feels welcome to be who they are—with the freedom to exchange ideas, think innovatively, and listen to each other and customers in meaningful ways. Moody’s is transforming how the world sees risk. As a global leader in ratings and integrated risk assessment, we’re advancing AI to move from insight to action—enabling intelligence that not only understands complexity but responds to it. We decode risk to unlock opportunity, helping our clients navigate uncertainty with clarity, speed, and confidence.\n  \n  \nIf you are excited about this opportunity but do not meet every single requirement, please apply! You still may be a great fit for this role or other open roles. We are seeking candidates who model our values: invest in every relationship, lead with curiosity, champion diverse perspectives, turn inputs into actions, and uphold trust through integrity.\n  \n  \n**Skills And Competencies**\n\n* Typically 4+ years' relevant experience in programmatic advertising or paid media buying\n* Experience delivering paid media in a complex enterprise B2B organisation or for enterprise B2B clients\n* Hands-on experience building, managing and optimising programmatic display campaigns in StackAdapt or a comparable demand-side platform (DSP)\n* Experience buying direct media, negotiating with media partners and managing partner relationships\n* Strong analytical skills and the ability to turn campaign and partner performance into clear recommendations\n* Strong attention to detail and clear communication when working with Strategists, marketing teams and external partners\n* Demonstrated proficiency in artificial intelligence concepts, with hands-on experience using AI tools to streamline workflows and enhance operational efficiency\n* Proven ability to implement AI-powered solutions to solve business challenges and demonstrates a growing awareness of AI risk management and a commitment to responsible and ethical AI use\n* Experience trafficking campaigns through Campaign Manager 360 and buying or managing B2B trade publication activity or working with content syndication providers is preferred\n* Experience in financial services, insurance, banking, risk, data, technology or another complex or regulated B2B sector is preffered\n\n**Education**\n\n* Bachelor's degree in marketing, technology, business or a related field, or equivalent relevant professional experience\n\n**Responsibilities**\nPlan, activate and optimise enterprise B2B programmatic display, direct media, trade publication and content syndication campaigns in support of Moody's Analytics segment and domain strategies.\n  \n  \n\n* Translate agreed segment or domain strategies and activation briefs into channel plans and media bookings\n* Build, launch and optimise programmatic display campaigns against agreed objectives and budgets\n* Negotiate and book direct media, and manage trade publication and content syndication partners through delivery\n* Coordinate launches, traffic campaigns through Campaign Manager 360 where required, and follow agreed quality-assurance processes\n* Monitor campaign and partner performance against agreed media and commercial outcomes, acting within agreed parameters and escalating material changes or delivery risks\n* Work with Paid Media Strategists on weekly performance updates, optimisation recommendations and channel analysis for segment or domain reporting\n* Document campaign learning and share recommendations to inform future plans and media strategies\n* Apply AI and automation within agreed workflows to improve the quality and efficiency of paid media delivery\n\n**About The Team**\nOur Digital Marketing team is responsible for driving digital demand generation, brand awareness and go-to-market strategy across Moody's Analytics. We partner closely with Segment Demand Strategy and Activation leads to execute programmes that support growth, deepen customer relationships and expand Moody's impact across its audience ecosystem. You will work with Paid Media Strategists and other marketing specialists to deliver campaigns for Moody's priority audiences across global markets.\n  \n  \nMoody’s is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability, protected veteran status, sexual orientation, gender expression, gender identity or any other characteristic protected by law.\n  \n  \nCandidates for Moody's Corporation may be asked to disclose securities holdings pursuant to Moody’s Policy for Securities Trading and the requirements of the position. Employment is contingent upon compliance with the Policy, including remediation of positions in those holdings as necessary.\n  \n  \nFor more information on the Securities Trading Program, please refer to the Securities Trading Policy on Moody’s Compliance Expo page\n  \n  \nPlease note: STP categories are assigned by the hiring teams and are subject to change over the course of an employee’s tenure with Moody’s.",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Financial Services",
+   "key": "moody s corporation|senior marketing associate programmatic trade content syndication",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-26",
+   "is_new": true
+  },
+  {
+   "title": "Senior Marketing Specialist, Client Experience Center Advisor",
+   "company": "NTT DATA, Inc.",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-25",
+   "url": "https://www.linkedin.com/jobs/view/4462546339",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "ntt data|senior marketing specialist client experience center advisor",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-26",
+   "is_new": true
+  },
+  {
+   "title": "B2B Marketing Activation Manager",
+   "company": "LIXIL",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-26",
+   "url": "https://www.linkedin.com/jobs/view/4490753200",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Manufacturing",
+   "key": "lixil|b2b marketing activation manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-14",
+   "is_new": false
+  },
+  {
+   "title": "B2B Marketing Lead",
+   "company": "My Money Matters",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-26",
+   "url": "https://www.linkedin.com/jobs/view/4498587538",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Financial Services",
+   "key": "my money matters|b2b marketing lead",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "title": "Content Adaptation Manager (Spanish Speaker)",
+   "company": "Novartis",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "contract",
+   "date_posted": "2026-12-26",
+   "url": "https://www.linkedin.com/jobs/view/4489237297",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Pharmaceutical Manufacturing",
+   "key": "novartis|content adaptation manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4489247501"
+   ],
+   "first_seen": "2026-11-12",
+   "is_new": false
+  },
+  {
+   "title": "Contract Marketing Manager, London",
+   "company": "Sofar Sounds",
+   "location": "London, UK",
+   "salary_min": 42000.0,
+   "salary_max": 63000.0,
+   "salary_text": "£42,000–£63,000",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "contract",
+   "date_posted": "2026-12-26",
+   "url": "https://www.adzuna.co.uk/jobs/details/6021733152?utm_medium=api",
+   "description": "",
+   "key": "sofar sounds|contract marketing manager",
+   "sources": [
+    "adzuna"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-25",
+   "is_new": false
+  },
+  {
+   "title": "Field Marketing Manager",
+   "company": "Navan",
    "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
@@ -70,16 +258,66 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-26",
-   "url": "https://www.linkedin.com/jobs/view/4490742285",
+   "url": "https://www.linkedin.com/jobs/view/4490797499",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Entertainment Providers",
-   "key": "universal music|manager digital artist communications",
+   "company_industry": "Artificial Intelligence",
+   "key": "navan|field marketing manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
+   "first_seen": "2026-11-14",
+   "is_new": false
+  },
+  {
+   "title": "Integrated Campaigns Manager - B2B SaaS",
+   "company": "Dext",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-26",
+   "url": "https://www.linkedin.com/jobs/view/4489823967",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "dext|integrated campaigns manager b2b saas",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-05",
+   "is_new": false
+  },
+  {
+   "title": "Manager, Digital & Artist Communications",
+   "company": "Universal Music Group UK",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-26",
+   "url": "https://www.linkedin.com/jobs/view/4490736565",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Musicians",
+   "key": "universal music|manager digital artist communications",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4490742285"
+   ],
    "first_seen": "2026-11-14",
    "is_new": false
   },
@@ -122,7 +360,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Spectator Sports",
+   "company_industry": "",
    "key": "dazn|marketing manager global boxing",
    "sources": [
     "linkedin"
@@ -140,7 +378,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-26",
    "url": "https://www.linkedin.com/jobs/view/4483138022",
    "description": "",
@@ -153,6 +391,81 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-15",
+   "is_new": false
+  },
+  {
+   "title": "Online Manager, Brand.com",
+   "company": "The Estée Lauder Companies",
+   "location": "London, ENG, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-26",
+   "url": "https://uk.indeed.com/viewjob?jk=515d0a3ab4181692",
+   "description": "",
+   "apply_url": "https://careers.elcompanies.com/careers/job/1168277050964?utm_source=indeed&domain=elcompanies.com",
+   "company_size": "10,000+",
+   "company_industry": "Consumer Goods And Services",
+   "key": "est e lauder companies|online manager brand com",
+   "sources": [
+    "indeed",
+    "linkedin"
+   ],
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4505242558"
+   ],
+   "first_seen": "2026-12-25",
+   "is_new": false
+  },
+  {
+   "title": "Personal Brand Lead",
+   "company": "Humanoid",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-26",
+   "url": "https://www.linkedin.com/jobs/view/4481316708",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Robotics Engineering",
+   "key": "humanoid|personal brand lead",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-13",
+   "is_new": false
+  },
+  {
+   "title": "Principal Marketing Specialist, CXC Briefing Advisor",
+   "company": "NTT DATA, Inc.",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-26",
+   "url": "https://www.linkedin.com/jobs/view/4462541419",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "IT Services and IT Consulting",
+   "key": "ntt data|principal marketing specialist cxc briefing advisor",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-14",
    "is_new": false
   },
   {
@@ -180,6 +493,30 @@
    "is_new": false
   },
   {
+   "title": "Social Creative Manager,  Brand Creative Studio, EMEA",
+   "company": "Netflix",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-26",
+   "url": "https://www.linkedin.com/jobs/view/4495799716",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Entertainment Providers",
+   "key": "netflix|social creative manager brand creative studio emea",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-05",
+   "is_new": false
+  },
+  {
    "title": "Brand & Event Manager UK",
    "company": "Simonelli Group",
    "location": "London, England, UK",
@@ -201,30 +538,6 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-13",
-   "is_new": false
-  },
-  {
-   "title": "Content Adaptation Manager (Mandarin Speaker)",
-   "company": "Novartis",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "contract",
-   "date_posted": "2026-12-25",
-   "url": "https://www.linkedin.com/jobs/view/4489247501",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "novartis|content adaptation manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-12",
    "is_new": false
   },
   {
@@ -260,13 +573,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-25",
    "url": "https://www.linkedin.com/jobs/view/4506354711",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Broadcast Media Production and Distribution",
+   "company_industry": "",
    "key": "gb news|deputy content editor",
    "sources": [
     "linkedin"
@@ -444,33 +757,6 @@
    "is_new": false
   },
   {
-   "title": "Online Manager, Brand.com",
-   "company": "The Estée Lauder Companies",
-   "location": "London, ENG, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-25",
-   "url": "https://uk.indeed.com/viewjob?jk=515d0a3ab4181692",
-   "description": "",
-   "apply_url": "https://careers.elcompanies.com/careers/job/1168277050964?utm_source=indeed&domain=elcompanies.com",
-   "company_size": "10,000+",
-   "company_industry": "Consumer Goods And Services",
-   "key": "est e lauder companies|online manager brand com",
-   "sources": [
-    "indeed",
-    "linkedin"
-   ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4505242558"
-   ],
-   "first_seen": "2026-12-25",
-   "is_new": false
-  },
-  {
    "title": "Product Marketing Manager - GraphAware Solutions",
    "company": "Neo4j",
    "location": "London Area, UK",
@@ -535,30 +821,6 @@
    "company_size": "",
    "company_industry": "Software Development",
    "key": "quantexa|sr content marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-12",
-   "is_new": false
-  },
-  {
-   "title": "Sr. Product Marketing Manager - Hedge Funds",
-   "company": "Clearwater Analytics",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-25",
-   "url": "https://www.linkedin.com/jobs/view/4488253304",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Software Development",
-   "key": "clearwater analytics|sr product marketing manager hedge funds",
    "sources": [
     "linkedin"
    ],
@@ -632,7 +894,7 @@
   {
    "title": "Marketing Manager, Merchant Funded Promotions",
    "company": "Deliveroo",
-   "location": "London, United Kingdom",
+   "location": "London, United Kingdom - Deliveroo",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -640,14 +902,14 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-17",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8494584",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8494442",
    "description": "",
    "key": "deliveroo|marketing manager merchant funded promotions",
    "sources": [
     "Deliveroo careers"
    ],
    "other_urls": [
-    "https://job-boards.greenhouse.io/deliveroo/jobs/8494442"
+    "https://job-boards.greenhouse.io/deliveroo/jobs/8494584"
    ],
    "first_seen": "2026-12-18",
    "is_new": false
