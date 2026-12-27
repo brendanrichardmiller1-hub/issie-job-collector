@@ -1,8 +1,7 @@
-# Jobs collected 2026-12-26 (6 new)
+# Jobs collected 2026-12-27 (5 new)
 
-- **Global Marketing Manager - Stage & Screen** — Flight Centre — £66,065 (estimate) — London, UK — posted 2026-12-26 — adzuna — https://www.adzuna.co.uk/jobs/details/6021724349?utm_medium=api
-- **Local Marketing & Menu Management Executive** — Keen — salary not stated — London, England, UK — posted 2026-12-26 — linkedin — https://www.linkedin.com/jobs/view/4505281176
-- **Performance Creative Strategist** — Quantum — salary not stated — London Area, UK — posted 2026-12-26 — linkedin — https://www.linkedin.com/jobs/view/4497527369
-- **Sales Enablement and Partner Marketing Manager** — Blue Light Card — salary not stated — London, England, UK — posted 2026-12-25 — linkedin — https://www.linkedin.com/jobs/view/4471948466
-- **Senior Marketing Associate-Programmatic, Trade & Content Syndication** — Moody's Corporation — salary not stated — London, England, UK — posted 2026-12-25 — linkedin — https://www.linkedin.com/jobs/view/4498275367
-- **Senior Marketing Specialist, Client Experience Center Advisor** — NTT DATA, Inc. — salary not stated — London, England, UK — posted 2026-12-25 — linkedin — https://www.linkedin.com/jobs/view/4462546339
+- **Consultant, Creative Strategy** — PPT Consulting — salary not stated — London, England, UK — posted 2026-12-27 — linkedin — https://www.linkedin.com/jobs/view/4505296808
+- **Affiliate Partnerships Executive, Europe & Middle East** — IG Group — salary not stated — City Of London, England, UK — posted 2026-12-26 — linkedin — https://www.linkedin.com/jobs/view/4488944814
+- **Content Marketing Manager** — Autonomous Minds — salary not stated — London Area, UK — posted 2026-12-26 — linkedin — https://www.linkedin.com/jobs/view/4506608190
+- **Creative Operations Lead EMEA (m/w/d)** — Arc'teryx Equipment — salary not stated — London, England, UK — posted 2026-12-26 — linkedin — https://www.linkedin.com/jobs/view/4498537516
+- **Marketing Manager** — Bharat Digital Limited — £50,100 — London, ENG, UK — posted 2026-12-26 — indeed — https://uk.indeed.com/viewjob?jk=b23a3fe93ec47d54
