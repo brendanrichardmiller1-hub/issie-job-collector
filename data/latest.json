@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28T11:35:13.558772+00:00",
+ "generated_at": "2026-12-28T14:45:57.743279+00:00",
  "window_start": "2026-12-27",
  "counts": {
-  "raw": 609,
-  "after_filters": 36,
+  "raw": 671,
+  "after_filters": 34,
   "new_in_window": 3,
   "dropped": {
-   "title": 488,
-   "salary": 2,
+   "title": 546,
+   "salary": 1,
    "location": 3
   }
  },
@@ -51,7 +51,7 @@
    "description": "**POSITION:**\nEU Marketing Manager\n  \n  \n**DEPARTMENT:**\nMarketing\n  \n  \n**CONTRACT TYPE:**\nPermanent\n  \n  \n**LOCATION:**\nHigh Street Kensington, London\n  \n  \n**REPORTS TO:**\nHead of Marketing & PR, Europe\n  \n  \n**PURPOSE OF THE ROLE**\nWe are looking for an entrepreneurial and dynamic EU Marketing Manager to drive the growth and desirability of\n**OLEHENRIKSEN**\nacross European markets, with a particular focus on Douglas and the German market.\n  \n  \nReporting to the Head of Marketing & PR, Europe, this role will be responsible for translating global brand strategy into locally relevant, commercially impactful marketing plans that build brand awareness, accelerate consumer recruitment and drive retail performance.\n  \n  \nOperating within a highly competitive and fast-evolving beauty landscape, the successful candidate will demonstrate an entrepreneurial mindset, identifying innovative and cost-effective ways to maximise brand visibility, unlock retailer opportunities and deliver a strong ROI.\n  \n  \nThe ideal candidate will combine strategic thinking with hands-on execution, bringing a strong understanding of the European beauty landscape, exceptional retailer relationship management and the ability to work autonomously in a fast-paced environment.\n  \n  \n**Job Responsibilities**\n**MAIN RESPONSIBILITIES**\n**Brand & Campaign Management**\n\n* Own the development and execution of locally relevant marketing plans across European markets, supporting both new product launches and the growth of the core portfolio.\n* Identify creative, high-impact marketing opportunities that maximise brand visibility and consumer engagement within available budgets.\n* Act as the regional brand lead for launch calendars, NPD, assortment, marketing assets and sampling requirements.\n* Define campaign objectives, KPIs, budgets and channel strategies, overseeing execution across retail media, paid social, consumer activations and trade marketing.\n* Develop compelling campaign launch decks, retailer strategy presentations and activation proposals.\n* Oversee the implementation of VM guidelines, ensuring best-in-class brand representation across physical and digital retail environments.\n* Monitor campaign effectiveness, translating insights and learnings into actionable recommendations for future activity.\n\n**Strategy & Local Market Relevance**\n\n* Translate global brand strategies and creative toolkits into locally relevant marketing executions, balancing global brand consistency with individual market needs.\n* Act as the key regional marketing point of contact, communicating local priorities, market insights and commercial opportunities.\n* Develop a strong understanding of European consumer behaviours, beauty trends and the competitive landscape, with a particular focus on Germany.\n* Proactively identify gaps in the global marketing strategy and champion locally relevant initiatives that support regional growth.\n* Monitor competitor activity, pricing, promotional strategies and emerging trends to inform local marketing and commercial decisions.\n\n**Retailer & Trade Marketing**\n\n* Own and develop strong strategic relationships with European retail marketing partners, with Douglas as a key priority.\n* Proactively negotiate and unlock incremental marketing opportunities, leveraging retailer-owned channels, value-added placements and complimentary brand exposure.\n* Maximise brand visibility and productivity across both brick-and-mortar and e-commerce environments.\n* Regularly review retailer performance, identifying opportunities to accelerate sell-out, improve productivity and grow market share.\n\n**Budget Management & Forecasting**\n\n* In partnership with the Head of Marketing & PR, develop and manage annual regional marketing budgets, ensuring investment is strategically prioritised.\n* Demonstrate strong commercial acumen and resourcefulness, maximising the impact of available budgets and identifying efficiencies across markets.\n* Maintain accurate budget trackers, proactively identifying risks, efficiencies and opportunities to reinvest.\n* Own regional marketing forecasting requirements across NPD, sampling, gifting and promotional activities, in collaboration with commercial and supply chain teams.\n\n**PR, Influencer & Cross-Functional Collaboration**\n\n* Partner with the Head of Marketing to amplify brand awareness through PR, influencer marketing, gifting and consumer experiences.\n* Identify locally relevant creator partnerships and cost-effective amplification opportunities that build brand credibility and desirability.\n\n**Profile**\nPERSON SPECIFICATION 6+ years relevant experience; beauty industry/brand experience. Fluency in German (spoken) is strongly preferred. Experience working with European retail partners, ideally with knowledge of the German market. Strong organisational and time management skills; proven experience in launching and managing marketing plans in a retail environment. Ability to cultivate strong partnerships across cross-functional teams; experience working with global head offices preferred. Proficient in Microsoft Office applications (Excel, Word, PowerPoint). Creative thinker and proactive, resourceful problem solver. Highly organised with excellent attention to detail in task management and budget tracking.",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Personal Care Product Manufacturing",
    "key": "kendo brands|eu marketing manager",
    "sources": [
     "linkedin"
@@ -85,6 +85,30 @@
    "is_new": true
   },
   {
+   "title": "Editorial and Content Manager",
+   "company": "Royal College of Paediatrics and Child Health (RCPCH)",
+   "location": "City Of London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "parttime",
+   "date_posted": "2026-12-28",
+   "url": "https://www.linkedin.com/jobs/view/4499242520",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Non-profit Organizations",
+   "key": "royal college of paediatrics and child health|editorial and content manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-07",
+   "is_new": false
+  },
+  {
    "title": "GroupCo - Product Marketing Manager",
    "company": "Aries Global",
    "location": "London, England, UK",
@@ -99,7 +123,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Technology, Information and Internet",
    "key": "aries global|groupco product marketing manager",
    "sources": [
     "linkedin"
@@ -136,9 +160,9 @@
    "title": "Marketing Manager",
    "company": "BMS Performance",
    "location": "London, England, UK",
-   "salary_min": 50000.0,
-   "salary_max": 55000.0,
-   "salary_text": "£50,000–£55,000",
+   "salary_min": 40000.0,
+   "salary_max": 48000.0,
+   "salary_text": "£40,000–£48,000",
    "salary_is_estimate": false,
    "work_pattern": "",
    "contract": "fulltime",
@@ -147,7 +171,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Events Services",
    "key": "bms performance|marketing manager",
    "sources": [
     "linkedin"
@@ -173,7 +197,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Spectator Sports",
    "key": "dazn|marketing manager global boxing",
    "sources": [
     "linkedin"
@@ -279,30 +303,6 @@
    "is_new": false
   },
   {
-   "title": "Brand Manager",
-   "company": "Edgewell Personal Care",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4490758601",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Personal Care Product Manufacturing",
-   "key": "edgewell personal care|brand manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-14",
-   "is_new": false
-  },
-  {
    "title": "Brand Manager : Luxury Hospitality Brands",
    "company": "TipTopJob",
    "location": "Hackney, England, UK",
@@ -317,7 +317,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Advertising Services",
    "key": "tiptopjob|brand manager luxury hospitality brands",
    "sources": [
     "linkedin"
@@ -341,7 +341,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Wellness and Fitness Services",
    "key": "padium|marketing activations manager",
    "sources": [
     "linkedin"
@@ -365,37 +365,13 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Technology, Information and Internet",
+   "company_industry": "",
    "key": "minut|marketing manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-27",
-   "is_new": false
-  },
-  {
-   "title": "Product Marketing Lead",
-   "company": "Kernel",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4472308013",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "kernel|product marketing lead",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-14",
    "is_new": false
   },
   {
@@ -413,7 +389,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Appliances, Electrical, and Electronics Manufacturing",
    "key": "easee|product marketing manager",
    "sources": [
     "linkedin"
@@ -447,27 +423,27 @@
    "is_new": false
   },
   {
-   "title": "Senior Manager, Content (12m FTC)",
-   "company": "Checkout.com",
+   "title": "Sales And Marketing Executive",
+   "company": "Ace Lifestyle Creation",
    "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "contract",
    "date_posted": "2026-12-27",
-   "url": "https://www.linkedin.com/jobs/view/4488947773",
+   "url": "https://www.linkedin.com/jobs/view/4505526560",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Financial Services",
-   "key": "checkout com|senior manager content",
+   "company_industry": "Education",
+   "key": "ace lifestyle creation|sales and marketing executive",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-11-14",
+   "first_seen": "2026-12-04",
    "is_new": false
   },
   {
@@ -539,7 +515,7 @@
   {
    "title": "Marketing Manager, Merchant Funded Promotions",
    "company": "Deliveroo",
-   "location": "London, United Kingdom",
+   "location": "London, United Kingdom - Deliveroo",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -547,14 +523,14 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-17",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8494584",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8494442",
    "description": "",
    "key": "deliveroo|marketing manager merchant funded promotions",
    "sources": [
     "Deliveroo careers"
    ],
    "other_urls": [
-    "https://job-boards.greenhouse.io/deliveroo/jobs/8494442"
+    "https://job-boards.greenhouse.io/deliveroo/jobs/8494584"
    ],
    "first_seen": "2026-12-18",
    "is_new": false
@@ -662,27 +638,6 @@
    ],
    "other_urls": [],
    "first_seen": "2026-12-17",
-   "is_new": false
-  },
-  {
-   "title": "Marketing Executive",
-   "company": "Deliveroo",
-   "location": "London, United Kingdom - Deliveroo",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-11-26",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8418964",
-   "description": "",
-   "key": "deliveroo|marketing executive",
-   "sources": [
-    "Deliveroo careers"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-26",
    "is_new": false
   },
   {
