@@ -1,6 +1,6 @@
-# Jobs collected 2026-12-27 (4 new)
+# Jobs collected 2026-12-28 (4 new)
 
-- **Brand Manager, Live Events & Sports Marketing, Prime Video International** — MAGMAS — salary not stated — London Area, UK — posted 2026-12-27 — linkedin — https://www.linkedin.com/jobs/view/4506635413
-- **Brand Manager, Live Events & Sports Marketing, Prime Video International** — Amazon Digital UK Limited — £37,313 (estimate) — London, UK — posted 2026-12-27 — adzuna — https://www.adzuna.co.uk/jobs/details/6022579326?utm_medium=api
-- **Content Marketing Manager** — Autonomous Minds — salary not stated — London Area, UK — posted 2026-12-26 — linkedin — https://www.linkedin.com/jobs/view/4506608190
-- **Marketing Manager** — Bharat Digital Limited — £50,100 — London, ENG, UK — posted 2026-12-26 — indeed — https://uk.indeed.com/viewjob?jk=b23a3fe93ec47d54
+- **Campaign Executive** — Acast — salary not stated — London, ENG, UK — posted 2026-12-28 — indeed — https://uk.indeed.com/viewjob?jk=85070b9d5c62e97b
+- **Digital Marketing Specialist** — Salt Search — £46,800–£52,000 — London, UK — posted 2026-12-28 — adzuna — https://www.adzuna.co.uk/jobs/details/6023138402?utm_medium=api
+- **EU Marketing Manager** — Kendo Brands, Inc. — salary not stated — London, England, UK — posted 2026-12-28 — linkedin — https://www.linkedin.com/jobs/view/4506678496
+- **PR and Marketing Executive** — PPHE Hotel Group — £33,653 — London, ENG, UK — posted 2026-12-28 — indeed, adzuna — https://uk.indeed.com/viewjob?jk=c30ae3d0aae79d02
