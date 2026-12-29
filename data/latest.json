@@ -1,14 +1,13 @@
 {
- "generated_at": "2026-12-29T08:24:24.320272+00:00",
+ "generated_at": "2026-12-29T11:01:22.778512+00:00",
  "window_start": "2026-12-28",
  "counts": {
-  "raw": 834,
-  "after_filters": 45,
-  "new_in_window": 7,
+  "raw": 743,
+  "after_filters": 55,
+  "new_in_window": 11,
   "dropped": {
-   "title": 609,
-   "salary": 3,
-   "location": 4
+   "title": 530,
+   "location": 3
   }
  },
  "jobs": [
@@ -37,6 +36,51 @@
    "is_new": true
   },
   {
+   "title": "Comms Manager",
+   "company": "Omnea",
+   "location": "London, UK",
+   "salary_min": 53654.41,
+   "salary_max": 53654.41,
+   "salary_text": "£53,654",
+   "salary_is_estimate": true,
+   "work_pattern": "",
+   "contract": "full_time",
+   "date_posted": "2026-12-29",
+   "url": "https://www.adzuna.co.uk/jobs/details/6024393147?utm_medium=api",
+   "description": "Our Mission: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes that: our agents capture requests, route approvals, onboard suppliers, flag risk and track every renewal, while anyone in the business can ask a question and get an answer grounded in their own company’s data. Buying becomes painless for everyone, procurement gets a seat at the t…",
+   "key": "omnea|comms manager",
+   "sources": [
+    "adzuna"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-29",
+   "is_new": true
+  },
+  {
+   "title": "Marketing Executive (Portuguese)",
+   "company": "BMS Performance",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-29",
+   "url": "https://www.linkedin.com/jobs/view/4505845980",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "bms performance|marketing executive",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-29",
+   "is_new": true
+  },
+  {
    "title": "Marketing Manager - London",
    "company": "Eskimoz",
    "location": "London, England, UK",
@@ -51,7 +95,7 @@
    "description": "**The role**\n\nAs Marketing Manager, you own the pipeline of Eskimoz UK across the UK and US markets. You build and run the growth engine that brings in new clients, combining organic, paid and outreach.\n\nYou report directly to the MD of Eskimoz UK. This is a hands-on role: you design the strategy and you execute it.\n\nWhat you will do\n\n* Build and own the growth strategy for Eskimoz UK on the UK and US markets, with clear pipeline and revenue targets.\n* Drive organic acquisition: our own SEO and GEO visibility, content, thought leadership and LinkedIn presence.\n* Run paid acquisition (Google Ads, LinkedIn Ads and others) with a strict focus on cost per qualified lead.\n* Set up and scale outbound: targeting, sequences, multichannel outreach and partnerships.\n* Test fast: launch experiments, measure them, double down on what works and kill what doesn't.\n* Work hand in hand with sales to turn leads into signed clients and improve conversion at every stage.\n* Work closely with our PR agency\n* Develop partnership with the ecosystem\n* Track and report growth KPIs (leads, pipeline, CAC, conversion rates) to the CEO.\n\n**The ideal profile**\n\nWe want someone smart and resourceful, who finds the shortest path to results and doesn't wait for a playbook.\n\n* Proven track record in growth or demand generation, ideally in a B2B services business, an agency or a SaaS company.\n* Solid hands-on knowledge of the three growth levers: organic, paid and outreach.\n* Experience with the UK market; knowledge of the US market is a strong plus.\n* Data-driven: you are comfortable with analytics, attribution and CRM tools.\n* At ease with AI and automation tools to move faster.\n* Excellent written English and a strong sense of ownership.\n* A good understanding of Search (SEO, SEA, GEO) is a plus.\n\nWhat we offer\n\n* A key role with direct impact on the trajectory of Eskimoz in the UK and the US.\n* Direct reporting line to the group CEO and real autonomy on strategy and budget.\n* The backing of a 300+ person European group, its expertise and its proprietary tools.\n* A competitive and flexible package for the right profile, with variable pay tied to growth results.\n\n**Recruitment process**\n\nSend your CV and a few lines on the growth result you are most proud of. The process runs in three meetings:\n\n1. HR: a first conversation on your background, motivations and expectations.\n2. CEO of Eskimoz UK: a deep dive into your growth experience and how you would approach the UK and US markets.\n3. CEO of the Eskimoz Group: a final meeting on the vision, the ambition for the UK agency and how you would fit in.",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Advertising Services",
+   "company_industry": "",
    "key": "eskimoz|marketing manager",
    "sources": [
     "linkedin"
@@ -61,8 +105,29 @@
    "is_new": true
   },
   {
-   "title": "Marketing Specialist - EMEA",
-   "company": "Strategic Staffing Solutions",
+   "title": "Partner Marketing Manager",
+   "company": "Omnea",
+   "location": "London, UK",
+   "salary_min": 65554.38,
+   "salary_max": 65554.38,
+   "salary_text": "£65,554",
+   "salary_is_estimate": true,
+   "work_pattern": "",
+   "contract": "full_time",
+   "date_posted": "2026-12-29",
+   "url": "https://www.adzuna.co.uk/jobs/details/6024393410?utm_medium=api",
+   "description": "Our Mission: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes that: our agents capture requests, route approvals, onboard suppliers, flag risk and track every renewal, while anyone in the business can ask a question and get an answer grounded in their own company’s data. Buying becomes painless for everyone, procurement gets a seat at the t…",
+   "key": "omnea|partner marketing manager",
+   "sources": [
+    "adzuna"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-29",
+   "is_new": true
+  },
+  {
+   "title": "Senior Brand Manager",
+   "company": "The HEINEKEN Company",
    "location": "London Area, UK",
    "salary_min": null,
    "salary_max": null,
@@ -71,12 +136,12 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-29",
-   "url": "https://www.linkedin.com/jobs/view/4505943240",
-   "description": "We are seeking a Marketing professional to support the planning and execution of marketing initiatives for a leading Asset Management business across the EMEA institutional market.\n\nThe role will focus primarily on the UK market, supporting institutional clients including pension funds, endowments, foundations, sovereign wealth funds and insurers, with occasional exposure to other EMEA regions.\n\nWorking closely with sales, investment, product strategy and wider marketing teams, you will coordinate integrated marketing campaigns, events, sponsorships and content initiatives to drive business growth and client engagement.\n\n***The role is initial 10 months contract with a high chance for extension or conversion to permanent role!***\n\n**Key Responsibilities:**\n\n* Support the planning and execution of integrated marketing strategies and campaigns.\n* Coordinate lead generation and client retention campaigns across digital, media and in-person channels.\n* Support the planning and delivery of industry events, conferences and sponsorships.\n* Coordinate marketing content, including editorial calendars, sales collateral, social media and website updates.\n* Track campaign performance, compile reports and provide insights on marketing effectiveness and ROI.\n* Work collaboratively with internal stakeholders across marketing, sales, communications and investment teams.\n* Ensure all marketing activities comply with regulatory and internal risk guidelines.\n\n**Must-Have Requirements:**\n\n* 2-4 years' experience in marketing, ideally with exposure to events and campaign execution.\n* Strong project management and organisational skills.\n* Excellent written and verbal communication skills.\n* Experience coordinating multiple projects and stakeholders simultaneously.\n* Proactive, detail-oriented and able to work in a fast-paced environment.\n\n**Nice to Have:**\n\n* Experience within financial services, asset management or a B2B environment.\n* Hospitality or customer service background, demonstrating strong client-facing and relationship management skills.\n* Exposure to event management, sponsorships or integrated marketing campaigns.\n\n**Proposed salary is £300 per day umbrella / inside IR35.**\n\n***Interested? Apply and let's talk!***",
+   "url": "https://www.linkedin.com/jobs/view/4505875308",
+   "description": "**Senior Brand Manager – Fixed Term Contract**\n\n**Salary: £80,000 - £90,000 depending on experience, plus 15% flexible benefits allowance, annual bonus, and benefits listed below**\n\n**Function: Marketing**\n\n**Location: London (nr. Oxford Street), a mix of office and home working**\n\n**Contract: FTC – 12 Months**\n\n**Application Closing Date: 12th January 2027. Please note, that we may close vacancies early when we receive significant numbers of applications, so don’t delay!**\n\nWe’re proud to be the UK’s leading pub, cider and beer company, with a standout portfolio of much-loved beer and cider brands and an ambition to keep raising the bar.\n\n**The role:**\n\nWe’re looking for an outstanding Senior Brand Manager to join our Marketing team, working on one of our iconic beer or cider brands, shaping how millions of consumers experience it every day. This is a high-profile, high-impact role at the heart of our growth agenda, offering the opportunity to lead some of our most important commercial and brand battles.\n\nReporting into a Marketing Manager, you’ll be a passionate, creative and consumer-centric marketer who thrives on building brands, influencing stakeholders and turning insight into action.\n\n**What you’ll be responsible for**\n\n* Developing and leading the local brand strategy.\n* Partnering with broader Marketing functions on research, innovation, media and activation to ensure holistic brand strategy and planning.\n* Owning the annual brand plan and delivering initiatives that drive commercial and brand targets.\n* Bringing brand positioning to life through meticulous and consistent execution across all touchpoints.\n* Leading brand communications and owning the end-to-end communications strategy.\n* Managing multi-million-pound media investment in collaboration with our media agency and in-house, data-driven media organisation.\n* Partnering with Commerce functions to deliver leading revenue growth strategies and ensuring delivery of in-market execution against brand strategies.\n* Building strong agency partnerships to deliver competitive advantage through seamless ABTL integration.\n* Tracking and reporting brand performance (volume, value, share and spend), turning insight into clear, prioritised action plans.\n\n**About you:**\n\nYou’re a curious, consumer-focused marketer who loves building brands and turning insight into action. You’re comfortable owning big decisions, influencing across teams, and balancing long-term brand thinking with short-term commercial impact. You bring energy to your work, ask great questions, and know how to move things forward, even when the path isn’t perfectly mapped out.\n\n**You’ll also bring:**\n\n* At least 10 years’ experience in brand marketing\n* A strong track record in developing consumer-centric brand plans across all marketing disciplines.\n* The confidence and credibility to influence a broad range of stakeholders, including at a senior level.\n* Sound judgement and decision-making skills, with the ability to know when to shift from analysis to action.\n* A collaborative mindset, with the ability to work effectively across global, commercial and agency partners.\n\n**Why you’ll enjoy it here:**\n\nThis is a high-profile role with real ownership. You’ll be trusted to make the tough calls, balancing long-term brand equity with short-term growth, and encouraged to stay curious, consumer-obsessed and agile as you go.\n\nYou’ll work in a team that’s ambitious, collaborative and supportive, where development is taken seriously, ideas are welcomed, and enjoyment is part of the culture. Expect pace, challenge, plenty of opportunity to stretch yourself, alongside the satisfaction of seeing your work enjoyed by millions!\n\n**Our Ways of Working**\n\nOur office sites operate a hybrid model. You’ll spend Tuesdays, Thursdays and one other day in the office and two days from home, although but you’re more than welcome to come and work from the office on those days too.\n\n**Our Benefits:**\n\nIn addition to your base salary, you’ll also receive:\n\n* Discretionary Annual bonus\n* Benefits Allowance (15% of base salary)\n* Company funded Private Medical Healthcare\n* Double matched pension contributions (up to 10%)\n* 35 days holiday (with the opportunity to buy/sell)\n* A monthly case of our delicious ciders and beers!\n* Exciting opportunities to develop your career\n\nYou’ll also get the opportunity to join our colleague networks, in which people from across the business connect to help champion diversity, equity and inclusion, ensuring we’re continuing to give people a voice.\n\n**The application**\n\nIf you like what you’ve read and are ready to brew a better career with us, let’s get going! We may close vacancies early where we receive lots of applications, so don’t delay!\n\nIf you need any adjustments made to support your application, for example if you require information in different formats, or if you have any accessibility issues, then we’re more than happy to review our processes – please feel free to get in touch with us at recruitment@heineken.co.uk.\n\nYou might feel that you don’t meet every single requirement for this role, and that’s okay – we all need the opportunity to develop and untap our full potential. If this advert’s piqued your interest, we’d encourage you to submit an application rather than ruling yourself out. You never know – you may be exactly what we’re looking for!\n\n**Who we are**\n\nWe’re the world’s most international brewer and the name behind a host of brilliant beers and ciders, from Birra Moretti, to Strongbow, to Cruzcampo and many more.\n\nIt’s a fantastic time to join us. We’re leading the way in low and no alcohol innovation, pioneering new technologies to meet our ambitious environmental goals and investing in our pubs to keep them at the centre of their communities.\n\nWhen you join us, we’ll back you to reach your full potential. You’ll enjoy unique development opportunities, unforgettable experiences and a reward package that goes far beyond the salary you rece",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "IT Services and IT Consulting",
-   "key": "strategic staffing solutions|marketing specialist emea",
+   "company_industry": "",
+   "key": "heineken company|senior brand manager",
    "sources": [
     "linkedin"
    ],
@@ -112,6 +177,30 @@
    "is_new": true
   },
   {
+   "title": "Social Media Marketing Manager",
+   "company": "mane haghighi",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-29",
+   "url": "https://www.linkedin.com/jobs/view/4507008710",
+   "description": "About Mane Haghighi\n  \n  \nMane Haghighi is an educational and personal development organization led by Faraz Ghoorchian, focused on self-awareness, personal growth, and transformative education through workshops, courses, events, and digital content.\n  \n  \nWe are looking for a creative, strategic, and results-driven Social Media Manager to join our growing media team.\n  \n  \nKey Responsibilities\n  \n  \n- Develop and implement social media strategies across multiple platforms.\n  \n- Manage content calendars and publishing schedules.\n  \n- Coordinate content creators, video editors, designers, and social media administrators.\n  \n- Develop creative campaigns to increase brand awareness, audience engagement, and organic growth.\n  \n- Monitor social media performance and prepare analytical reports.\n  \n- Identify emerging trends and new content opportunities.\n  \n- Maintain a consistent brand identity across digital platforms.\n  \n- Collaborate with marketing and sales teams to achieve organizational goals.\n  \n  \nQualifications\n  \n  \n- Proven experience in social media management.\n  \n- Strong understanding of Instagram, YouTube, TikTok, LinkedIn, X, and Telegram.\n  \n- Knowledge of content strategy, social media algorithms, and analytics.\n  \n- Strong leadership, communication, and organizational skills.\n  \n- Creativity, attention to detail, and a results-oriented mindset.\n  \n- Ability to manage multiple projects and meet deadlines.\n  \n- Fluency in Persian.\n  \n- Interest in personal development and educational content is a plus.\n  \n  \nHow to Apply\n  \n  \nInterested candidates are invited to send their CV, portfolio, and examples of previous work directly through LinkedIn.",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "mane haghighi|social media marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-29",
+   "is_new": true
+  },
+  {
    "title": "Business Administration & Risk Communications Leader",
    "company": "EY",
    "location": "London, England, UK",
@@ -120,13 +209,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-28",
    "url": "https://www.linkedin.com/jobs/view/4496403897",
-   "description": "At EY, we’re all in to shape your future with confidence.\n  \n  \nWe’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go. Join EY and help to build a better working world.\n  \n  \n**The opportunity**\nAs the external environment relating to risk evolves at pace, we are looking for a highly experienced communications professional with a strategic mindset to be accountable for defining and driving EY’s risk ecosystem transformation narrative, ensuring alignment to EY's strategic priorities, business transformation agenda and reputational objectives.\n  \n  \nThe role directly supports the Global Managing Partner – Business Administration & Risk. The role operates at scale, providing end-to-end leadership, integration and narrative ownership on EY’s risk ecosystem transformation, strategically important internal global programs, governance and business transformation.\n  \n  \nThis role also partners with other external and internal communications teams to support the communications response to high-profile enterprise risk events – including data and cyber security matters – liaising with senior business leaders during periods of elevated risk.\n  \n  \nYou will be part of the Strategic Communications team, reporting to the Global Internal Communications Leader with a dotted line to the Corporate Reputation Leader. The Risk Management Communications Leader and team would report into this role.\n  \n  \n**Key Responsibilities**\nIntegrated Communications Leadership\n  \n  \n\n* Own the creation and development of a strategic communications plan and messaging to support Business Administration and Risk priorities globally, embedding a ‘one connected story’ across all communications.\n* Lead an integrated communications approach across the Risk ecosystem, partnering closely with Business Enablement functions, and elevate strategic internal program communications and messaging into broader enterprise-wide communications.\n* Support the and the Global Managing Partner – Business Administration & Risk with signature leadership communications, including GE, GPG and global partner webcast communications.\n* In a leadership role relevant to portfolio topics and functions critical to the EY reputation, partner with internal and external communications teams to ensure consistent positioning of enterprise operations priorities with employees, partners and external stakeholders.\n\nStakeholder Alignment & Advisory\n  \n  \n\n* Acts as a strategic communications adviser to senior stakeholders across the Global Executive, Global Risk Management, Data Stewardship Office, Global Compliance, Global Independence and Ethics, GCO and BMC on high profile and often sensitive issues.\n* Develop subject matter expertise to inform strategic advice and thought partnership with all stakeholders on complex and priority issues.\n* Align global, regional and functional stakeholders around shared priorities and messaging.\n\nTeam Leadership and Matrix Management\n  \n  \n\n* Lead a global, multi-layered team closely aligned to the Global Internal Communications team.\n* Drive alignment across global, regional and functional teams.\n\nOperating Model Simplification\n  \n  \n\n* Simplify and streamline ways of working across teams.\n* Establishes governance and decision-making frameworks for Business Administration & Risk communications and serves as the escalation point for strategic communications priorities.\n* Improve efficiency, reduce duplication and enhance scalability of communications.\n\n**Measurement & Impact**\n\n* Uses business performance, workforce, risk and stakeholder data to influence strategic decision-making and communications priorities\n* Use insights to continuously improve effectiveness, engagement and ROI.\n\n**Skills And Attributes For Success**\nSuccess in this role will be both strategic and tactical with the delivery of integrated, comprehensive communications that deliver measurable results.\n  \n  \nAchievements will be measured through communications metrics and insights, along with business impact, audience understanding, stakeholder confidence and operational effectiveness.\n  \n  \n**To qualify for the role, you must have:**\n\n* Significant (≈15 years) experience in leading complex, global and regional communications programs\n* Demonstrated success leading communications strategy for enterprise transformations, reputation-sensitive issues and executive leadership teams in highly matrixed global organisations.\n* A strong understanding of EY’s business including the full operating model, matrix structure and risk ecosystem.\n* Ability to develop subject matter knowledge to support executional rigor: Skilled at simplifying complexity into clear messaging in potentially fast-moving and complex matters central to the EY reputation.\n* Stakeholder influence: Excellent stakeholder management skills with a proven ability to advise and align senior leaders in a matrixed organization.\n* People leadership: Strong experience leading multi-layered, global teams.\n* Operational discipline: Strong governance, prioritization and execution capability.\n* Global mindset: Ability to operate across regions, teams and diverse audiences.\n* Creativity and innovation: Bring new ideas and innovation to deliver modern and impactful communications across the functions.\n\n**Ideally, you will also have:**\n\n* Commercial acumen: the ability to analyze market trends to guide strategic decisions.\n* Agility: the ability to adapt quickly to change and manage ambiguity in a high-pace, dynamic environment.\n* Strategic thinking skills: the ability to support the development and implementation of strategies, demonstrating creative problem-solving skills.\n* Cultural competence: the ability to embrace diversity and foster an inclusive workplace.\n\nThis job posting relates to an existing vacancy within our organization.\n  \n  \n**What We Offer You (Canada)**\n***The compensation range below is applicable only to candidates based in Ca",
+   "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Professional Services",
+   "company_industry": "",
    "key": "ey|business administration risk communications leader",
    "sources": [
     "linkedin"
@@ -179,9 +268,35 @@
    "sources": [
     "indeed"
    ],
-   "other_urls": [],
+   "other_urls": [
+    "https://uk.indeed.com/viewjob?jk=32200c7e19a3cd5d"
+   ],
    "first_seen": "2026-12-29",
    "is_new": true
+  },
+  {
+   "title": "Acting Marketing and Brand Lead",
+   "company": "Battersea",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-29",
+   "url": "https://www.linkedin.com/jobs/view/4499978158",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "battersea|acting marketing and brand lead",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-14",
+   "is_new": false
   },
   {
    "title": "Brand Manager",
@@ -205,6 +320,54 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-09",
+   "is_new": false
+  },
+  {
+   "title": "Channel Marketing Manager - UK",
+   "company": "JD.COM",
+   "location": "Greater London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-29",
+   "url": "https://www.linkedin.com/jobs/view/4489775711",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "jd com|channel marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-30",
+   "is_new": false
+  },
+  {
+   "title": "Consumer Data Platform & Marketing Activation Lead",
+   "company": "Logitech",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-29",
+   "url": "https://www.linkedin.com/jobs/view/4446752388",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Computers and Electronics Manufacturing",
+   "key": "logitech|consumer data platform marketing activation lead",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-16",
    "is_new": false
   },
   {
@@ -246,13 +409,85 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Services for Renewable Energy",
+   "company_industry": "",
    "key": "believ|digital marketing specialist",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-22",
+   "is_new": false
+  },
+  {
+   "title": "Global Brand Manager, Complexion",
+   "company": "Charlotte Tilbury Beauty",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-29",
+   "url": "https://www.linkedin.com/jobs/view/4489797710",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "charlotte tilbury beauty|global brand manager complexion",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-17",
+   "is_new": false
+  },
+  {
+   "title": "Global Campaign Manager",
+   "company": "Simon-Kucher",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-29",
+   "url": "https://www.linkedin.com/jobs/view/4496481855",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "simon kucher|global campaign manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-07",
+   "is_new": false
+  },
+  {
+   "title": "Growth Marketing Manager",
+   "company": "Omnea",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-29",
+   "url": "https://www.linkedin.com/jobs/view/4494912776",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Software Development",
+   "key": "omnea|growth marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-19",
    "is_new": false
   },
   {
@@ -270,13 +505,37 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Health and Human Services",
+   "company_industry": "",
    "key": "everlab|growth marketing manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-13",
+   "is_new": false
+  },
+  {
+   "title": "Marketing Content Manager",
+   "company": "Omnea",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-29",
+   "url": "https://www.linkedin.com/jobs/view/4500154419",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Software Development",
+   "key": "omnea|marketing content manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-11",
    "is_new": false
   },
   {
@@ -294,7 +553,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Hospitality",
+   "company_industry": "",
    "key": "corecruitment|marketing manager",
    "sources": [
     "linkedin"
@@ -318,13 +577,37 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Spectator Sports",
+   "company_industry": "",
    "key": "dazn|marketing manager global boxing",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-24",
+   "is_new": false
+  },
+  {
+   "title": "Partnerships Manager",
+   "company": "Allied Global Marketing",
+   "location": "Greater London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-29",
+   "url": "https://www.linkedin.com/jobs/view/4491017857",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "allied global marketing|partnerships manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-06",
    "is_new": false
   },
   {
@@ -342,7 +625,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "IT Services and IT Consulting",
+   "company_industry": "",
    "key": "visa|senior business development manager",
    "sources": [
     "linkedin"
@@ -366,7 +649,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Hospitality",
+   "company_industry": "",
    "key": "corecruitment|senior marketing manager",
    "sources": [
     "linkedin"
@@ -376,27 +659,27 @@
    "is_new": false
   },
   {
-   "title": "Campaign Executive",
-   "company": "Acast",
-   "location": "London, England, UK",
+   "title": "Senior Partnerships Marketing Manager",
+   "company": "Fella and Jones",
+   "location": "London Area, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
    "contract": "fulltime",
-   "date_posted": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505593403",
+   "date_posted": "2026-12-29",
+   "url": "https://www.linkedin.com/jobs/view/4507018812",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Online Audio and Video Media",
-   "key": "acast|campaign executive",
+   "company_industry": "Retail Luxury Goods and Jewelry, Retail Health and Personal Care Products, and Personal Care Product Manufacturing",
+   "key": "fella and jones|senior partnerships marketing manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-28",
+   "first_seen": "2026-12-04",
    "is_new": false
   },
   {
@@ -432,13 +715,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-28",
    "url": "https://www.linkedin.com/jobs/view/4503564766",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Banking and Financial Services",
+   "company_industry": "",
    "key": "barclays|crisis communications lead",
    "sources": [
     "linkedin"
@@ -496,77 +779,27 @@
    "is_new": false
   },
   {
-   "title": "Manager, Marketing Insights & Operations — EMEA",
-   "company": "Databricks",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4473602997",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Software Development",
-   "key": "databricks|manager marketing insights operations emea",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-16",
-   "is_new": false
-  },
-  {
    "title": "Marketing Manager",
    "company": "BMS Performance",
    "location": "London, England, UK",
-   "salary_min": 40000.0,
-   "salary_max": 48000.0,
-   "salary_text": "£40,000–£48,000",
+   "salary_min": 50000.0,
+   "salary_max": 55000.0,
+   "salary_text": "£50,000–£55,000",
    "salary_is_estimate": false,
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4505558579",
+   "url": "https://www.linkedin.com/jobs/view/4505558866",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Events Services",
+   "company_industry": "",
    "key": "bms performance|marketing manager",
    "sources": [
     "linkedin"
    ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4505558866"
-   ],
-   "first_seen": "2026-11-09",
-   "is_new": false
-  },
-  {
-   "title": "Product Marketing Manager - UK - 6 months",
-   "company": "OLIVER | The Brandtech Group",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "contract",
-   "date_posted": "2026-12-28",
-   "url": "https://www.linkedin.com/jobs/view/4473364126",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Advertising Services",
-   "key": "oliver brandtech|product marketing manager 6 months",
-   "sources": [
-    "linkedin"
-   ],
    "other_urls": [],
-   "first_seen": "2026-11-15",
+   "first_seen": "2026-11-09",
    "is_new": false
   },
   {
@@ -650,13 +883,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-28",
    "url": "https://www.linkedin.com/jobs/view/4473365927",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Retail",
+   "company_industry": "",
    "key": "quince|senior manager of global communications",
    "sources": [
     "linkedin"
@@ -680,7 +913,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Software Development and IT Services and IT Consulting",
+   "company_industry": "",
    "key": "clio|senior manager emea marketing",
    "sources": [
     "linkedin"
@@ -728,7 +961,7 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Software Development",
+   "company_industry": "",
    "key": "deepki|senior regional marketing manager",
    "sources": [
     "linkedin"
