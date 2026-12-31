@@ -1,55 +1,31 @@
 {
- "generated_at": "2026-12-31T10:59:07.103381+00:00",
+ "generated_at": "2026-12-31T13:25:56.399407+00:00",
  "window_start": "2026-12-30",
  "counts": {
-  "raw": 496,
-  "after_filters": 41,
-  "new_in_window": 7,
+  "raw": 491,
+  "after_filters": 33,
+  "new_in_window": 8,
   "dropped": {
-   "salary": 5,
+   "salary": 7,
    "location": 9,
-   "title": 425
+   "title": 424
   }
  },
  "jobs": [
   {
-   "title": "Communications Manager",
-   "company": "Climbing District",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4507593028",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "climbing district|communications manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-31",
-   "is_new": true
-  },
-  {
-   "title": "Part Time Brand Specialist, John Lewis White City",
-   "company": "PVH",
+   "title": "Podcast Partnerships Account Manager",
+   "company": "Global Radio Services",
    "location": "London, UK",
-   "salary_min": 39297.4,
-   "salary_max": 39297.4,
-   "salary_text": "£39,297",
+   "salary_min": 52286.64,
+   "salary_max": 52286.64,
+   "salary_text": "£52,287",
    "salary_is_estimate": true,
    "work_pattern": "",
-   "contract": "part_time",
+   "contract": "full_time",
    "date_posted": "2026-12-31",
-   "url": "https://www.adzuna.co.uk/jobs/details/6026357301?utm_medium=api",
-   "description": "Design Your Future at PVH Part Time Brand Specialist, John Lewis White City About PVH With a history going back over 130 years, PVH has excelled at growing brands and businesses with rich American heritages, becoming one of the largest global apparel companies. We have over 30,000 associates operating in over 40 countries with over $8 billion in revenues. Founded in 1968 and acquired by PVH Corp. in 2003, Calvin Klein is a global lifestyle brand that exemplifies bold, progressive ideals and a s…",
-   "key": "pvh|part time brand specialist john lewis white city",
+   "url": "https://www.adzuna.co.uk/jobs/details/6026415426?utm_medium=api",
+   "description": "Job Description Podcast Partnerships Account Manager Reporting of the Role This role reports to the Group Partnerships Manager, Podcast Sales The Podcast Partnerships Account Manager is responsible for for the implementation and campaign management of high value and long-term commercial partnership solutions across Global's Podcast portfolio. In this role, you will be contributing to help raise the awareness of podcasts to ensure they play a prominent role in all partnership solutions and pitch…",
+   "key": "global radio services|podcast partnerships account manager",
    "sources": [
     "adzuna"
    ],
@@ -76,6 +52,75 @@
    "key": "datasite|product marketing manager emea and voice of customer",
    "sources": [
     "indeed"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-31",
+   "is_new": true
+  },
+  {
+   "title": "Senior Content Lead",
+   "company": "Checkatrade",
+   "location": "London, UK",
+   "salary_min": 45718.84,
+   "salary_max": 45718.84,
+   "salary_text": "£45,719",
+   "salary_is_estimate": true,
+   "work_pattern": "",
+   "contract": "full_time",
+   "date_posted": "2026-12-31",
+   "url": "https://www.adzuna.co.uk/jobs/details/6026415198?utm_medium=api",
+   "description": "The Senior Content Marketing Manager will lead the development, execution, and optimisation of Checkatrade's content strategy across digital and offline channels. This role combines creativity with a data-driven approach to ensure content aligns with business objectives, engages the target audience, and drives measurable growth. The ideal candidate will have experience leading teams, collaborating cross functionally, and leveraging consumer insights, first party, and third-party data to shape i…",
+   "key": "checkatrade|senior content lead",
+   "sources": [
+    "adzuna"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-31",
+   "is_new": true
+  },
+  {
+   "title": "Senior Manager, Field Marketing",
+   "company": "Salesforce",
+   "location": "London, ENG, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-31",
+   "url": "https://uk.indeed.com/viewjob?jk=38b9ad23ce406c76",
+   "description": "*To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.*\n\nJob Category\n\nMarketing & Communications\n\nJob Details\n\n**About Salesforce**\n\nSalesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.\n\nReady to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\n\n**Core Responsibilities & Scope**\n\n* Define and own the integrated field marketing strategy for Public Sector UKI, turning business priorities into marketing campaigns.\n* Partner with regional Public Sector Sales leadership to set shared priorities, take part in pipeline reviews, and steer marketing investment.\n* Build campaigns around the problems public sector organisations are trying to solve, partnering with Sales programs and Integrated Campaign team\n* Lead high-touch field marketing, account-based programs and executive events, including roundtables, dinners and roadshows, for priority public sector accounts. Partner with Demand Generation on scaled digital programs that connect to regional Sales priorities.\n* Co-market with Salesforce Partner and systems integrator teams to reach public sector organisations through the partners they already trust.\n* Build Salesforce’s brand in the public sector through customer stories, executive engagement and industry initiatives.\n* Own the UKI field marketing budget and use pipeline generation, pipeline progression, account engagement and ROI to guide investment. Measure contribution to adoption and customer advocacy, and use results to prioritise, scale or change programs.\nBring regional and global teams, including Demand Generation, Product Marketing, Industry Solutions and Global Campaigns, together to deliver the plan. Adapt global strategy to local procurement rules, regulation and buyer expectations.  \n\n**Minimum Requirements**\n\n* 10+ years of B2B marketing experience, including ownership of integrated marketing strategy and budget for a country, region or broad portfolio in technology.\n* GTM business partnering: a proven track record partnering with senior Sales and GTM leaders to turn commercial targets into marketing plans and investment decisions.\n* Scaled and high-touch marketing: experience running both scaled digital demand and high-touch account-based marketing for large prospects.\n* Get things done: Experience in executing wide array of marketing engagements (Owned and third party events, webinars, content development, ABM, co-marketing, paid digital)\n* Commercial accountability: success generating pipeline, accelerating deal velocity and managing multi-program budgets tied to clear ROI.\n* Cross-functional leadership: demonstrated ability to align regional and global teams, including Demand Generation, Product Marketing and Communications, without direct authority.\n* Strategy and hands-on delivery: comfort moving between multi-quarter planning and delivering key initiatives yourself.\n* Executive communication: strong written and verbal skills, with the ability to explain technology in business terms and present recommendations to leadership.\n* Education: a Bachelor’s degree or equivalent experience.\nRight to work: the right to work in the UK.  \n\n**Preferred Qualifications**\n\n* Public sector domain knowledge: experience in UK central or local government, health, justice, education or defence, including familiarity with procurement routes such as G-Cloud and Crown Commercial Service agreements.\n* Ecosystem and partner GTM: experience marketing through systems integrators, ISVs, marketplaces or joint co-marketing programs with technology partners.\n* Positioning and localisation: a proven ability to translate category or business-model positioning into regional and local-market programs.\n* Executive advocacy: a track record of building customer advocacy and influence with senior public sector leaders, such as permanent secretaries, chief executives, CIOs and CFOs.\n* Builder mindset: comfort building marketing approaches where the playbook, tooling or route to impact is still taking shape.\nLanguages: fluency in an additional European language, such as German or French, is a plus.  \n\nWho you are\n  \n  \nYou are an experienced B2B marketing leader who has owned an integrated marketing strategy across a country, region or comparably broad portfolio, ideally in public sector or other regulated industries. You set clear direction, make clear commercial trade-offs, and partner credibly with senior Sales and go-to-market (GTM) leaders, while staying close enough to execution to turn strategy into measurable results.\n  \n  \nYou build trust across teams and live our values: Trust, Customer Success, Innovation and Equality. You are comfortable partnering with sales leadership, operating at multiple levels, from detailed execution of events, webinars, paid tactics to strategic exec engagement. You are experienced in heavily matrixed environment, requiring proactive solutioning and creative thinking.\n\nUnleash Your Potential\n\nWhen you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and *be your best* , and our AI agents accelerate your impact so you can *do your best* . Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world.\n\nAccommodations\n\nIf you need a reasonable acco",
+   "apply_url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Senior-Manager--Field-Marketing_JR372887",
+   "company_size": "Decline to state",
+   "company_industry": "",
+   "key": "salesforce|senior manager field marketing",
+   "sources": [
+    "indeed"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-31",
+   "is_new": true
+  },
+  {
+   "title": "Senior Marketing Manager",
+   "company": "Universal Music Group UK",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4500400713",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "universal music|senior marketing manager",
+   "sources": [
+    "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-12-31",
@@ -154,32 +199,8 @@
    "is_new": true
   },
   {
-   "title": "Production Manager - Medical Communications",
-   "company": "SaySo Medical",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4507372905",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "sayso medical|production manager medical communications",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-31",
-   "is_new": true
-  },
-  {
-   "title": "Content Marketing Lead",
-   "company": "Acrisure",
+   "title": "Manager, Marketing",
+   "company": "IMG",
    "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
@@ -188,12 +209,12 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4500423501",
+   "url": "https://www.linkedin.com/jobs/view/4500431133",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "acrisure|content marketing lead",
+   "key": "img|manager marketing",
    "sources": [
     "linkedin"
    ],
@@ -202,24 +223,27 @@
    "is_new": false
   },
   {
-   "title": "Lifecycle Marketing Manager",
-   "company": "Pleo",
-   "location": "London, UK",
-   "salary_min": 42000.0,
-   "salary_max": 50000.0,
-   "salary_text": "£42,000–£50,000",
+   "title": "Manager, UK Affiliate Marketing",
+   "company": "PayPal",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "full_time",
+   "contract": "",
    "date_posted": "2026-12-31",
-   "url": "https://www.adzuna.co.uk/jobs/details/6026357246?utm_medium=api",
+   "url": "https://www.linkedin.com/jobs/view/4491151448",
    "description": "",
-   "key": "pleo|lifecycle marketing manager",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "paypal|manager affiliate marketing",
    "sources": [
-    "adzuna"
+    "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-30",
+   "first_seen": "2026-11-17",
    "is_new": false
   },
   {
@@ -247,6 +271,54 @@
    "is_new": false
   },
   {
+   "title": "Marketing Manager - Firmwide Campaigns (12m FTC)",
+   "company": "PA Consulting",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4479339894",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "pa consulting|marketing manager firmwide campaigns",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "title": "Senior Manager, Digital Marketing",
+   "company": "Altus Group",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4498330577",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "altus|senior manager digital marketing",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-10",
+   "is_new": false
+  },
+  {
    "title": "Senior Marketing Manager",
    "company": "RCK Partners",
    "location": "City Of London, England, UK",
@@ -255,7 +327,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-31",
    "url": "https://www.linkedin.com/jobs/view/4507584427",
    "description": "",
@@ -268,30 +340,6 @@
    ],
    "other_urls": [],
    "first_seen": "2026-12-01",
-   "is_new": false
-  },
-  {
-   "title": "Brand Manager at Sport & Fitness startup (£40-55k)",
-   "company": "Jumpstart",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4507382463",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "jumpstart|brand manager at sport fitness startup",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-04",
    "is_new": false
   },
   {
@@ -319,79 +367,7 @@
    "is_new": false
   },
   {
-   "title": "Campaigns & Behaviour Change Lead",
-   "company": "Department for Environment, Food and Rural Affairs",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4499057630",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "department for environment food and rural affairs|campaigns behaviour change lead",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-09",
-   "is_new": false
-  },
-  {
-   "title": "Communications & Events Manager @MRPORTER",
-   "company": "MR PORTER",
-   "location": "Greater London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4497412982",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "mr porter|communications events manager mrporter",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-08",
-   "is_new": false
-  },
-  {
-   "title": "Communications Manager, Internal & Functions",
-   "company": "BP",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4497492941",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "bp|communications manager internal functions",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-08",
-   "is_new": false
-  },
-  {
-   "title": "Content Marketing Manager at EdTech startup (£50-65k)",
+   "title": "Growth Marketing Manager at Consumer Brands startup (£50-60k)",
    "company": "Jumpstart",
    "location": "London Area, UK",
    "salary_min": null,
@@ -401,36 +377,12 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4507374656",
+   "url": "https://www.linkedin.com/jobs/view/4507379531",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "jumpstart|content marketing manager at edtech startup",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-04",
-   "is_new": false
-  },
-  {
-   "title": "Dermatology & Topical Anaesthesia Brand Lead - EME",
-   "company": "Aspen Pharma Group",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4500003884",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "aspen pharma|dermatology topical anaesthesia brand lead eme",
+   "key": "jumpstart|growth marketing manager at consumer brands startup",
    "sources": [
     "linkedin"
    ],
@@ -439,9 +391,9 @@
    "is_new": false
   },
   {
-   "title": "Manager, Client Marketing, UK (12 Month FTC)",
-   "company": "WPP Media",
-   "location": "London, England, UK",
+   "title": "Growth Marketing Manager at PropTech startup (£50-60k)",
+   "company": "Jumpstart",
+   "location": "London Area, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -449,17 +401,17 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4497980615",
+   "url": "https://www.linkedin.com/jobs/view/4507380462",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "wpp media|manager client marketing",
+   "key": "jumpstart|growth marketing manager at proptech startup",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-09",
+   "first_seen": "2026-12-07",
    "is_new": false
   },
   {
@@ -487,30 +439,6 @@
    "is_new": false
   },
   {
-   "title": "Marketing Lead",
-   "company": "Volter",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4481458715",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "volter|marketing lead",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-17",
-   "is_new": false
-  },
-  {
    "title": "Marketing Manager",
    "company": "Bite Talent",
    "location": "London Area, UK",
@@ -519,91 +447,21 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4491593290",
+   "url": "https://www.linkedin.com/jobs/view/4495282773",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Hospitality",
+   "company_industry": "",
    "key": "bite talent|marketing manager",
    "sources": [
     "linkedin"
    ],
-   "other_urls": [],
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4491593290"
+   ],
    "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "title": "PR & Communications Manager at Consumer Brands startup (£35-45k)",
-   "company": "Jumpstart",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4507383402",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "jumpstart|pr communications manager at consumer brands startup",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-07",
-   "is_new": false
-  },
-  {
-   "title": "SEO Content Manager",
-   "company": "Checkatrade",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4490697069",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "checkatrade|seo content manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-17",
-   "is_new": false
-  },
-  {
-   "title": "Senior Brand Manager, Loyalty & Partnerships(FTC-12 months)",
-   "company": "McDonald's",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4506519718",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "mcdonald s|senior brand manager loyalty partnerships",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-12",
    "is_new": false
   },
   {
@@ -628,54 +486,6 @@
    ],
    "other_urls": [],
    "first_seen": "2026-12-05",
-   "is_new": false
-  },
-  {
-   "title": "Senior Consultant (Senior Account Manager) | Healthcare Communications | London",
-   "company": "Hanover Communications",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4504815377",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "hanover communications|senior consultant healthcare communications",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-22",
-   "is_new": false
-  },
-  {
-   "title": "Senior Content Manager - B2B SaaS",
-   "company": "Dext",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4506517461",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "dext|senior content manager b2b saas",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-30",
    "is_new": false
   },
   {
