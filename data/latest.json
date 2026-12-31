@@ -1,63 +1,21 @@
 {
- "generated_at": "2026-12-31T07:59:18.262944+00:00",
+ "generated_at": "2026-12-31T10:59:07.103381+00:00",
  "window_start": "2026-12-30",
  "counts": {
-  "raw": 525,
-  "after_filters": 51,
-  "new_in_window": 11,
+  "raw": 496,
+  "after_filters": 41,
+  "new_in_window": 7,
   "dropped": {
    "salary": 5,
-   "location": 6,
-   "title": 433
+   "location": 9,
+   "title": 425
   }
  },
  "jobs": [
   {
-   "title": "Data Science Manager - Marketing & Customer Generative AI Enterprise Architect",
-   "company": "Hackajob Ltd",
-   "location": "Charing Cross, Central London",
-   "salary_min": 68547.91,
-   "salary_max": 68547.91,
-   "salary_text": "£68,548",
-   "salary_is_estimate": true,
-   "work_pattern": "",
-   "contract": "contract",
-   "date_posted": "2026-12-31",
-   "url": "https://www.adzuna.co.uk/jobs/details/6026119086?utm_medium=api",
-   "description": "Our client is a global professional services and technology consultancy. Job Role : Data Science Manager - Marketing & Customer Generative AI Enterprise Architect Location: London/Manchester Career Level : Manager (L7) We Are: Our client accelerates growth and value for our clients through sustained customer relevance. Our capabilities span ideation to execution: growth, product and experience design; technology and experience platforms; creative, media and marketing strategy; and campaign, con…",
-   "key": "hackajob|data science manager marketing customer generative ai enterprise architect",
-   "sources": [
-    "adzuna"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-31",
-   "is_new": true
-  },
-  {
-   "title": "Media & Communications Manager",
-   "company": "Solace Womens Aid",
-   "location": "London, UK",
-   "salary_min": 35733.53,
-   "salary_max": 35733.53,
-   "salary_text": "£35,734",
-   "salary_is_estimate": true,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.adzuna.co.uk/jobs/details/6026084488?utm_medium=api",
-   "description": "Are you looking for a rewarding role working for an intersectional feminist organisation? If so, we have an incredible opportunity for you to join our team as a Media & Communications Manager at Solace Women's Aid. You will be joining a team of committed and inspiring individuals whose dedication has saved the lives of thousands of women, men and children in the capital. We are looking for friendly and diligent individuals to join our services and help us make a difference. Our core values refl…",
-   "key": "solace womens aid|media communications manager",
-   "sources": [
-    "adzuna"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-31",
-   "is_new": true
-  },
-  {
-   "title": "Product Marketing Manager",
-   "company": "Archer",
-   "location": "London, England, UK",
+   "title": "Communications Manager",
+   "company": "Climbing District",
+   "location": "London Area, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -65,14 +23,35 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4506706391",
+   "url": "https://www.linkedin.com/jobs/view/4507593028",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "archer|product marketing manager",
+   "key": "climbing district|communications manager",
    "sources": [
     "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-31",
+   "is_new": true
+  },
+  {
+   "title": "Part Time Brand Specialist, John Lewis White City",
+   "company": "PVH",
+   "location": "London, UK",
+   "salary_min": 39297.4,
+   "salary_max": 39297.4,
+   "salary_text": "£39,297",
+   "salary_is_estimate": true,
+   "work_pattern": "",
+   "contract": "part_time",
+   "date_posted": "2026-12-31",
+   "url": "https://www.adzuna.co.uk/jobs/details/6026357301?utm_medium=api",
+   "description": "Design Your Future at PVH Part Time Brand Specialist, John Lewis White City About PVH With a history going back over 130 years, PVH has excelled at growing brands and businesses with rich American heritages, becoming one of the largest global apparel companies. We have over 30,000 associates operating in over 40 countries with over $8 billion in revenues. Founded in 1968 and acquired by PVH Corp. in 2003, Calvin Klein is a global lifestyle brand that exemplifies bold, progressive ideals and a s…",
+   "key": "pvh|part time brand specialist john lewis white city",
+   "sources": [
+    "adzuna"
    ],
    "other_urls": [],
    "first_seen": "2026-12-31",
@@ -127,54 +106,6 @@
    "is_new": true
   },
   {
-   "title": "Content & Social Lead at early-stage Consumer startup (£37-43k)",
-   "company": "Jumpstart",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4507384274",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "jumpstart|content social lead at early stage consumer startup",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-31",
-   "is_new": true
-  },
-  {
-   "title": "Marketing Volunteer",
-   "company": "Content Creators Cup",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4507518229",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "content creators cup|marketing volunteer",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-31",
-   "is_new": true
-  },
-  {
    "title": "Media & Communications Manager",
    "company": "Solace Women's Aid",
    "location": "London, ENG, UK",
@@ -223,9 +154,9 @@
    "is_new": true
   },
   {
-   "title": "Social Media & Content Manager",
-   "company": "Adeko & Co",
-   "location": "London Area, UK",
+   "title": "Production Manager - Medical Communications",
+   "company": "SaySo Medical",
+   "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -233,12 +164,12 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4505412055",
+   "url": "https://www.linkedin.com/jobs/view/4507372905",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "adeko|social media content manager",
+   "key": "sayso medical|production manager medical communications",
    "sources": [
     "linkedin"
    ],
@@ -247,45 +178,114 @@
    "is_new": true
   },
   {
-   "title": "TikTok Shop Senior Campaign Manager",
-   "company": "CJ",
-   "location": "London Area, UK",
+   "title": "Content Marketing Lead",
+   "company": "Acrisure",
+   "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
    "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4507515364",
+   "date_posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4500423501",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "cj|tiktok shop senior campaign manager",
+   "key": "acrisure|content marketing lead",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-31",
-   "is_new": true
+   "first_seen": "2026-12-09",
+   "is_new": false
+  },
+  {
+   "title": "Lifecycle Marketing Manager",
+   "company": "Pleo",
+   "location": "London, UK",
+   "salary_min": 42000.0,
+   "salary_max": 50000.0,
+   "salary_text": "£42,000–£50,000",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "full_time",
+   "date_posted": "2026-12-31",
+   "url": "https://www.adzuna.co.uk/jobs/details/6026357246?utm_medium=api",
+   "description": "",
+   "key": "pleo|lifecycle marketing manager",
+   "sources": [
+    "adzuna"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-30",
+   "is_new": false
+  },
+  {
+   "title": "Marketing Manager",
+   "company": "Teneo",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4476364886",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "teneo|marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-16",
+   "is_new": false
+  },
+  {
+   "title": "Senior Marketing Manager",
+   "company": "RCK Partners",
+   "location": "City Of London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507584427",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "rck partners|senior marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-01",
+   "is_new": false
   },
   {
    "title": "Brand Manager at Sport & Fitness startup (£40-55k)",
    "company": "Jumpstart",
    "location": "London Area, UK",
-   "salary_min": 40000.0,
-   "salary_max": 55000.0,
-   "salary_text": "£40,000–£55,000",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-30",
    "url": "https://www.linkedin.com/jobs/view/4507382463",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Technology, Information and Internet and Consumer Services",
+   "company_industry": "",
    "key": "jumpstart|brand manager at sport fitness startup",
    "sources": [
     "linkedin"
@@ -309,37 +309,13 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Pharmaceutical Manufacturing",
    "key": "bausch health companies|brand marketing manager laser 12 month fixed term contract",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-12",
-   "is_new": false
-  },
-  {
-   "title": "Campaign Strategy & Creative Lead",
-   "company": "JD.COM",
-   "location": "Greater London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4442107420",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "jd com|campaign strategy creative lead",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-17",
    "is_new": false
   },
   {
@@ -463,78 +439,6 @@
    "is_new": false
   },
   {
-   "title": "Field Marketing Manager - Net New EMEA (DAM)",
-   "company": "Sitecore",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4483216943",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "sitecore|field marketing manager net new emea",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-17",
-   "is_new": false
-  },
-  {
-   "title": "Growth Marketing Manager at Consumer Brands startup (£50-60k)",
-   "company": "Jumpstart",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4507379531",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "jumpstart|growth marketing manager at consumer brands startup",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-08",
-   "is_new": false
-  },
-  {
-   "title": "Influencer Marketing Lead",
-   "company": "InvestEngine",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4507361747",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "investengine|influencer marketing lead",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-30",
-   "is_new": false
-  },
-  {
    "title": "Manager, Client Marketing, UK (12 Month FTC)",
    "company": "WPP Media",
    "location": "London, England, UK",
@@ -615,20 +519,18 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-30",
    "url": "https://www.linkedin.com/jobs/view/4491593290",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Hospitality",
    "key": "bite talent|marketing manager",
    "sources": [
     "linkedin"
    ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4495282773"
-   ],
+   "other_urls": [],
    "first_seen": "2026-11-07",
    "is_new": false
   },
@@ -729,6 +631,30 @@
    "is_new": false
   },
   {
+   "title": "Senior Consultant (Senior Account Manager) | Healthcare Communications | London",
+   "company": "Hanover Communications",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4504815377",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "hanover communications|senior consultant healthcare communications",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-22",
+   "is_new": false
+  },
+  {
    "title": "Senior Content Manager - B2B SaaS",
    "company": "Dext",
    "location": "London, England, UK",
@@ -753,78 +679,6 @@
    "is_new": false
   },
   {
-   "title": "Social Marketing Manager",
-   "company": "Zombie Snacks I B Corp™",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4506543614",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "zombie snacks i b corp|social marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-22",
-   "is_new": false
-  },
-  {
-   "title": "Social Media & Content Lead - Luxury Fashion Brand",
-   "company": "Fella and Jones",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4507363765",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "fella and jones|social media content lead luxury fashion brand",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-30",
-   "is_new": false
-  },
-  {
-   "title": "Sr Product Marketing Manager",
-   "company": "Bell Integration",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4459994711",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "bell integration|sr product marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-15",
-   "is_new": false
-  },
-  {
    "title": "Strategic Marketing Manager, Pharmaceutical Segment",
    "company": "Phillips Medisize",
    "location": "Greater London, England, UK",
@@ -846,30 +700,6 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-18",
-   "is_new": false
-  },
-  {
-   "title": "Trade Marketing Area Manager",
-   "company": "BAT",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-30",
-   "url": "https://www.linkedin.com/jobs/view/4506520256",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "bat|trade marketing area manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-30",
    "is_new": false
   },
   {
@@ -1121,69 +951,6 @@
    "key": "deliveroo|strategy operations manager subscription partnerships",
    "sources": [
     "Deliveroo careers"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "title": "Senior Product Marketing Manager, Business Banking",
-   "company": "Monzo",
-   "location": "Cardiff, London or Remote (UK)",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-08-12",
-   "url": "https://job-boards.greenhouse.io/monzo/jobs/8121253",
-   "description": "",
-   "key": "monzo|senior product marketing manager business banking",
-   "sources": [
-    "Monzo careers"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "title": "Product Marketing Lead",
-   "company": "Monzo",
-   "location": "Cardiff, London or Remote (UK)",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-05-29",
-   "url": "https://job-boards.greenhouse.io/monzo/jobs/7966820",
-   "description": "",
-   "key": "monzo|product marketing lead",
-   "sources": [
-    "Monzo careers"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "title": "Senior Product Marketing Manager",
-   "company": "Monzo",
-   "location": "Cardiff, London or Remote (UK)",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-04-29",
-   "url": "https://job-boards.greenhouse.io/monzo/jobs/7861991",
-   "description": "",
-   "key": "monzo|senior product marketing manager",
-   "sources": [
-    "Monzo careers"
    ],
    "other_urls": [],
    "first_seen": "2026-11-07",
