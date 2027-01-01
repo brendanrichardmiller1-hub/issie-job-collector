@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T08:29:46.268723+00:00",
+ "generated_at": "2027-01-01T11:08:38.919645+00:00",
  "window_start": "2026-12-31",
  "counts": {
-  "raw": 542,
-  "after_filters": 48,
-  "new_in_window": 12,
+  "raw": 530,
+  "after_filters": 51,
+  "new_in_window": 8,
   "dropped": {
-   "title": 440,
-   "salary": 4,
+   "title": 435,
+   "salary": 5,
    "location": 5
   }
  },
@@ -37,43 +37,19 @@
    "is_new": true
   },
   {
-   "title": "Category Brand Manager, Leather Goods",
-   "company": "Liberty.",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
+   "title": "Marketing Operations Manager",
+   "company": "Pleo",
+   "location": "London, UK",
+   "salary_min": 69000.0,
+   "salary_max": 86000.0,
+   "salary_text": "£69,000–£86,000",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "full_time",
    "date_posted": "2027-01-01",
-   "url": "https://www.linkedin.com/jobs/view/4506760860",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "liberty|category brand manager leather goods",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2027-01-01",
-   "is_new": true
-  },
-  {
-   "title": "Event Marketing Specialist",
-   "company": "TransPerfect",
-   "location": "London, UK",
-   "salary_min": 40591.96,
-   "salary_max": 40591.96,
-   "salary_text": "£40,592",
-   "salary_is_estimate": true,
-   "work_pattern": "",
-   "contract": "full_time permanent",
-   "date_posted": "2027-01-01",
-   "url": "https://www.adzuna.co.uk/jobs/details/6027485767?utm_medium=api",
-   "description": "Plan it. Run it. Make them say “Wow!” Are you the one everyone hands the planning to? The person who spots the misspelt name badge, the coffee running low and the speaker who looks nervous, and quietly fixes all three before anyone else notices? Maybe you've spent a couple of years supporting events, and you're ready to run your own. Or maybe you've been the organised one on an executive support team and realised the events were the best part of the job. If you want to put your own creative sta…",
-   "key": "transperfect|event marketing specialist",
+   "url": "https://www.adzuna.co.uk/jobs/details/6027761964?utm_medium=api",
+   "description": "About Pleo At Pleo, we believe that finance is the strategic force at the heart of how every business runs. When a finance team leads with its craft, they make better decisions and steer the business with more confidence. In order to do that, the busywork that comes with expense management needs to move out the way. That’s why we built a spend management platform that streamlines the whole process, from employee spending to approvals and reconciliation. Finance teams get clarity and control of …",
+   "key": "pleo|marketing operations manager",
    "sources": [
     "adzuna"
    ],
@@ -97,6 +73,30 @@
    "key": "appcast enterprise|obesity brand marketing lead bml",
    "sources": [
     "reed"
+   ],
+   "other_urls": [],
+   "first_seen": "2027-01-01",
+   "is_new": true
+  },
+  {
+   "title": "Senior Marketing Manager, La Mer",
+   "company": "The Estée Lauder Companies Inc.",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4475707141",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "est e lauder companies|senior marketing manager la mer",
+   "sources": [
+    "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2027-01-01",
@@ -129,32 +129,6 @@
   {
    "title": "Digital Marketing Manager",
    "company": "The Flex",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4507820693",
-   "description": "**Meet the founder:**\nwatch this 60 second video\n  \n  \nGrow Base360 in your country and your language\n  \n  \nBase360.ai is the AI operating system for short term rental businesses. We are expanding fast and want marketers who can make Base360 the name operators know in their own country and language.\n  \n  \nWhy Base360\n  \n  \n\n* We run The Flex's 1,000 rooms across 7 cities on it.\n* Paying operators in the UK, Europe and beyond use it every day.\n* Revenue grows 30% month on month on average.\n* Our founder went through Y Combinator and was named to Forbes 30 Under 30.\n\nYour mission\n  \n  \n\n* Bring Base360 to operators in your country or language.\n* Run the channels that work locally: Meta ads, SEO and AI search, outbound, YouTube, social, partners and email.\n* Create content in your language that gets operators to book a demo.\n* Test fast, cut what fails and scale what works.\n* Own the numbers. The goal is fast growth, every month.\n\nWho you are\n  \n  \n\n* You live in the market you want to win, or you speak its language natively.\n* You have grown something real and can show the numbers.\n* You use AI tools every day.\n* You work from a goal, not a task list.\n* Bonus: B2B SaaS, proptech or hospitality experience.\n\nWhat you get\n  \n  \n\n* Salary plus performance incentives.\n* Equity in the company after 6 months if you prove yourself.\n* Direct work with the founder.\n* The chance to lead growth for your country or language.\n\nDo not apply if\n  \n  \n\n* You want a fixed corporate playbook.\n* You like politics or gossip.\n* You want a slow role with little ownership.\n* You do not aim to be one of the best at what you do.",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "Real Estate",
-   "key": "flex|digital marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4507831102"
-   ],
-   "first_seen": "2027-01-01",
-   "is_new": true
-  },
-  {
-   "title": "Global Brand & Cultural Partnerships Manager",
-   "company": "Even Realities",
    "location": "London Area, UK",
    "salary_min": null,
    "salary_max": null,
@@ -163,64 +137,18 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4506723322",
+   "url": "https://www.linkedin.com/jobs/view/4507831102",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "even realities|global brand cultural partnerships manager",
+   "key": "flex|digital marketing manager",
    "sources": [
     "linkedin"
    ],
-   "other_urls": [],
-   "first_seen": "2027-01-01",
-   "is_new": true
-  },
-  {
-   "title": "Global Product Marketing Manager",
-   "company": "Charlotte Tilbury Beauty",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4501512821",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "charlotte tilbury beauty|global product marketing manager",
-   "sources": [
-    "linkedin"
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4507820693"
    ],
-   "other_urls": [],
-   "first_seen": "2027-01-01",
-   "is_new": true
-  },
-  {
-   "title": "Growth Marketing Manager",
-   "company": "The Flex",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4507824651",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "flex|growth marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
    "first_seen": "2027-01-01",
    "is_new": true
   },
@@ -242,9 +170,12 @@
    "company_industry": "",
    "key": "nebius|growth marketing manager ai inference",
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
-   "other_urls": [],
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4505763508"
+   ],
    "first_seen": "2027-01-01",
    "is_new": true
   },
@@ -276,8 +207,8 @@
    "is_new": true
   },
   {
-   "title": "Sales & Marketing Manager (Business Development)",
-   "company": "Centre People Appointments",
+   "title": "(B2B Marketing) Global Practices Manager - Strategic Initiatives",
+   "company": "Boston Consulting Group (BCG)",
    "location": "London Area, UK",
    "salary_min": null,
    "salary_max": null,
@@ -285,23 +216,356 @@
    "salary_is_estimate": false,
    "work_pattern": "",
    "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4503220500",
+   "date_posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4495090725",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "centre people appointments|sales marketing manager",
+   "key": "boston consulting|global practices manager strategic initiatives",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2027-01-01",
-   "is_new": true
+   "first_seen": "2026-12-02",
+   "is_new": false
   },
   {
-   "title": "Associate Brand Lead - 12 Month FTC",
-   "company": "Valvoline Global Operations",
+   "title": "Campaign Manager - 12 month FTC",
+   "company": "Starbucks EMEA",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4501342066",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "starbucks emea|campaign manager 12 month ftc",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-11",
+   "is_new": false
+  },
+  {
+   "title": "Consumer Marketing Manager TOO/BB",
+   "company": "The Estée Lauder Companies Inc.",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4492896064",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "est e lauder companies|consumer marketing manager too bb",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-21",
+   "is_new": false
+  },
+  {
+   "title": "Customer Education & Training Content Manager",
+   "company": "Galderma",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4500811328",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "galderma|customer education training content manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-10",
+   "is_new": false
+  },
+  {
+   "title": "Field Marketing Manager – UK & Northern Europe",
+   "company": "Teradata",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4491869510",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "teradata|field marketing manager northern europe",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-19",
+   "is_new": false
+  },
+  {
+   "title": "LAB Marketing Manager",
+   "company": "Boston Consulting Group (BCG)",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4492824213",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "boston consulting|lab marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-21",
+   "is_new": false
+  },
+  {
+   "title": "Online Manager, Brand.com",
+   "company": "The Estée Lauder Companies Inc.",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4505242558",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "est e lauder companies|online manager brand com",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-25",
+   "is_new": false
+  },
+  {
+   "title": "Product Marketing Manager, EMEA and Voice of Customer",
+   "company": "Datasite",
+   "location": "London, UK",
+   "salary_min": 59536.83,
+   "salary_max": 59536.83,
+   "salary_text": "£59,537",
+   "salary_is_estimate": true,
+   "work_pattern": "",
+   "contract": "full_time",
+   "date_posted": "2027-01-01",
+   "url": "https://www.adzuna.co.uk/jobs/details/6027761792?utm_medium=api",
+   "description": "",
+   "key": "datasite|product marketing manager emea and voice of customer",
+   "sources": [
+    "adzuna"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-31",
+   "is_new": false
+  },
+  {
+   "title": "Senior Content Manager - B2B SaaS",
+   "company": "Dext",
+   "location": "London, UK",
+   "salary_min": 62290.02,
+   "salary_max": 62290.02,
+   "salary_text": "£62,290",
+   "salary_is_estimate": true,
+   "work_pattern": "",
+   "contract": "full_time",
+   "date_posted": "2027-01-01",
+   "url": "https://www.adzuna.co.uk/jobs/details/6027762101?utm_medium=api",
+   "description": "",
+   "key": "dext|senior content manager b2b saas",
+   "sources": [
+    "adzuna"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-30",
+   "is_new": false
+  },
+  {
+   "title": "Senior Manager, Field Marketing",
+   "company": "Salesforce",
+   "location": "London, ENG, UK",
+   "salary_min": 55385.41,
+   "salary_max": 55385.41,
+   "salary_text": "£55,385",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "fulltime",
+   "date_posted": "2027-01-01",
+   "url": "https://uk.indeed.com/viewjob?jk=38b9ad23ce406c76",
+   "description": "",
+   "apply_url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Senior-Manager--Field-Marketing_JR372887",
+   "company_size": "Decline to state",
+   "company_industry": "",
+   "key": "salesforce|senior manager field marketing",
+   "sources": [
+    "indeed",
+    "adzuna"
+   ],
+   "other_urls": [
+    "https://www.adzuna.co.uk/jobs/details/6027763270?utm_medium=api"
+   ],
+   "first_seen": "2026-12-31",
+   "is_new": false
+  },
+  {
+   "title": "Senior Manager, Science Communications and Partnership Engagement - Global",
+   "company": "The Estée Lauder Companies Inc.",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4504660743",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "est e lauder companies|senior manager science communications and partnership engagement global",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-23",
+   "is_new": false
+  },
+  {
+   "title": "Senior Marketing Campaigns Manager, Digital Natives & Startups (DNB) – EMEA",
+   "company": "Databricks",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4498398846",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "databricks|senior marketing campaigns manager digital natives startups emea",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-10",
+   "is_new": false
+  },
+  {
+   "title": "Senior Marketing Manager",
+   "company": "Cushman & Wakefield",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4500839786",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "cushman wakefield|senior marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-15",
+   "is_new": false
+  },
+  {
+   "title": "Senior Marketing Manager, Vertigo",
+   "company": "Universal Music Group UK",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4492209336",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "universal music|senior marketing manager vertigo",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-19",
+   "is_new": false
+  },
+  {
+   "title": "UK Marketing & Communications Manager",
+   "company": "Simon-Kucher",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4498749923",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "simon kucher|marketing communications manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-12-10",
+   "is_new": false
+  },
+  {
+   "title": "Campaign manager, Amazon Leo",
+   "company": "Amazon",
    "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
@@ -310,17 +574,17 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4491743620",
+   "url": "https://www.linkedin.com/jobs/view/4494400410",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "valvoline global operations|associate brand lead 12 month ftc",
+   "key": "amazon|campaign manager amazon leo",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-11-18",
+   "first_seen": "2026-11-25",
    "is_new": false
   },
   {
@@ -348,8 +612,8 @@
    "is_new": false
   },
   {
-   "title": "Global Brand Manager, Complexion",
-   "company": "Charlotte Tilbury Beauty",
+   "title": "Growth Marketing Manager (Social & Programmatic)",
+   "company": "Capital One",
    "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
@@ -358,65 +622,17 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4489797710",
+   "url": "https://www.linkedin.com/jobs/view/4500456870",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "charlotte tilbury beauty|global brand manager complexion",
+   "key": "capital one|growth marketing manager",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-11-17",
-   "is_new": false
-  },
-  {
-   "title": "Manager, Marketing",
-   "company": "IMG",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4500431133",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "img|manager marketing",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-09",
-   "is_new": false
-  },
-  {
-   "title": "Manager, Product Marketing",
-   "company": "Checkout.com",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4473657699",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "checkout com|manager product marketing",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-17",
+   "first_seen": "2026-11-24",
    "is_new": false
   },
   {
@@ -444,77 +660,27 @@
    "is_new": false
   },
   {
-   "title": "Marketing Lead",
-   "company": "Sava",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4506741419",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "sava|marketing lead",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-18",
-   "is_new": false
-  },
-  {
    "title": "Marketing Manager",
    "company": "Bite Talent",
    "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
+   "salary_min": 50000.0,
+   "salary_max": 55000.0,
+   "salary_text": "£50,000–£55,000",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-31",
    "url": "https://www.linkedin.com/jobs/view/4495282773",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Hospitality",
    "key": "bite talent|marketing manager",
    "sources": [
     "linkedin"
    ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4491593290"
-   ],
-   "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "title": "Marketing Manager",
-   "company": "Teneo",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4476364886",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "teneo|marketing manager",
-   "sources": [
-    "linkedin"
-   ],
    "other_urls": [],
-   "first_seen": "2026-11-16",
+   "first_seen": "2026-11-07",
    "is_new": false
   },
   {
@@ -532,13 +698,61 @@
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Business Consulting and Services",
    "key": "pa consulting|marketing manager firmwide campaigns",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-07",
+   "is_new": false
+  },
+  {
+   "title": "Policy Communications Lead, UK Stores & Corporate Communications",
+   "company": "Amazon",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4455901518",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "amazon|policy communications lead stores corporate communications",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-13",
+   "is_new": false
+  },
+  {
+   "title": "Principal, Revenue Marketing (International)",
+   "company": "Immuta",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4481278262",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "immuta|principal revenue marketing",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-19",
    "is_new": false
   },
   {
@@ -550,13 +764,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-31",
    "url": "https://www.linkedin.com/jobs/view/4476316454",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "IT Services and IT Consulting, Technology, Information and Internet, and Financial Services",
    "key": "blockchain com|product communications lead",
    "sources": [
     "linkedin"
@@ -566,8 +780,8 @@
    "is_new": false
   },
   {
-   "title": "Product Marketing Manager",
-   "company": "Archer",
+   "title": "Senior Manager, Digital Marketing",
+   "company": "Altus Group",
    "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
@@ -576,92 +790,17 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4506706391",
+   "url": "https://www.linkedin.com/jobs/view/4498330577",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "archer|product marketing manager",
+   "key": "altus|senior manager digital marketing",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-31",
-   "is_new": false
-  },
-  {
-   "title": "Product Marketing Manager (Lead & Services) - London - GBS",
-   "company": "TikTok",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4506737973",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "tiktok|product marketing manager gbs",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-01",
-   "is_new": false
-  },
-  {
-   "title": "Product Marketing Manager, EMEA and Voice of Customer",
-   "company": "Datasite",
-   "location": "London, ENG, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-31",
-   "url": "https://uk.indeed.com/viewjob?jk=6f9e878b6c7d75e3",
-   "description": "",
-   "apply_url": "https://datasite.wd1.myworkdayjobs.com/en-US/datasite/job/GBR---London/Product-Marketing-Manager--EMEA-and-Voice-of-Customer_R36735",
-   "company_size": "1,001 to 5,000",
-   "company_industry": "",
-   "key": "datasite|product marketing manager emea and voice of customer",
-   "sources": [
-    "indeed"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-31",
-   "is_new": false
-  },
-  {
-   "title": "Senior Manager, Field Marketing",
-   "company": "Salesforce",
-   "location": "London, ENG, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-31",
-   "url": "https://uk.indeed.com/viewjob?jk=38b9ad23ce406c76",
-   "description": "",
-   "apply_url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Senior-Manager--Field-Marketing_JR372887",
-   "company_size": "Decline to state",
-   "company_industry": "",
-   "key": "salesforce|senior manager field marketing",
-   "sources": [
-    "indeed",
-    "linkedin"
-   ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4507578726"
-   ],
-   "first_seen": "2026-12-31",
+   "first_seen": "2026-12-10",
    "is_new": false
   },
   {
@@ -737,30 +876,6 @@
    "is_new": false
   },
   {
-   "title": "Senior Partner Marketing Manager",
-   "company": "RingCentral",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4496695523",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "ringcentral|senior partner marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-02",
-   "is_new": false
-  },
-  {
    "title": "Senior Product Marketing Manager",
    "company": "UFORCE",
    "location": "London, England, UK",
@@ -782,30 +897,6 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-17",
-   "is_new": false
-  },
-  {
-   "title": "Senior Product Marketing Manager",
-   "company": "Alfa AI",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4505723583",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "alfa ai|senior product marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-24",
    "is_new": false
   },
   {
@@ -854,30 +945,6 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-20",
-   "is_new": false
-  },
-  {
-   "title": "Trade & Brand Marketing Manager - Revlon Professional",
-   "company": "Revlon",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4491188392",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "revlon|trade brand marketing manager revlon professional",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-18",
    "is_new": false
   },
   {
