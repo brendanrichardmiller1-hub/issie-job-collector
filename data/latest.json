@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T11:08:38.919645+00:00",
+ "generated_at": "2027-01-01T13:54:51.267680+00:00",
  "window_start": "2026-12-31",
  "counts": {
-  "raw": 530,
-  "after_filters": 51,
-  "new_in_window": 8,
+  "raw": 550,
+  "after_filters": 50,
+  "new_in_window": 13,
   "dropped": {
-   "title": 435,
-   "salary": 5,
+   "salary": 8,
+   "title": 442,
    "location": 5
   }
  },
@@ -37,21 +37,24 @@
    "is_new": true
   },
   {
-   "title": "Marketing Operations Manager",
-   "company": "Pleo",
-   "location": "London, UK",
-   "salary_min": 69000.0,
-   "salary_max": 86000.0,
-   "salary_text": "£69,000–£86,000",
+   "title": "Category Brand Manager, Leather Goods",
+   "company": "Liberty.",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "full_time",
+   "contract": "",
    "date_posted": "2027-01-01",
-   "url": "https://www.adzuna.co.uk/jobs/details/6027761964?utm_medium=api",
-   "description": "About Pleo At Pleo, we believe that finance is the strategic force at the heart of how every business runs. When a finance team leads with its craft, they make better decisions and steer the business with more confidence. In order to do that, the busywork that comes with expense management needs to move out the way. That’s why we built a spend management platform that streamlines the whole process, from employee spending to approvals and reconciliation. Finance teams get clarity and control of …",
-   "key": "pleo|marketing operations manager",
+   "url": "https://www.linkedin.com/jobs/view/4506760860",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "liberty|category brand manager leather goods",
    "sources": [
-    "adzuna"
+    "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2027-01-01",
@@ -79,6 +82,51 @@
    "is_new": true
   },
   {
+   "title": "Partnerships Manager",
+   "company": "Commonwealth Games England",
+   "location": "London, UK",
+   "salary_min": 43381.23,
+   "salary_max": 43381.23,
+   "salary_text": "£43,381",
+   "salary_is_estimate": true,
+   "work_pattern": "",
+   "contract": "part_time contract",
+   "date_posted": "2027-01-01",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028033498?se=DILcLesF8hGTd9Wf_bpZGA&utm_medium=api&v=39B1FDA0796500ECDC759DE00398587E914F3F46",
+   "description": "Partnership Manager (0.6 FTE) Salary : £45,000 per annum (full-time equivalent), pro rata to £27,000 per annum for 0.6 FTE (3 days per week) Duration: 12 month fixed term contract The Commonwealth Games The Commonwealth Games and Youth Games are about more than sport. Glasgow saw a reimagined Games which highlighted the longevity and adaptability of the Commonwealth movement, and now looking towards the Malta Youth Games in 2027 and the centenary edition of the Games in India in 2030 the future…",
+   "key": "commonwealth games england|partnerships manager",
+   "sources": [
+    "adzuna"
+   ],
+   "other_urls": [],
+   "first_seen": "2027-01-01",
+   "is_new": true
+  },
+  {
+   "title": "Senior Brand Manager",
+   "company": "Haystack",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4506774910",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "haystack|senior brand manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2027-01-01",
+   "is_new": true
+  },
+  {
    "title": "Senior Marketing Manager, La Mer",
    "company": "The Estée Lauder Companies Inc.",
    "location": "London, England, UK",
@@ -87,10 +135,10 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2027-01-01",
    "url": "https://www.linkedin.com/jobs/view/4475707141",
-   "description": "",
+   "description": "**About The Brand**\nThe mere mention of Crème de La Mer inspires intrigue, adoration and cultlike devotion. It all began when Dr. Max Huber, a physicist, embarked on a healing quest after a lab accident. Twelve years and 6,000 experiments later, Miracle Broth - the legendary elixir - was born. Since joining The Estée Lauder Companies in 1995, La Mer has become the most coveted skin care brand in the world.\n  \n  \nPosition Summary\n  \n  \nThis role will be reporting into and working in collaboration with the Brand Manager/Marketing Director, and will support the planning and execution of the Marketing Strategy in accordance with Global Brand guidelines to achieve Brand objectives. This role requires a creative thinker who can effectively collaborate with cross-functional teams to drive marketing initiatives and achieve business objectives, while leading a team.\n  \n  \nKey Responsibilities\n  \n  \n\n* Develop and implement the Marketing Strategy for all new product launches and brand campaigns, based off clear analysis and consumer/category/competitor insights\n* Define and execute the brand’s distribution, promotional and pricing programs, partnering with Commercial & Trade Marketing Team as well as Global Marketing to cater to specific market needs\n* Partnership with Global to define the annual innovation program covering product & conceptual innovations\n* Collaborate with Online Trading, Communications, and Media team to execute the integrated media strategy (paid, earned, owned) to accelerate growth on digital channels.\n* Work with the Sales team to translate brand/category strategy into effective distribution channels and ensure positive retail sales trends through marketing initiatives.\n* Manage and mentor the Marketing Team to ensure growth, set priorities, and maintain consistent performance standards.\n* Annual Marketing program to drive trial of new consumers: Creative, Media, Other trial driving activities (sampling/eventing/etc)\n* In partnership with Consumer Insight & Analytics team, utilise consumer data insights, social media trends, and online behavior to inform innovative marketing strategies and create consumer learning plan to put consumer at the heart of all plans\n* Ensure seamless integration between Global and local plans, adapting campaigns and content for local execution.\n* Optimise the utilisation of global content and drive local creative execution as relevant.\n* Manage marketing budgets to ensure efficient delivery across campaigns and activations.\n* Own and manage forecasting and pricing processes, using commercial insight and cross-functional collaboration to support launch planning, stock management and business performance.\n\nWhat This Role Does\n  \n  \n\n* Define Marketing Strategy and objectives in accordance with global guidelines; develop local marketing calendars and oversee product launches.\n* Prepare and present marketing objectives and plans to the wider team; lead communication and support tools for new product launches.\n* Responsible for executing all marketing programs to meet the Brand's creative, financial, and strategic objectives.\n* Ensure best-in-class paid and organic social, video, and email content aligns with omnichannel strategy.\n* Pursue innovation and disruptive opportunities, including new partnerships and experiential activations.\n* Collaborate with VM & Creative Operations to create impactful in-store visuals and merchandising for product launches.\n* Leverage CRM insights to drive a data-first approach, integrating key business KPIs and consumer trends.\n\nBUDGET MANAGEMENT\n  \n  \n\n* Assist the Brand Manager/Marketing Director in preparing brand budgets across the full marketing cluster, achieving profit and loss objectives\n* Allocate marketing budgets effectively to align with retail targets.\n* Review P&L with the Business Management Group to ensure alignment with established budgets and future budget formulation.\n\nCOLLABORATION AND TEAM DEVELOPMENT\n  \n  \n\n* Manage and develop the Marketing Team by providing training and growth opportunities.\n* Empower the team environment to collaborate with national accounts and retailers to implement marketing programs effectively.\n* Liaise with the wider brand team and centres of excellence to foster an integrated approach to brand activations.\n\nWhat You Will Need To Be Successful In This Role\n  \n  \n\n* Several years of experience in Marketing, brand, consumer, and product management.\n* Strong brand building experience, ideally across different categories/types of consumers/brands\n* Experience in leading and developing a team.\n* Luxury, Beauty, or high-profile Retail brand experience is preferred.\n* Proven success in developing marketing strategies and executing impactful campaigns.\n* Clear knowledge of the consumer target, their emotional and functional needs and be able to articulate it across global and local stakeholders.\n* Strong analytical skills, with the ability to leverage data for brand decisions.\n* Deep understanding of beauty consumer behavior and trends to inform marketing strategies.\n* Ability to craft concise strategic briefs and provide clear feedback to creative teams.\n* Strong communication and interpersonal skills to build relationships internally and externally.\n* Excellent budget and project management skills, with proficiency in Excel and PowerPoint.\n\n**Compensation & Benefits**\n\n* Hybrid Working\n* 25 Days Annual Leave (exc. Bank Holidays)\n* 1 day Annual Leave to celebrate your birthday\n* Holiday Purchase opportunity\n* Bonus Opportunity\n* Ability to work Remotely/Abroad up to two weeks per calendar year\n* Summer Fridays\n* Generous Staff Discount\n* Mental Health Wellbeing Initiatives\n* Benefits platform with exclusive discounts and offers\n* Employee resource groups\n* LinkedIn learning",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
@@ -129,7 +177,7 @@
   {
    "title": "Digital Marketing Manager",
    "company": "The Flex",
-   "location": "London Area, UK",
+   "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -137,7 +185,7 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4507831102",
+   "url": "https://www.linkedin.com/jobs/view/4507820693",
    "description": "",
    "apply_url": "",
    "company_size": "",
@@ -146,9 +194,79 @@
    "sources": [
     "linkedin"
    ],
-   "other_urls": [
-    "https://www.linkedin.com/jobs/view/4507820693"
+   "other_urls": [],
+   "first_seen": "2027-01-01",
+   "is_new": true
+  },
+  {
+   "title": "Global Brand & Cultural Partnerships Manager",
+   "company": "Even Realities",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4506723322",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "even realities|global brand cultural partnerships manager",
+   "sources": [
+    "linkedin"
    ],
+   "other_urls": [],
+   "first_seen": "2027-01-01",
+   "is_new": true
+  },
+  {
+   "title": "Global Product Marketing Manager",
+   "company": "Charlotte Tilbury Beauty",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4501512821",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "charlotte tilbury beauty|global product marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2027-01-01",
+   "is_new": true
+  },
+  {
+   "title": "Growth Marketing Manager",
+   "company": "The Flex",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507824651",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "flex|growth marketing manager",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
    "first_seen": "2027-01-01",
    "is_new": true
   },
@@ -188,10 +306,10 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-31",
    "url": "https://uk.indeed.com/viewjob?jk=8c3a2a6cb6ee5c57",
-   "description": "For a quarter of a century, the Jellycat family have brought joy, wonder and playful fun to people of all ages, in every part of the world. Utterly original and in a class of their own, they are currently among the most loved and collected toys of their kind. How has this gentle tribe endeared themselves to so many? Perhaps it is their whimsical expressions. Or the deliciously soft fabrics. Or the beautiful way in which they sit in your hand. Whatever it is, there is something magical and unmistakeable about each one of them.\n  \n  \nWe are looking for a Regional Campaign Manager (US/UK) to join our Marketing team in London.\n  \n  \nReporting to the Head of Regional Integrated Marketing, you will lead the development and delivery of exciting, integrated marketing campaigns across two of Jellycat's most established markets.\n  \n  \nWorking closely with our global creative teams and regional stakeholders, you will bring Jellycat's characters and stories to life through imaginative campaigns, retail experiences and partnerships. You'll balance global brand consistency with local market relevance, ensuring every campaign delivers meaningful connections with our audiences.\n  \n  \n**You'll be;**\n\n* Leading the development and delivery of integrated marketing campaigns across the US and UK, from initial concept through to launch.\n* Managing regional campaign priorities and calendars, identifying opportunities that support brand growth and local market engagement.\n* Partnering with regional marketing teams to develop compelling campaign briefs, clear objectives and engaging creative concepts.\n* Collaborating with Global Creative to bring Jellycat's storytelling to life, ensuring campaigns reflect our distinctive brand identity.\n* Supporting high-profile retail partnerships, activations, pop-ups and immersive in-store experiences.\n* Working across Creative, Category Management, Design, Retail and Project Delivery teams to ensure campaigns are delivered successfully.\n* Balancing global brand direction with local consumer insights, cultural moments and market opportunities.\n* Managing campaign approvals, timelines and stakeholder communications to keep projects progressing smoothly.\n* Providing thoughtful creative feedback and identifying opportunities to strengthen campaign impact.\n* Reviewing campaign performance, sharing insights and applying learnings to future activity.\n\n**You'll have;**\n\n* 5–7+ years' experience in integrated marketing, brand marketing or campaign management, either in-house or agency-side.\n* Experience delivering integrated campaigns across multiple markets, ideally including the US, UK or Europe.\n* A proven track record of developing and delivering creative campaigns, retail activations or brand partnerships.\n* Strong creative judgement, with the ability to develop compelling briefs and bring brand storytelling to life.\n* Experience working with major retail partners or delivering experiential campaigns for a premium consumer brand.\n* Excellent stakeholder management skills, with confidence collaborating across creative, commercial and senior leadership teams.\n* Strong organisational and project management skills, with the ability to manage competing priorities and deadlines.\n* A collaborative, solutions-focused approach and the confidence to navigate a fast-paced environment.\n* An understanding of global brand consistency and how to adapt campaigns for different markets and audiences.\n* Familiarity with Monday.com or similar project management tools would be advantageous.",
+   "description": "For a quarter of a century, the Jellycat family have brought joy, wonder and playful fun to people of all ages, in every part of the world. Utterly original and in a class of their own, they are currently among the most loved and collected toys of their kind. How has this gentle tribe endeared themselves to so many? Perhaps it is their whimsical expressions. Or the deliciously soft fabrics. Or the beautiful way in which they sit in your hand. Whatever it is, there is something magical and unmistakeable about each one of them.\n\nWe are looking for a Regional Campaign Manager (US/UK) to join our Marketing team in London.\n\nReporting to the Head of Regional Integrated Marketing, you will lead the development and delivery of exciting, integrated marketing campaigns across two of Jellycat's most established markets.\n\nWorking closely with our global creative teams and regional stakeholders, you will bring Jellycat's characters and stories to life through imaginative campaigns, retail experiences and partnerships. You'll balance global brand consistency with local market relevance, ensuring every campaign delivers meaningful connections with our audiences.\n\n**You'll be;**\n\n* Leading the development and delivery of integrated marketing campaigns across the US and UK, from initial concept through to launch.\n* Managing regional campaign priorities and calendars, identifying opportunities that support brand growth and local market engagement.\n* Partnering with regional marketing teams to develop compelling campaign briefs, clear objectives and engaging creative concepts.\n* Collaborating with Global Creative to bring Jellycat's storytelling to life, ensuring campaigns reflect our distinctive brand identity.\n* Supporting high-profile retail partnerships, activations, pop-ups and immersive in-store experiences.\n* Working across Creative, Category Management, Design, Retail and Project Delivery teams to ensure campaigns are delivered successfully.\n* Balancing global brand direction with local consumer insights, cultural moments and market opportunities.\n* Managing campaign approvals, timelines and stakeholder communications to keep projects progressing smoothly.\n* Providing thoughtful creative feedback and identifying opportunities to strengthen campaign impact.\n* Reviewing campaign performance, sharing insights and applying learnings to future activity.\n\n**You'll have;**\n\n* 5–7+ years' experience in integrated marketing, brand marketing or campaign management, either in-house or agency-side.\n* Experience delivering integrated campaigns across multiple markets, ideally including the US, UK or Europe.\n* A proven track record of developing and delivering creative campaigns, retail activations or brand partnerships.\n* Strong creative judgement, with the ability to develop compelling briefs and bring brand storytelling to life.\n* Experience working with major retail partners or delivering experiential campaigns for a premium consumer brand.\n* Excellent stakeholder management skills, with confidence collaborating across creative, commercial and senior leadership teams.\n* Strong organisational and project management skills, with the ability to manage competing priorities and deadlines.\n* A collaborative, solutions-focused approach and the confidence to navigate a fast-paced environment.\n* An understanding of global brand consistency and how to adapt campaigns for different markets and audiences.\n* Familiarity with Monday.com or similar project management tools would be advantageous.",
    "apply_url": "https://careers.jellycat.com/jobs/8957208-regional-campaign-manager-usa",
    "company_size": "51 to 200",
    "company_industry": "",
@@ -207,9 +325,9 @@
    "is_new": true
   },
   {
-   "title": "(B2B Marketing) Global Practices Manager - Strategic Initiatives",
-   "company": "Boston Consulting Group (BCG)",
-   "location": "London Area, UK",
+   "title": "Account Manager, Health & Life Sciences Communications",
+   "company": "FleishmanHillard",
+   "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -217,17 +335,17 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2027-01-01",
-   "url": "https://www.linkedin.com/jobs/view/4495090725",
+   "url": "https://www.linkedin.com/jobs/view/4484187074",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "boston consulting|global practices manager strategic initiatives",
+   "key": "fleishmanhillard|account manager health life sciences communications",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-02",
+   "first_seen": "2026-11-20",
    "is_new": false
   },
   {
@@ -239,13 +357,13 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2027-01-01",
    "url": "https://www.linkedin.com/jobs/view/4501342066",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Manufacturing, Food and Beverage Services, and Retail",
    "key": "starbucks emea|campaign manager 12 month ftc",
    "sources": [
     "linkedin"
@@ -279,54 +397,6 @@
    "is_new": false
   },
   {
-   "title": "Customer Education & Training Content Manager",
-   "company": "Galderma",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2027-01-01",
-   "url": "https://www.linkedin.com/jobs/view/4500811328",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "galderma|customer education training content manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-10",
-   "is_new": false
-  },
-  {
-   "title": "Field Marketing Manager – UK & Northern Europe",
-   "company": "Teradata",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2027-01-01",
-   "url": "https://www.linkedin.com/jobs/view/4491869510",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "teradata|field marketing manager northern europe",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-19",
-   "is_new": false
-  },
-  {
    "title": "LAB Marketing Manager",
    "company": "Boston Consulting Group (BCG)",
    "location": "London, England, UK",
@@ -335,7 +405,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2027-01-01",
    "url": "https://www.linkedin.com/jobs/view/4492824213",
    "description": "",
@@ -348,6 +418,30 @@
    ],
    "other_urls": [],
    "first_seen": "2026-11-21",
+   "is_new": false
+  },
+  {
+   "title": "Marketing Lead - Onsite (£60,000 - £80,000)",
+   "company": "Lalamove",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4395227222",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "lalamove|marketing lead onsite",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-18",
    "is_new": false
   },
   {
@@ -375,72 +469,27 @@
    "is_new": false
   },
   {
-   "title": "Product Marketing Manager, EMEA and Voice of Customer",
-   "company": "Datasite",
-   "location": "London, UK",
-   "salary_min": 59536.83,
-   "salary_max": 59536.83,
-   "salary_text": "£59,537",
-   "salary_is_estimate": true,
-   "work_pattern": "",
-   "contract": "full_time",
-   "date_posted": "2027-01-01",
-   "url": "https://www.adzuna.co.uk/jobs/details/6027761792?utm_medium=api",
-   "description": "",
-   "key": "datasite|product marketing manager emea and voice of customer",
-   "sources": [
-    "adzuna"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-31",
-   "is_new": false
-  },
-  {
-   "title": "Senior Content Manager - B2B SaaS",
-   "company": "Dext",
-   "location": "London, UK",
-   "salary_min": 62290.02,
-   "salary_max": 62290.02,
-   "salary_text": "£62,290",
-   "salary_is_estimate": true,
-   "work_pattern": "",
-   "contract": "full_time",
-   "date_posted": "2027-01-01",
-   "url": "https://www.adzuna.co.uk/jobs/details/6027762101?utm_medium=api",
-   "description": "",
-   "key": "dext|senior content manager b2b saas",
-   "sources": [
-    "adzuna"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-30",
-   "is_new": false
-  },
-  {
-   "title": "Senior Manager, Field Marketing",
-   "company": "Salesforce",
-   "location": "London, ENG, UK",
-   "salary_min": 55385.41,
-   "salary_max": 55385.41,
-   "salary_text": "£55,385",
+   "title": "Rimmel Brand Manager - 1 Year Contract",
+   "company": "Coty",
+   "location": "London Area, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "contract",
    "date_posted": "2027-01-01",
-   "url": "https://uk.indeed.com/viewjob?jk=38b9ad23ce406c76",
+   "url": "https://www.linkedin.com/jobs/view/4500124545",
    "description": "",
-   "apply_url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Senior-Manager--Field-Marketing_JR372887",
-   "company_size": "Decline to state",
-   "company_industry": "",
-   "key": "salesforce|senior manager field marketing",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "Personal Care Product Manufacturing",
+   "key": "coty|rimmel brand manager 1 year contract",
    "sources": [
-    "indeed",
-    "adzuna"
+    "linkedin"
    ],
-   "other_urls": [
-    "https://www.adzuna.co.uk/jobs/details/6027763270?utm_medium=api"
-   ],
-   "first_seen": "2026-12-31",
+   "other_urls": [],
+   "first_seen": "2026-12-11",
    "is_new": false
   },
   {
@@ -500,7 +549,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2027-01-01",
    "url": "https://www.linkedin.com/jobs/view/4500839786",
    "description": "",
@@ -540,6 +589,30 @@
    "is_new": false
   },
   {
+   "title": "Sr. Marketing Manager, UKI and France",
+   "company": "Hydrafacial",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4484042928",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "hydrafacial|sr marketing manager uki and france",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-19",
+   "is_new": false
+  },
+  {
    "title": "UK Marketing & Communications Manager",
    "company": "Simon-Kucher",
    "location": "London, England, UK",
@@ -548,7 +621,7 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2027-01-01",
    "url": "https://www.linkedin.com/jobs/view/4498749923",
    "description": "",
@@ -561,6 +634,30 @@
    ],
    "other_urls": [],
    "first_seen": "2026-12-10",
+   "is_new": false
+  },
+  {
+   "title": "Associate Brand Lead - 12 Month FTC",
+   "company": "Valvoline Global Operations",
+   "location": "London, England, UK",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_text": "",
+   "salary_is_estimate": false,
+   "work_pattern": "",
+   "contract": "",
+   "date_posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4491743620",
+   "description": "",
+   "apply_url": "",
+   "company_size": "",
+   "company_industry": "",
+   "key": "valvoline global operations|associate brand lead 12 month ftc",
+   "sources": [
+    "linkedin"
+   ],
+   "other_urls": [],
+   "first_seen": "2026-11-18",
    "is_new": false
   },
   {
@@ -588,8 +685,8 @@
    "is_new": false
   },
   {
-   "title": "Content Marketing Lead",
-   "company": "Acrisure",
+   "title": "Global Brand Manager, Complexion",
+   "company": "Charlotte Tilbury Beauty",
    "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
@@ -598,17 +695,17 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4500423501",
+   "url": "https://www.linkedin.com/jobs/view/4489797710",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "acrisure|content marketing lead",
+   "key": "charlotte tilbury beauty|global brand manager complexion",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-12-09",
+   "first_seen": "2026-11-17",
    "is_new": false
   },
   {
@@ -636,30 +733,6 @@
    "is_new": false
   },
   {
-   "title": "Manager, UK Affiliate Marketing",
-   "company": "PayPal",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4491151448",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "paypal|manager affiliate marketing",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-17",
-   "is_new": false
-  },
-  {
    "title": "Marketing Manager",
    "company": "Bite Talent",
    "location": "London Area, UK",
@@ -670,16 +743,18 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4495282773",
+   "url": "https://www.linkedin.com/jobs/view/4491593290",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Hospitality",
+   "company_industry": "",
    "key": "bite talent|marketing manager",
    "sources": [
     "linkedin"
    ],
-   "other_urls": [],
+   "other_urls": [
+    "https://www.linkedin.com/jobs/view/4495282773"
+   ],
    "first_seen": "2026-11-07",
    "is_new": false
   },
@@ -692,43 +767,19 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "fulltime",
+   "contract": "",
    "date_posted": "2026-12-31",
    "url": "https://www.linkedin.com/jobs/view/4479339894",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "Business Consulting and Services",
+   "company_industry": "",
    "key": "pa consulting|marketing manager firmwide campaigns",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-07",
-   "is_new": false
-  },
-  {
-   "title": "Policy Communications Lead, UK Stores & Corporate Communications",
-   "company": "Amazon",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4455901518",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "amazon|policy communications lead stores corporate communications",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-13",
    "is_new": false
   },
   {
@@ -756,30 +807,6 @@
    "is_new": false
   },
   {
-   "title": "Product Communications Lead",
-   "company": "Blockchain.com",
-   "location": "London Area, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "fulltime",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4476316454",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "IT Services and IT Consulting, Technology, Information and Internet, and Financial Services",
-   "key": "blockchain com|product communications lead",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-18",
-   "is_new": false
-  },
-  {
    "title": "Senior Manager, Digital Marketing",
    "company": "Altus Group",
    "location": "London, England, UK",
@@ -804,9 +831,9 @@
    "is_new": false
   },
   {
-   "title": "Senior Marketing Manager",
-   "company": "RCK Partners",
-   "location": "City Of London, England, UK",
+   "title": "Senior Manager, Field Marketing",
+   "company": "Salesforce",
+   "location": "London, ENG, UK",
    "salary_min": null,
    "salary_max": null,
    "salary_text": "",
@@ -814,38 +841,14 @@
    "work_pattern": "",
    "contract": "fulltime",
    "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4507584427",
+   "url": "https://uk.indeed.com/viewjob?jk=38b9ad23ce406c76",
    "description": "",
-   "apply_url": "",
-   "company_size": "",
+   "apply_url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Senior-Manager--Field-Marketing_JR372887",
+   "company_size": "Decline to state",
    "company_industry": "",
-   "key": "rck partners|senior marketing manager",
+   "key": "salesforce|senior manager field marketing",
    "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-12-01",
-   "is_new": false
-  },
-  {
-   "title": "Senior Marketing Manager",
-   "company": "Universal Music Group UK",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4500400713",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "universal music|senior marketing manager",
-   "sources": [
-    "linkedin"
+    "indeed"
    ],
    "other_urls": [],
    "first_seen": "2026-12-31",
@@ -860,43 +863,19 @@
    "salary_text": "",
    "salary_is_estimate": false,
    "work_pattern": "",
-   "contract": "",
+   "contract": "fulltime",
    "date_posted": "2026-12-31",
    "url": "https://www.linkedin.com/jobs/view/4491723360",
    "description": "",
    "apply_url": "",
    "company_size": "",
-   "company_industry": "",
+   "company_industry": "Software Development",
    "key": "amazon|senior marketing manager fire tv international devices",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
    "first_seen": "2026-11-18",
-   "is_new": false
-  },
-  {
-   "title": "Senior Product Marketing Manager",
-   "company": "UFORCE",
-   "location": "London, England, UK",
-   "salary_min": null,
-   "salary_max": null,
-   "salary_text": "",
-   "salary_is_estimate": false,
-   "work_pattern": "",
-   "contract": "",
-   "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4483616673",
-   "description": "",
-   "apply_url": "",
-   "company_size": "",
-   "company_industry": "",
-   "key": "uforce|senior product marketing manager",
-   "sources": [
-    "linkedin"
-   ],
-   "other_urls": [],
-   "first_seen": "2026-11-17",
    "is_new": false
   },
   {
@@ -924,8 +903,8 @@
    "is_new": false
   },
   {
-   "title": "Sr Program Manager, Content Development, Amazon Shipping",
-   "company": "Amazon",
+   "title": "Trade & Brand Marketing Manager - Revlon Professional",
+   "company": "Revlon",
    "location": "London, England, UK",
    "salary_min": null,
    "salary_max": null,
@@ -934,17 +913,17 @@
    "work_pattern": "",
    "contract": "",
    "date_posted": "2026-12-31",
-   "url": "https://www.linkedin.com/jobs/view/4492708157",
+   "url": "https://www.linkedin.com/jobs/view/4491188392",
    "description": "",
    "apply_url": "",
    "company_size": "",
    "company_industry": "",
-   "key": "amazon|sr program manager content development amazon shipping",
+   "key": "revlon|trade brand marketing manager revlon professional",
    "sources": [
     "linkedin"
    ],
    "other_urls": [],
-   "first_seen": "2026-11-20",
+   "first_seen": "2026-11-18",
    "is_new": false
   },
   {
